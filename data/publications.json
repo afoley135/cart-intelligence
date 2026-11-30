@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-29T15:18:33.409424+00:00",
-  "count": 181,
+  "fetched_at": "2026-11-30T18:39:43.859090+00:00",
+  "count": 182,
   "publications": [
     {
       "source": "pubmed",
@@ -290,21 +290,6 @@
     {
       "source": "biorxiv",
       "pmid": null,
-      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
-      "journal": "bioRxiv (preprint)",
-      "authors": "Goodier, K. D., Zhu, Y., Wei, C., Jiang, Z., Jiang, Y. et al.",
-      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19+ B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
-      "date": "2026-11-18",
-      "doi": "10.64898/2026.11.16.767176",
-      "mesh_terms": [],
-      "preprint": true,
-      "url": "https://doi.org/10.64898/2026.11.16.767176",
-      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
-      "category": "Manufacturing / process"
-    },
-    {
-      "source": "biorxiv",
-      "pmid": null,
       "title": "Development of lentiviral vectors specifically targeting CD4+ cells",
       "journal": "bioRxiv (preprint)",
       "authors": "Cox, D., Almeida, N., Khan, H., Chanas, S., Marongiu, M. et al.",
@@ -391,6 +376,21 @@
       "url": "https://doi.org/10.64898/2026.10.30.763005",
       "sowhat": "Abstract not available",
       "category": "Clinical data"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43100566",
+      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering.",
+      "journal": "bioRxiv : the preprint server for biology",
+      "authors": "Goodier KD, Zhu Y, Wei C, Jiang Z, Jiang Y et al.",
+      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off-target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus-Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber-hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19 + B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
+      "date": "2026-11",
+      "doi": "10.64898/2026.11.16.767176",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100566/",
+      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
+      "category": "Manufacturing / process"
     },
     {
       "source": "pubmed",
@@ -661,6 +661,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098692/",
       "sowhat": "Leukapheresis-free CAR-T manufacturing enables decentralized production, faster treatment timelines, and expanded patient access beyond current centralized constraints.",
       "category": "Manufacturing / process"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43109894",
+      "title": "Biomaterials-Enabled Engineering Strategies to Overcome Current Challenges in CAR-Based Cell Therapy.",
+      "journal": "Advanced healthcare materials",
+      "authors": "Li X, Liu H, Liang X, Xia K, Yu J et al.",
+      "abstract": "Chimeric antigen receptor (CAR)-based cell therapy has improved the treatment of hematological malignancies and rapidly expanded toward solid tumors, autoimmune diseases, fibrosis, and other pathological settings. However, broader clinical translation is still constrained by multiple barriers such as complex ex vivo manufacturing, insufficient tumor infiltration, limited persistence, and toxicities. In this review, we adopt a biomaterial framework to examine how lipid nanoparticles (LNP), polymeric nanomaterials, hydrogels, scaffolds, and cell-surface depot are engineered to overcome these barriers. These controlled delivery and biomaterials engineering function not only as delivery and controlled release platforms for cells, nucleic acids, and bioactive factors, but also as therapeutic interfaces that directly remodel the tumor microenvironment. These advances are also broadening the scope of CAR-based therapy beyond conventional CAR-T cells to include CAR-NK, CAR-M, and emerging noncanonical modalities. In this review, we summarize the major barriers limiting current CAR-based cell therapies and discuss how biomaterial engineering strategies are being developed to overcome these challenges. We further discuss future opportunities at the intersection of biomaterials science, controlled delivery technology, and cell-based immunotherapy.",
+      "date": "2026-11",
+      "doi": "10.1002/adhm.72027",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109894/",
+      "sowhat": "Biomaterials engineering addresses manufacturing, infiltration, and persistence barriers limiting CAR-T solid tumor expansion.",
+      "category": "Review article"
     },
     {
       "source": "biorxiv",

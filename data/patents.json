@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-29T15:37:06.791918+00:00",
-  "count": 1371,
+  "fetched_at": "2026-11-30T18:54:52.212182+00:00",
+  "count": 1373,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22220,6 +22220,39 @@
       "data_type": "patent",
       "claim_type": "Method (process)",
       "novelty_summary": "The patent describes processes for manufacturing lipid nanoparticles (LNPs) functionalized with antibody or antibody-fragment binding regions, enabling targeted delivery. This is relevant to in vivo CAR-T delivery as LNPs represent an emerging non-viral vector platform for nucleic acid therapeutics, and antibody-targeting could enhance cellular specificity and reduce off-target immunogenicity compared to untargeted formulations.",
+      "relevant": true
+    },
+    {
+      "id": "WO2026242886.A1",
+      "title": "ARTIFICIAL PEPTIDE AND ITS USE IN NUCLEIC ACID DELIVERY",
+      "abstract": "The present invention relates to an artificial peptide and use thereof in nucleic acid delivery. The artificial peptide is obtained by an addition reaction of a single-chain polypeptide containing at least one cysteine and pentaerythritol tetraacrylate, and has a structural formula shown as formula 1, wherein R1 is a single-chain polypeptide sequence, and S is a sulfur element on cysteine in the single-chain polypeptide sequence. Lipid nanoparticles formed by the artificial peptide and nucleic acid drug molecules exhibit extrahepatic organ targeting property, good in vivo delivery effect, and good safety.",
+      "assignee": "SIRNAOMICS BIOPHARMACEUTICALS SUZHOU CO LTD [CN]; 圣诺生物医药技术（苏州）有限公司",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "WO2026242886A1",
+      "application_number": "2026242886",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/WO2026242886A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent describes a novel artificial peptide synthesized through Michael addition of cysteine-containing polypeptides with pentaerythritol tetraacrylate, designed for nucleic acid delivery via lipid nanoparticles with extrahepatic organ targeting. The competitive significance lies in achieving improved in vivo delivery efficacy and safety profile for nucleic acid therapeutics, with potential applications to CAR-T delivery if the nucleic acid payload comprises mRNA encoding CAR constructs.",
+      "relevant": true,
+      "title_original": "PEPTIDE ARTIFICIEL ET SON UTILISATION DANS L'ADMINISTRATION D'ACIDES NUCLÉIQUES"
+    },
+    {
+      "id": "US20260374816.A1",
+      "title": "COMPOSITION COMPRISING CD38 OR FRAGMENT THEREOF FOR TREATING AUTOIMMUNE DISEASES",
+      "abstract": "The present disclosure relates to a polypeptide including a fragment of CD38. In addition, the present disclosure relates to a composition containing CD38 or a fragment thereof for preventing or treating autoimmune diseases. The CD38 or the fragment thereof, according to the present disclosure, increases regulatory T-cells (Tregs) and alleviates various symptoms of autoimmune diseases, and thus can be used as an agent for preventing or treating autoimmune diseases.",
+      "assignee": "DNT CO LTD [KR]; DNT CO., LTD.",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "US20260374816A1",
+      "application_number": "20260374816",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/US20260374816A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "The patent claims a polypeptide composition containing CD38 or its fragments as a therapeutic agent for autoimmune diseases, with the proposed mechanism of increasing regulatory T cells (Tregs). While CD38 is a well-characterized immune checkpoint molecule, the specific application of CD38 fragments to enhance Treg differentiation for autoimmune disease treatment represents a differentiated approach from conventional CAR-T strategies that typically target CD38 on malignant cells rather than leveraging it to expand tolerogenic T cell populations.",
       "relevant": true
     }
   ]
