@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T01:07:46.532990+00:00",
-  "count": 182,
+  "fetched_at": "2026-12-03T06:17:27.208539+00:00",
+  "count": 183,
   "publications": [
     {
       "source": "pubmed",
@@ -290,21 +290,6 @@
     {
       "source": "biorxiv",
       "pmid": null,
-      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
-      "journal": "bioRxiv (preprint)",
-      "authors": "Goodier, K. D., Zhu, Y., Wei, C., Jiang, Z., Jiang, Y. et al.",
-      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19+ B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
-      "date": "2026-11-18",
-      "doi": "10.64898/2026.11.16.767176",
-      "mesh_terms": [],
-      "preprint": true,
-      "url": "https://doi.org/10.64898/2026.11.16.767176",
-      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
-      "category": "Manufacturing / process"
-    },
-    {
-      "source": "biorxiv",
-      "pmid": null,
       "title": "Development of lentiviral vectors specifically targeting CD4+ cells",
       "journal": "bioRxiv (preprint)",
       "authors": "Cox, D., Almeida, N., Khan, H., Chanas, S., Marongiu, M. et al.",
@@ -391,6 +376,21 @@
       "url": "https://doi.org/10.64898/2026.10.30.763005",
       "sowhat": "Abstract not available",
       "category": "Clinical data"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43100566",
+      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering.",
+      "journal": "bioRxiv : the preprint server for biology",
+      "authors": "Goodier KD, Zhu Y, Wei C, Jiang Z, Jiang Y et al.",
+      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off-target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus-Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber-hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19 + B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
+      "date": "2026-11",
+      "doi": "10.64898/2026.11.16.767176",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100566/",
+      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
+      "category": "Manufacturing / process"
     },
     {
       "source": "pubmed",
@@ -2730,6 +2730,21 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43022662/",
       "sowhat": "Abstract not available",
+      "category": "Review article"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43121985",
+      "title": "A Disease-Node Framework for Biomaterials in Systemic Lupus Erythematosus: Targeted Delivery, Immune Reprogramming, Precision Diagnostics, and Tissue Repair.",
+      "journal": "International journal of nanomedicine",
+      "authors": "Fang X, Liu Y, Zhao K, Liu B",
+      "abstract": "Systemic lupus erythematosus (SLE) requires treatments that control disease while limiting systemic toxicity and preserving immune function. This narrative review links SLE mechanisms to biomaterial design across four applications: drug delivery, immunomodulation and tolerance induction, diagnostics and biosensing, and tissue repair and organ protection. Five disease nodes guide the discussion: impaired apoptotic cell clearance, nucleic acid sensing and type I interferon signaling, autoreactive lymphocytes, immune complex deposition and complement activation, and neutrophil extracellular trap accumulation with oxidative stress. These nodes inform three material-design requirements: targeting and biodistribution, programmable immune outcome, and stimuli-responsiveness and multifunctionality. Most evidence remains preclinical. Two human therapeutic examples illustrate the differing clinical contexts: rapamycin-containing tolerogenic nanoparticles studied for drug immunogenicity outside SLE, and lipid nanoparticle-mediated in vivo CD19 CAR T-cell generation reported in refractory SLE. We distinguish SLE-specific findings from extrapolated evidence and trial registration from demonstrated efficacy. Limited quantitative biodistribution reporting restricts comparisons between platforms. Translation requires stronger mechanistic validation, representative disease models, reproducible manufacturing, and patient stratification, alongside attention to safety, regulation, cost, and access. The framework connects material design with clinical needs while recognizing that these approaches are not yet established interventions for SLE.",
+      "date": "2026",
+      "doi": "10.1007/s40744-021-00292-1",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121985/",
+      "sowhat": "Biomaterial-based immune reprogramming could enable targeted SLE treatment while preserving protective immunity and minimizing systemic toxicity.",
       "category": "Review article"
     }
   ]

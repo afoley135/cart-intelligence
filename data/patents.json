@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T01:25:50.099111+00:00",
-  "count": 1373,
+  "fetched_at": "2026-12-03T06:36:46.653798+00:00",
+  "count": 1377,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22254,6 +22254,73 @@
       "claim_type": "Composition of matter",
       "novelty_summary": "The patent claims a polypeptide composition containing CD38 or its fragments as a therapeutic agent for autoimmune diseases, with the proposed mechanism of increasing regulatory T cells (Tregs). While CD38 is a well-characterized immune checkpoint molecule, the specific application of CD38 fragments to enhance Treg differentiation for autoimmune disease treatment represents a differentiated approach from conventional CAR-T strategies that typically target CD38 on malignant cells rather than leveraging it to expand tolerogenic T cell populations.",
       "relevant": true
+    },
+    {
+      "id": "EP4845606.A1",
+      "title": "Method and composition for inducing activation and DNA expression in T cells",
+      "abstract": "",
+      "assignee": "NANOCELL THERAPEUTICS HOLDINGS B V [NL]; NanoCell Therapeutics Holdings B.V.",
+      "watchlist_company": "Nanocell Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4845606A1",
+      "application_number": "4845606",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4845606A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "This patent describes methods and compositions for inducing T cell activation and DNA expression, potentially through nanoparticle-based delivery technology given the assignee's focus. The competitive significance for in vivo CAR-T lies in novel approaches to T cell engineering and activation that may improve CAR-T cell manufacturing efficiency or in vivo functionality.",
+      "relevant": true,
+      "title_original": "VERFAHREN UND ZUSAMMENSETZUNG ZUR INDUKTION DER AKTIVIERUNG UND DNA-EXPRESSION IN T-ZELLEN"
+    },
+    {
+      "id": "AU2024441489.A1",
+      "title": "METHOD OF PREPARING STABLE, HIGH-LOAD, WATER-DISPERSIBLE LIPOSOMAL COMPOSITIONS THAT INCORPORATE WATER-INSOLUBLE THERAPEUTICS",
+      "abstract": "The present invention relates to a method of preparing stable, high-load, water-dispersible liposomal compositions that incorporate water-insoluble therapeutics without the use of organic solvents. The method involves the steps of (I) dissolving a water-insoluble or poorly water soluble compound in an alkaline aqueous solution at a final concentration of about 10-100 milligrams per milliliter; (ii) adding an amphiphilic lipid to said dissolved compound; (iii) adding a protein to the dissolved compound; (iv) adding an edible oil to the dissolved compound; (v) high-shear mixing the dissolved compound with the addition of amphiphilic lipid, protein and edible oil; and (vi) neutralizing the mixture obtained in step (v).",
+      "assignee": "ESM TECHNOLOGIES LLC [US]; ESM TECHNOLOGIES, LLC",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "AU2024441489A1",
+      "application_number": "2024441489",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/AU2024441489A1",
+      "data_type": "patent",
+      "claim_type": "Method (process)",
+      "novelty_summary": "This patent describes a novel solvent-free method for preparing high-load liposomal formulations of water-insoluble compounds using alkaline aqueous solutions, amphiphilic lipids, proteins, and edible oils. While primarily focused on lipid nanoparticle manufacturing rather than CAR-T cell engineering per se, this technology could have competitive significance for in vivo CAR-T applications if used to deliver water-insoluble immunomodulatory agents, cytokines, or adjuvants that enhance CAR-T persistence and function.",
+      "relevant": true
+    },
+    {
+      "id": "EP4847526.A1",
+      "title": "Anti-albumin antibody or antigen-binding fragment thereof and use thereof",
+      "abstract": "[0001]    Provided are an anti-albumin antibody or an antigen-binding fragment thereof and the use thereof, and an anti-albumin nanobody or an antigen-binding fragment thereof with improved affinity. The anti-albumin antibodies or antigen-binding fragments thereof can bind to albumins from different species with high affinity. In addition, the anti-albumin antibody can be linked to a bioactive effector molecule to form a fusion construct without affecting the activity of the bioactive effector molecule.",
+      "assignee": "QUAERITE BIOPHARM RES BEIJING CO LTD [CN]; Quaerite Biopharm Research (Beijing) Co., Ltd.",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4847526A1",
+      "application_number": "4847526",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4847526A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "The patent describes anti-albumin antibodies or nanobodies with improved affinity capable of multi-species albumin binding, and demonstrates their fusion to bioactive effector molecules without functional impairment. This is relevant to CAR-T and gene therapy as albumin-binding domains are increasingly used as half-life extension platforms for therapeutic proteins, including engineered T cell therapies and recombinant biologics requiring extended serum persistence.",
+      "relevant": true,
+      "title_original": "ANTI-ALBUMIN-ANTIKÖRPER ODER ANTIGENBINDENDES FRAGMENT DAVON UND VERWENDUNG DAVON"
+    },
+    {
+      "id": "WO2026243214.A1",
+      "title": "Single-Domain Antibody Targeting GUCY2C, CAR-T Cell and Associated Uses",
+      "abstract": "Provided are a single-domain antibody targeting GUCY2C with high affinity and specificity, and a corresponding CAR-T cell. The present invention has good application prospects in the field of anti-tumor therapy.",
+      "assignee": "SHANGHAI IASO BIOTECHNOLOGY CO LTD [CN]; NANJING IASO BIOTECHNOLOGY CO LTD [CN]; 上海驯鹿生物技术有限公司",
+      "watchlist_company": "IASO Bio",
+      "filing_date": "",
+      "patent_number": "WO2026243214A1",
+      "application_number": "2026243214",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/WO2026243214A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The invention combines a high-affinity, high-specificity single-domain antibody targeting GUCY2C with engineered CAR-T cells, enabling targeted immunotherapy against GUCY2C-expressing tumors. This represents a novel targeting approach for CAR-T therapy, as GUCY2C is a validated tumor-associated antigen expressed in colorectal and other gastrointestinal cancers, with the single-domain antibody format offering potential advantages in CAR construct design (smaller size, improved tissue penetration) compared to conventional scFv-based CARs.",
+      "relevant": true,
+      "title_original": "ANTICORPS À DOMAINE UNIQUE CIBLANT GUCY2C, CELLULE CAR-T ET UTILISATION ASSOCIÉE"
     }
   ]
 }
