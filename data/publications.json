@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-03T06:17:27.208539+00:00",
-  "count": 183,
+  "fetched_at": "2026-12-04T07:08:01.819947+00:00",
+  "count": 184,
   "publications": [
     {
       "source": "pubmed",
@@ -275,6 +275,21 @@
     {
       "source": "biorxiv",
       "pmid": null,
+      "title": "Non-viral PDCD1 locus-directed hYP218 CAR T cells with enhanced anti-tumor activity against mesothelin-positive solid tumors",
+      "journal": "bioRxiv (preprint)",
+      "authors": "Mir, S., Venugopalan, A., Chari, R., Charkatli, Y., Zhang, J. et al.",
+      "abstract": "Chimeric antigen receptor (CAR) T-cell therapy has shown limited efficacy against solid tumors partly due to T-cell dysfunction and the immunosuppressive tumor microenvironment. Precise, non-viral genome engineering provides an opportunity to generate CAR T cells with defined genomic integration while simultaneously introducing genetic modifications that enhance T-cell function. Here, we developed a CRISPR/Cas9-mediated homology-directed repair (HDR) strategy to integrate a mesothelin-targeted hYP218 CAR into either the endogenous PDCD1 (PD1) locus or the AAVS1 safe-harbor locus and compared these products with conventionally generated lentiviral CAR T cells. Targeted integration into the PD1 locus generated functional hYP218 CAR T cells with complete abrogation of PD1 expression and potent antigen-specific cytotoxicity against mesothelin-positive tumor cells. Despite exhibiting substantially lower CAR surface expression, PD1-site integrated CAR T cells consistently outperformed AAVS1-directed CAR T cells and achieved antitumor activity comparable to lentiviral CAR T cells. Following repetitive antigen stimulation, PD1-site integrated CAR T cells maintained cytotoxic function, exhibited reduced expression of exhaustion-associated markers, and preserved a less differentiated phenotype. Compared with lentiviral CAR T cells, non-viral CAR T-cell products secreted lower levels of IFN-{gamma} and TNF- while maintaining robust antitumor activity, consistent with more controlled effector activation. Collectively, these findings establish targeted integration of the hYP218 CAR into the endogenous PDCD1 locus as an effective strategy for generating potent mesothelin-directed CAR T cells for treatment of solid tumors.",
+      "date": "2026-11-30",
+      "doi": "10.64898/2026.11.18.767645",
+      "mesh_terms": [],
+      "preprint": true,
+      "url": "https://doi.org/10.64898/2026.11.18.767645",
+      "sowhat": "Non-viral PD1-knockout CAR-T cells show enhanced anti-tumor activity against mesothelin-positive solid tumors.",
+      "category": "Clinical data"
+    },
+    {
+      "source": "biorxiv",
+      "pmid": null,
       "title": "A stop codon shared by all Gyps vultures, including the three Critically Endangered species of South Asia, lies in a coding exon of the bird gene CYP2C45",
       "journal": "bioRxiv (preprint)",
       "authors": "Das, C., Sinha, K.",
@@ -286,6 +301,21 @@
       "url": "https://doi.org/10.64898/2026.11.22.768365",
       "sowhat": "Gyps vultures share a homozygous stop codon in CYP2C45, explaining diclofenac sensitivity but irrelevant to CAR-T development.",
       "category": "Preclinical data"
+    },
+    {
+      "source": "biorxiv",
+      "pmid": null,
+      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
+      "journal": "bioRxiv (preprint)",
+      "authors": "Goodier, K. D., Zhu, Y., Wei, C., Jiang, Z., Jiang, Y. et al.",
+      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19+ B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
+      "date": "2026-11-18",
+      "doi": "10.64898/2026.11.16.767176",
+      "mesh_terms": [],
+      "preprint": true,
+      "url": "https://doi.org/10.64898/2026.11.16.767176",
+      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
+      "category": "Manufacturing / process"
     },
     {
       "source": "biorxiv",
@@ -376,21 +406,6 @@
       "url": "https://doi.org/10.64898/2026.10.30.763005",
       "sowhat": "Abstract not available",
       "category": "Clinical data"
-    },
-    {
-      "source": "pubmed",
-      "pmid": "43100566",
-      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering.",
-      "journal": "bioRxiv : the preprint server for biology",
-      "authors": "Goodier KD, Zhu Y, Wei C, Jiang Z, Jiang Y et al.",
-      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off-target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus-Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber-hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19 + B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
-      "date": "2026-11",
-      "doi": "10.64898/2026.11.16.767176",
-      "mesh_terms": [],
-      "preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100566/",
-      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
-      "category": "Manufacturing / process"
     },
     {
       "source": "pubmed",
