@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-06T15:26:20.647741+00:00",
-  "count": 1387,
+  "fetched_at": "2026-12-07T18:54:56.191613+00:00",
+  "count": 1388,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22482,6 +22482,23 @@
       "claim_type": "Composition of matter",
       "novelty_summary": "The patent describes novel lipid compounds optimized for lipid nanoparticle (LNP) formulations that deliver polynucleotides, including circular polynucleotides, with applications in both in vitro and in vivo settings. This is significant for CAR-T and gene therapy as improved LNP delivery systems can enhance mRNA transfection efficiency, reduce off-target effects, and improve therapeutic outcomes in cell engineering and direct in vivo T cell modification approaches.",
       "relevant": true
+    },
+    {
+      "id": "WO2026247140.A1",
+      "title": "Antigen-binding protein targeting CD7 and uses thereof",
+      "abstract": "Provided is an isolated antigen-binding protein, comprising at least one CDR in an antibody heavy chain variable region VH. The VH comprises an amino acid sequence set forth in any one of SEQ ID NO: 170, SEQ ID NO: 171, and SEQ ID NO: 172. Also provided are an antigen chimeric receptor of the antigen-binding protein, and use thereof in the treatment of tumors.",
+      "assignee": "ORICELL THERAPEUTICS CO LTD [CN]; 原启生物科技（上海）有限责任公司",
+      "watchlist_company": "Oricell Therapeutics",
+      "filing_date": "",
+      "patent_number": "WO2026247140A1",
+      "application_number": "2026247140",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/WO2026247140A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent discloses CD7-targeting antigen-binding proteins with specific VH sequences (SEQ ID NOs 170-172) and their incorporation into chimeric antigen receptors (CARs) for tumor treatment. The novelty lies in the particular CD7-binding domain sequences and their application in CAR constructs, which is significant for in vivo CAR-T therapy targeting CD7+ malignancies (T-cell lymphomas, acute lymphoblastic leukemia), offering an alternative targeting approach to conventional CD19/CD5 CAR-T platforms.",
+      "relevant": true,
+      "title_original": "PROTÉINE DE LIAISON À L'ANTIGÈNE CIBLANT CD7 ET SON UTILISATION"
     }
   ]
 }
