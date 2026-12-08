@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-07T18:34:18.900341+00:00",
-  "count": 184,
+  "fetched_at": "2026-12-08T17:59:49.212346+00:00",
+  "count": 185,
   "publications": [
     {
       "source": "pubmed",
@@ -305,21 +305,6 @@
     {
       "source": "biorxiv",
       "pmid": null,
-      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
-      "journal": "bioRxiv (preprint)",
-      "authors": "Goodier, K. D., Zhu, Y., Wei, C., Jiang, Z., Jiang, Y. et al.",
-      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19+ B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
-      "date": "2026-11-18",
-      "doi": "10.64898/2026.11.16.767176",
-      "mesh_terms": [],
-      "preprint": true,
-      "url": "https://doi.org/10.64898/2026.11.16.767176",
-      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
-      "category": "Manufacturing / process"
-    },
-    {
-      "source": "biorxiv",
-      "pmid": null,
       "title": "Development of lentiviral vectors specifically targeting CD4+ cells",
       "journal": "bioRxiv (preprint)",
       "authors": "Cox, D., Almeida, N., Khan, H., Chanas, S., Marongiu, M. et al.",
@@ -406,6 +391,21 @@
       "url": "https://doi.org/10.64898/2026.10.30.763005",
       "sowhat": "Abstract not available",
       "category": "Clinical data"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43100566",
+      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering.",
+      "journal": "bioRxiv : the preprint server for biology",
+      "authors": "Goodier KD, Zhu Y, Wei C, Jiang Z, Jiang Y et al.",
+      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off-target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus-Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber-hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19 + B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
+      "date": "2026-11",
+      "doi": "10.64898/2026.11.16.767176",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100566/",
+      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
+      "category": "Manufacturing / process"
     },
     {
       "source": "pubmed",
@@ -2760,6 +2760,21 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121985/",
       "sowhat": "Biomaterial-based immune reprogramming could enable targeted SLE treatment while preserving protective immunity and minimizing systemic toxicity.",
+      "category": "Review article"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43151518",
+      "title": "Harnessing CRISPR-Cas9 for oncology: from gene editing to clinical potential.",
+      "journal": "Frontiers in oncology",
+      "authors": "Alayoubi AM, Khawaji Z, Qarmali M, Kutbi E, Aljohani LB et al.",
+      "abstract": "CRISPR-based technologies have become central to functional cancer genomics, tumor modeling, and immune-cell engineering, yet delivery, tumor heterogeneity, and safety still constrain their therapeutic impact. We integrate seven connected themes: advanced CRISPR platforms; biological and translational delivery barriers; viral, nonviral and responsive delivery systems; CRISPR-generated tumor models; functional screening; immunotherapy and clinical development; and realistic future applications. we aimed in our review to use a decision-oriented framework linking the biological question to the editor, cargo, delivery route, model, and validation standard. Base and prime editors reduce dependence on double-strand breaks but introduce editing window, bystander, and payload constraints. CRISPRi/a, epigenome editing and Cas13 provide reversible or non-mutational control, whereas CRISPR-associated transposases offer large cargo insertion but remain preclinical. For in vivo oncology, the dominant bottleneck is not nuclease activity but adequate, cell-specific cytosolic delivery across vascular, stromal, and endosomal barriers. Transient lipid nanoparticle or ribonucleoprotein systems currently offer the most favorable safety-persistence balance, although extrahepatic targeting and tumor penetration remain unresolved. CRISPR models and screens provide causal resolution unavailable from sequencing alone, but require physiological microenvironments and prospective clinical validation. In immunotherapy, multiplex editing enables more uniform, exhaustion-resistant, and potentially allogeneic products, while increasing genomic and manufacturing complexity. Over the next five to ten years, focused functional precision oncology, improved ex vivo immune-cell products and tissue-targeted transient editing are more realistic than autonomous systemic tumor editing. Progress will depend on integrated delivery engineering, orthogonal genomic safety testing, standardized manufacturing and outcome-linked validation.",
+      "date": "2026",
+      "doi": "10.3389/fonc.2026.1905881",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151518/",
+      "sowhat": "CRISPR delivery barriers and editing constraints remain critical bottlenecks limiting therapeutic impact in immunotherapy applications.",
       "category": "Review article"
     }
   ]
