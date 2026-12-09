@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08T18:14:24.238851+00:00",
-  "count": 1395,
+  "fetched_at": "2026-12-09T20:20:40.725079+00:00",
+  "count": 1398,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22613,6 +22613,56 @@
       "claim_type": "Composition of matter",
       "novelty_summary": "The patent discloses fast-shedding PEG lipids designed to reduce immunogenicity while maintaining rapid clearance from lipid nanoparticle (LNP) transfer vehicles through ester hydrolysis or cleavage mechanisms. This addresses a key challenge in LNP-based gene therapy delivery by balancing immune evasion with controlled PEG shedding kinetics, which is particularly relevant for mRNA and gene delivery platforms used in cell therapy manufacturing and in vivo applications.",
       "relevant": true
+    },
+    {
+      "id": "EP4849739.A1",
+      "title": "EX VIVO ADMINISTRATION OF LIPID NANOPARTICLES FOR DELIVERY OF GENE-MODIFYING SYSTEMS TO T CELLS",
+      "abstract": "",
+      "assignee": "TESSERA THERAPEUTICS INC [US]; Tessera Therapeutics, Inc.",
+      "watchlist_company": "Tessera Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4849739A1",
+      "application_number": "4849739",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4849739A1",
+      "data_type": "patent",
+      "claim_type": "Method (process)",
+      "novelty_summary": "The patent describes ex vivo administration of lipid nanoparticles (LNPs) for delivering gene-modifying systems to T cells. The competitive significance lies in the LNP-based delivery approach for ex vivo T cell engineering, potentially offering improved transfection efficiency and reduced off-target effects compared to viral vectors or electroporation methods commonly used in CAR-T manufacturing.",
+      "relevant": true,
+      "title_original": "EX-VIVO-VERABREICHUNG VON LIPIDNANOPARTIKELN ZUR VERABREICHUNG VON GENMODIFIZIERENDEN SYSTEMEN AN T-ZELLEN"
+    },
+    {
+      "id": "MX2026013781.A",
+      "title": "USE AND DOSAGE OF AN ANTIGEN-BINDING PROTEIN COMPRISING A TCR SPECIFIC FOR AN HLA-A*02 RESTRICTED PEPTIDE",
+      "abstract": "The present invention generally relates to the use and dosing of anti-cancer molecules. The invention relates to an antigen-binding protein for use in the treatment of a cancer, wherein the antigen-binding protein binds to a peptide according to SEQ ID NO: 25. The invention also relates to a method of treatment of cancer in a patient in need of such treatment, wherein the method comprises administering an antigen-binding protein to said patient, wherein the antigen-binding protein binds to a peptide according to SEQ ID NO: 25. In particular the invention relates to the treatment of metastatic cancer. In addition the invention relates to doses of the antigen-binding proteins administered to patients.",
+      "assignee": "IMMATICS BIOTECHNOLOGIES GMBH [DE]; IMMATICS US INC [US]; IMMATICS BIOTECHNOLOGIES GMBH",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "MX2026013781A",
+      "application_number": "2026013781",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/MX2026013781A",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent claims an antigen-binding protein (TCR-based) specific for an HLA-A*02-restricted peptide with defined dosing regimens for cancer treatment, particularly metastatic cancers. The competitive significance lies in the specific HLA-peptide targeting and established dosage protocols for TCR-engineered cell therapies, addressing a key clinical parameter for adoptive T cell therapy efficacy and safety.",
+      "relevant": true
+    },
+    {
+      "id": "EP4851190.A1",
+      "title": "Single-domain antibody targeting TFR1 and uses thereof",
+      "abstract": "[0001]    Provided in the present invention are a single-domain antibody targeting TfR1 and the use thereof. Specifically, provided in the present invention are a corresponding anti-TfR1 antibody, a chimeric antigen receptor, a fusion protein, a recombinant protein and a coding nucleic acid thereof, an expression vector, a host cell, etc. In addition, an anti-TfR1 single-domain antibody-PMO conjugate is prepared. The single-domain antibody has properties such as binding activity and stability, and can be used for tumor therapy and immunodetection.",
+      "assignee": "ASSEMBLY MEDICINE LLC [CN]; Assembly Medicine, LLC.",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4851190A1",
+      "application_number": "4851190",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4851190A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent discloses single-domain antibodies (sdAbs) targeting transferrin receptor 1 (TfR1) with applications in tumor therapy and immunodetection, including their incorporation into chimeric antigen receptors (CARs) and fusion proteins. This is significant for in vivo CAR-T therapy as TfR1-targeting sdAbs can enhance tumor penetration, reduce immunogenicity compared to full-length antibodies, and enable dual-targeting strategies when engineered into CAR constructs for improved efficacy and safety.",
+      "relevant": true,
+      "title_original": "GEGEN TFR1 GERICHTETER EINZELDOMÄNENANTIKÖRPER UND VERWENDUNG DAVON"
     }
   ]
 }
