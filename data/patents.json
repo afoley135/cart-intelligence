@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T20:20:40.725079+00:00",
-  "count": 1398,
+  "fetched_at": "2026-12-10T22:11:13.367454+00:00",
+  "count": 1400,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22663,6 +22663,38 @@
       "novelty_summary": "The patent discloses single-domain antibodies (sdAbs) targeting transferrin receptor 1 (TfR1) with applications in tumor therapy and immunodetection, including their incorporation into chimeric antigen receptors (CARs) and fusion proteins. This is significant for in vivo CAR-T therapy as TfR1-targeting sdAbs can enhance tumor penetration, reduce immunogenicity compared to full-length antibodies, and enable dual-targeting strategies when engineered into CAR constructs for improved efficacy and safety.",
       "relevant": true,
       "title_original": "GEGEN TFR1 GERICHTETER EINZELDOMÄNENANTIKÖRPER UND VERWENDUNG DAVON"
+    },
+    {
+      "id": "AU2025278663.A1",
+      "title": "POLYMER NANOPARTICLE COMPOSITIONS FOR NON-VIRAL GENE DELIVERY",
+      "abstract": "The disclosure relates to block copolymer nanoparticles for therapeutic delivery of nucleic acids, and methods therefor. More particularly, the invention relates to polymer nanoparticles, such as reversible addition-fragmentation chain transfer (RAFT) polymer compositions, for delivering miRNAs.",
+      "assignee": "BATTELLE MEMORIAL INST; BATTELLE MEMORIAL INSTITUTE",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "AU2025278663A1",
+      "application_number": "2025278663",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/AU2025278663A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent describes RAFT-synthesized block copolymer nanoparticles designed for non-viral delivery of nucleic acids, particularly miRNAs. This addresses a key challenge in cell and gene therapy by offering a synthetic alternative to viral vectors for therapeutic nucleic acid delivery, with potential applications in engineering T cells or other immune cells for CAR-T and related adoptive cell therapies.",
+      "relevant": true
+    },
+    {
+      "id": "AU2025266476.A1",
+      "title": "ANTIBODY TARGETING FAP, OR ANTIGEN-BINDING FRAGMENT THEREOF AND USE THEREOF",
+      "abstract": "The present invention relates to the field of antibodies, and specifically relates to an FAP binding molecule, and in particular to an antibody specifically recognizing an FAP, and a fragment thereof. In addition, the present invention further relates to a nucleic acid or host cell comprising the antibody or the fragment thereof, a drug comprising the antibody or the fragment thereof, and a therapeutic and diagnostic method using the antibody or the fragment thereof, or a use.",
+      "assignee": "INXMED NANJING CO LTD; INXMED (NANJING) CO., LTD.",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "AU2025266476A1",
+      "application_number": "2025266476",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/AU2025266476A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "The patent describes novel antibodies and antigen-binding fragments targeting fibroblast activation protein (FAP), along with nucleic acids, host cells, and pharmaceutical compositions containing these molecules. This is relevant to in vivo CAR-T therapy as FAP is an established tumor-associated antigen for CAR-T cell engineering, particularly in solid tumors, though the patent itself focuses on antibody-based therapeutics rather than CAR-T constructs.",
+      "relevant": true
     }
   ]
 }

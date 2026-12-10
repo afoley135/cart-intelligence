@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T20:05:31.248062+00:00",
-  "count": 79,
+  "fetched_at": "2026-12-10T21:59:40.353277+00:00",
+  "count": 81,
   "abstracts": [
     {
       "source": "pubmed",
@@ -480,6 +480,20 @@
     },
     {
       "source": "pubmed",
+      "pmid": "42995495",
+      "title": "Are entirely virus-free CAR T cells as good as lentiviral transduced universal cells?",
+      "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+      "authors": "Gough O, Georgiadis C, Preece R, Kadirkamanathan R, Qasim W",
+      "abstract": "Chimeric antigen receptor (CAR) T cells are commonly generated using gamma-retroviral or lentiviral vectors given their efficiency and stable integration, but vector supply constraints have created bottlenecks to wider access. Using a combination of lentiviral transduction and genome editing, \"universal\" donor CAR T cells devoid of endogenous TCRαβ and suitable for multiple recipients are also under investigation as \"off-the-shelf\" therapies. In addition, nuclease-mediated insertion by homology-directed repair (HDR) of CAR genes delivered by adeno-associated virus into the TRAC locus has been reported to mediate superior tumor clearance. We investigated alternative entirely virus-free procedures to insert synthetic DNA encoding CAR genes at either TRAC or CD3ζ loci in direct comparison to lentiviral-generated universal 41BB-CD3ζ-CAR T cells. While non-viral manufacture was successful and in vitro cytotoxic function was comparable, in vivo inhibition of human leukemia in xenograft murine models was not superior to lentiviral products. Non-viral approaches offer attractive prospects for sophisticated editing and precise CAR insertion and may offer valuable therapeutic options, but careful preclinical evaluation and well-designed clinical trials benchmarked against existing lentiviral approaches are recommended.",
+      "date": "2026-Nov",
+      "doi": "10.1016/j.ymthe.2026.10.038",
+      "conference": "ASGCT",
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42995495/",
+      "sowhat": "Virus-free CAR-T insertion achieves comparable efficacy to lentiviral vectors, potentially overcoming manufacturing bottlenecks."
+    },
+    {
+      "source": "pubmed",
       "pmid": "42992542",
       "title": "Application of Mechanistic Modeling to Support Dose-Relevant Decision Making for CAR-T Cell Therapy in Oncology: A Systematic Scoping Review.",
       "journal": "Clinical and translational science",
@@ -757,6 +771,20 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42013999/",
       "sowhat": "In vivo CAR-T expansion using biocompatible materials and engineered bacteria offers manufacturing-free alternative for solid tumor treatment."
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43161430",
+      "title": "RNA therapeutics expanded: recent advances and emerging platforms.",
+      "journal": "Science China. Life sciences",
+      "authors": "Zhang C, Zhang B",
+      "abstract": "RNA therapeutics have undergone substantial expansion in recent years, building upon the clinical success of mRNA vaccines. Key advances include antibody-oligonucleotide conjugates (AOCs) for improved extrahepatic delivery, personalized mRNA vaccines for oncology and HIV, in vivo mRNA-based CAR T-cell engineering, and programmable RNA editing platforms that enable precise and reversible transcript correction. These developments highlight the versatility of RNA-based approaches, which combine target specificity with relatively rapid design and manufacturing cycles, offering potential utility across oncology, infectious diseases, genetic disorders, and autoimmune conditions. Integration of artificial intelligence and machine learning is further accelerating progress in delivery optimization and target prediction. This review provides an update on recent technological and clinical developments in RNA therapeutics, with emphasis on emerging platforms and the translational challenges that remain to be addressed.",
+      "date": "2026-Dec",
+      "doi": "10.1126/science.adr8470",
+      "conference": null,
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161430/",
+      "sowhat": "In vivo mRNA-CAR-T engineering enables faster, simpler cell therapy manufacturing versus ex vivo approaches."
     },
     {
       "source": "pubmed",
