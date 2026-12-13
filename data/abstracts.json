@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-12T21:54:51.305059+00:00",
-  "count": 81,
+  "fetched_at": "2026-12-13T20:58:59.432466+00:00",
+  "count": 82,
   "abstracts": [
     {
       "source": "pubmed",
@@ -1023,6 +1023,20 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/41490421/",
       "sowhat": "In vivo CAR-T engineering bypasses costly ex vivo manufacturing by reprogramming patient T cells directly, dramatically improving scalability and accessibility."
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43178804",
+      "title": "In vivo CAR-T cell engineering: delivery platforms, cellular pharmacology, and clinical translation.",
+      "journal": "Frontiers in immunology",
+      "authors": "Xu J, Yuan Q, Li J, Man X, Yu H et al.",
+      "abstract": "Chimeric antigen receptor T-cell (CAR-T) therapy actively rebuilds major histocompatibility complex (MHC)-independent antigen recognition, enabling autonomous cellular expansion, tissue trafficking, and durable memory that have transformed the treatment of B-cell malignancies and multiple myeloma. However, conventional autologous CAR-T therapy relies on a bespoke ex vivo workflow-spanning leukapheresis, gene transfer, expansion, and release testing-that imposes severe treatment delays, batch variability, and restricted global access. In vivo CAR-T engineering aims to overcome these logistical barriers by directly programming endogenous T cells within the patient using targeted viral vectors, lipid nanoparticles, or genome-editing platforms. Bridging foundational receptor pharmacology with clinical evidence in oncology and autoimmunity, with preclinical evidence in fibrosis, we highlight that beyond classical resistance mechanisms-such as antigen escape, T-cell dysfunction, and immunosuppressive solid-tumor microenvironments-the clinical translation of in vivo CAR-T therapy remains bottlenecked by critical unresolved hurdles. Specifically, systemic vectors face extensive hepatic sequestration, off-target myeloid transduction, low programming efficiency in unstimulated T cells, host anti-vector immunity, and a narrow therapeutic window governed by uncontrolled in situ expansion without lymphodepletion. Ultimately, while in situ generation of functional CAR-T cells is clinically feasible, attaining therapeutic equivalence to established ex vivo products necessitates next-generation immune-evasive targeting and tunable genetic circuits. Rather than uniformly supplanting ex vivo modalities, in vivo CAR-T platforms will maximize clinical benefit by aligning pharmacokinetic persistence with disease pathophysiology-deploying transient messenger RNA (mRNA) nanocarriers for autoimmune and fibrotic disorders while reserving integrating vectors for durable oncologic surveillance.",
+      "date": "2026",
+      "doi": "10.1182/bloodadvances.2023009961",
+      "conference": null,
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178804/",
+      "sowhat": "In vivo CAR-T engineering via viral vectors and LNPs eliminates manufacturing delays, enabling direct patient T-cell programming and broader clinical access."
     },
     {
       "source": "pubmed",
