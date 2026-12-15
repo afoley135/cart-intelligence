@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T21:10:44.886091+00:00",
-  "count": 1407,
+  "fetched_at": "2026-12-15T00:41:11.925873+00:00",
+  "count": 1408,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22807,6 +22807,23 @@
       "claim_type": "Composition + Method",
       "novelty_summary": "This patent presents a TCR-like antibody with picomolar affinity (KD ≤3.1E-09M) targeting the AFP158-166/HLA-A02*01 complex, integrated into chimeric antigen receptor (CAR) constructs for immunotherapy. The competitive significance lies in combining high-affinity MHC-peptide recognition with CAR-T engineering to target hepatocellular carcinoma, offering improved specificity and potency over conventional peptide-MHC targeting approaches in adoptive cell therapy.",
       "relevant": true
+    },
+    {
+      "id": "WO2026253733.A1",
+      "title": "Recombinant viral particle having a CD3-binding domain and a CD7-binding domain on its surface",
+      "abstract": "Provided is a recombinant viral particle, comprising a CD3-binding domain and a CD7-binding domain on the surface thereof. Further provided are a method for preparing the recombinant viral particle and a use thereof.",
+      "assignee": "ORICELL THERAPEUTICS CO LTD [CN]; 原启生物科技（上海）有限责任公司",
+      "watchlist_company": "Oricell Therapeutics",
+      "filing_date": "",
+      "patent_number": "WO2026253733A1",
+      "application_number": "2026253733",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/WO2026253733A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent discloses a recombinant viral particle displaying dual T-cell targeting domains (CD3 and CD7 binding) on its surface, representing a novel dual-targeting delivery platform. This addresses a key challenge in cell and gene therapy by enabling simultaneous engagement of distinct T-cell epitopes, potentially improving targeting specificity and reducing off-target effects in CAR-T and engineered T-cell applications.",
+      "relevant": true,
+      "title_original": "PARTICULE VIRALE RECOMBINANTE AYANT UN DOMAINE DE LIAISON À CD3 ET UN DOMAINE DE LIAISON À CD7 À SA SURFACE"
     }
   ]
 }
