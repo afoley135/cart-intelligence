@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-15T00:32:28.427097+00:00",
-  "count": 81,
+  "fetched_at": "2026-12-16T03:01:11.353694+00:00",
+  "count": 80,
   "abstracts": [
     {
       "source": "pubmed",
@@ -528,11 +528,11 @@
       "authors": "Zhou L, Renauer PA, Tang K, Li S, Luo Z et al.",
       "abstract": "Chimeric antigen receptor (CAR)-T cell therapy has transformed the treatment of haematological malignancies, but its efficacy remains limited by multiple negative regulatory mechanisms intrinsic to T cells1-4. Here we perform a high-throughput in vivo CAR-T double-knockout (DKO) CRISPR screen, and identify multiple DKO gene pairs that are both effective and synergistic. The top pair, NR4A1-SOCS3 DKO, has multiple favourable immunological features. Whole-transcriptome profiling and in vivo single-cell RNA sequencing reveal that NR4A1-SOCS3 DKO specifically upregulates metabolic pathways in CAR-T cells, which show significantly higher metabolic fitness and mitochondrial activity. NR4A1-SOCS3 DKO CAR-T cells and T cells exhibit exceptionally potent antitumour efficacy and long-term tumour control across different tumour models without compromising safety features. NR4A1-SOCS3 DKO outperforms several benchmark single-gene and dual-gene modifications in T cells and CAR-T cells5-9. These data demonstrate high-throughput in vivo CAR-T DKO screening for rapid discovery of combination targets, and establish NR4A1-SOCS3 as a promising pair of intracellular checkpoints to engineer high-performance CAR-T therapies against cancer.",
       "date": "2026-Nov",
-      "doi": "10.1186/1471-2105-14-244",
+      "doi": "10.1093/genetics/iyad031",
       "conference": null,
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42983097/",
-      "sowhat": "Abstract not available"
+      "sowhat": "In vivo double-knockout screen identifies NR4A1-SOCS3 pair boosting CAR-T metabolic fitness and antitumor efficacy synergistically."
     },
     {
       "source": "pubmed",
@@ -704,34 +704,6 @@
     },
     {
       "source": "pubmed",
-      "pmid": "42352518",
-      "title": "In Vivo CAR-Based Immune Cell Engineering: Future Applications and Challenges in Malignant Glioma.",
-      "journal": "Cancers",
-      "authors": "Yamaguchi J, Bergquist A, Lu J, Lakshmanachetty S, Khan SH et al.",
-      "abstract": "Chimeric antigen receptor (CAR)-T cell therapy has achieved remarkable success in hematologic malignancies, and its development is being actively pursued across a broad range of cancer types. However, current CAR-T cell therapies rely on ex vivo engineering, which presents significant logistical, temporal, and biological limitations. In vivo CAR-T cell engineering is emerging as a new paradigm that may overcome these challenges by enabling the direct reprogramming of immune cells within the patient through the administration of CAR-encoding vectors. This approach represents an off-the-shelf form of autologous immune therapy. Advances in viral engineering and nanotechnology have enabled the development of diverse CAR delivery platforms that not only deliver CAR constructs but also facilitate the delivery of gene-editing components, such as Cas9, allowing for more sophisticated in vivo genetic modifications. Some of these approaches have already entered clinical evaluation and have shown promising early results in hematologic malignancies, with clinical trials in solid tumors now underway. However, the application of in vivo-engineered CAR-T cell therapies to malignant glioma remains largely unexplored, reflecting challenges distinct from those encountered in hematologic malignancies. In this review, we discuss these challenges and potential strategies to address them, while highlighting recent progress in in vivo CAR-T cell engineering.",
-      "date": "2026-Jun",
-      "doi": "10.1215/15228517-2007-045",
-      "conference": null,
-      "preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42352518/",
-      "sowhat": "In vivo CAR-T engineering via viral vectors offers off-the-shelf autologous therapy, circumventing ex vivo manufacturing bottlenecks in glioma."
-    },
-    {
-      "source": "pubmed",
-      "pmid": "42170676",
-      "title": "Engineering precision oncology: Targeting tumors and immune cells with lentiviral vectors.",
-      "journal": "Molecular therapy. Oncology",
-      "authors": "Rossi J, Martinello C, Sorrentino R, Guyonnet-Duperat V, Amintas S et al.",
-      "abstract": "Lentiviral vectors (LVs) are emerging as versatile tools for the efficient and stable delivery of therapeutic genes. Although VSV-G-pseudotyped LVs remain the standard for ex vivo genetic engineering, their broad tropism and serum sensitivity limit their applicability for in vivo cancer therapy, where precise targeting is essential for efficacy and safety. This review synthesizes two decades of advances in LV pseudotyping, comparing natural viral envelopes, engineered targeting strategies, and multicomponent glycoprotein systems that reshape vector tropism. We discussed donor-derived envelopes such as measles virus, baboon endogenous retrovirus, Nipah virus, and Sindbis virus, highlighting their value for transducing hematopoietic, immune, and tumor cells. We also examined next-generation retargeting innovations, including engineered receptor-binding domains, display of cytokines or antibody fragments, and VSV-G mutants that ablate natural receptor interactions, to enhance specificity for T cells, B cells, hematopoietic stem cells, and tumor-associated antigens. Finally, we review the recent emergence of engineered virus-like particles (VLPs) as precision tools for in vivo delivery of CRISPR-Cas9, base-editing, and prime-editing complexes. Collectively, these advances position receptor-targeted lentiviral and VLP systems as promising platforms for the next generation of precision oncology, enabling selective in vivo CAR T/NK cell generation, targeted tumor modification, and cell-restricted gene editing.",
-      "date": "2026-Jun",
-      "doi": "10.1016/j.omtn.2024.102318",
-      "conference": "ASGCT",
-      "preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42170676/",
-      "sowhat": "Engineered lentiviral vectors enable precise in vivo targeting of tumor and immune cells, advancing CAR-T delivery beyond ex vivo limitations."
-    },
-    {
-      "source": "pubmed",
       "pmid": "42368666",
       "title": "Advancements in delivery systems for in vivo chimeric antigen receptor T-cell therapy in urological diseases.",
       "journal": "Current urology",
@@ -757,6 +729,20 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42013999/",
       "sowhat": "In vivo CAR-T expansion using biocompatible materials and engineered bacteria offers manufacturing-free alternative for solid tumor treatment."
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43187665",
+      "title": "Blockade of CD95/CD95L death signaling enhances CAR-T cell persistence and antitumor efficacy.",
+      "journal": "Leukemia",
+      "authors": "He B, Scheller M, Wang L, Sauer T, Chen Q et al.",
+      "abstract": "Anti-CD19 chimeric antigen receptor T (CAR-T) cell therapy induces high response rates in B-cell malignancies, yet insufficient in vivo persistence remains a major cause of relapse. Here, we show that CAR-T cells express high levels of CD95 (FAS) and rapidly upregulate CD95 ligand (CD95L) upon antigen encounter, rendering them susceptible to activation-induced cell death (AICD) during repeated stimulation. Using CRISPR/Cas9-mediated gene editing during manufacturing, we generated CD95-deficient CAR-T cells that retained CAR expression and effector functions, but were resistant to CD95L-mediated apoptosis. CD95 knockout improved CAR-T cell survival and sustained antitumor activity under serial antigen challenge. Pharmacologic neutralization of CD95L with APG101 (asunercept), a soluble CD95-Fc fusion protein, protected CAR-T cells from AICD by suppressing caspase-8/-3 activation. APG101 preserved effector memory‑phenotype CAR-T subsets during repeated tumor challenge, and enhanced in vivo CAR-T cell persistence and tumor control without detectable direct effects on tumor cell viability. Additionally, CAR-T cells derived from chronic lymphocytic leukemia patients exhibited elevated CD95 expression and heightened apoptosis sensitivity, which was mitigated by APG101. Together, these data identify CD95-CD95L signaling as a key survival checkpoint limiting CAR-T persistence and support transient CD95L blockade as a rational strategy to enhance durable CAR-T efficacy.",
+      "date": "2026-Dec",
+      "doi": "10.1038/s41375-020-0873-2",
+      "conference": null,
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187665/",
+      "sowhat": "CD95 knockout CAR-T cells overcome activation-induced death, enhancing persistence and antitumor efficacy in B-cell malignancies."
     },
     {
       "source": "pubmed",

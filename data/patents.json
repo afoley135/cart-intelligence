@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-15T00:41:11.925873+00:00",
-  "count": 1408,
+  "fetched_at": "2026-12-16T03:09:47.661474+00:00",
+  "count": 1409,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22824,6 +22824,22 @@
       "novelty_summary": "The patent discloses a recombinant viral particle displaying dual T-cell targeting domains (CD3 and CD7 binding) on its surface, representing a novel dual-targeting delivery platform. This addresses a key challenge in cell and gene therapy by enabling simultaneous engagement of distinct T-cell epitopes, potentially improving targeting specificity and reducing off-target effects in CAR-T and engineered T-cell applications.",
       "relevant": true,
       "title_original": "PARTICULE VIRALE RECOMBINANTE AYANT UN DOMAINE DE LIAISON À CD3 ET UN DOMAINE DE LIAISON À CD7 À SA SURFACE"
+    },
+    {
+      "id": "US20260393136.A1",
+      "title": "METHODS FOR PROVIDING INTERCELLULAR COMMUNICATION",
+      "abstract": "[0000]    To introduce material to cells, contemporary medicinal constructs rely on the uptake mechanisms of the cell membrane. This puts major restrictions on the types of utilizable materials (e.g., charge compatible), specifications (e.g., 100 nanometer scale or less) and organizations (mostly simplistic spheroids); this is the regime of nanoparticles, protein/peptide conjugates etc. However, the focus and novelty of the innovation presented are constructs which can still achieve this membrane interaction to connect to cells yet the constructs themselves remain outside of the cell, thus establishing a network by which to transfer materials. These can surpass the aforementioned limitations as well as create entirely new application spaces as these new constructs enable different desired distribution patterns and exchanged material.",
+      "assignee": "RETHINK64 BIONETWORKS PBC [US]; ReThink64 Bionetworks PBC",
+      "watchlist_company": "Create Medicines",
+      "filing_date": "",
+      "patent_number": "US20260393136A1",
+      "application_number": "20260393136",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/US20260393136A1",
+      "data_type": "patent",
+      "claim_type": "Method (process)",
+      "novelty_summary": "The patent describes constructs that establish intercellular communication networks by remaining extracellular while still interacting with cell membranes to enable material transfer between cells, circumventing traditional nanoparticle and cellular uptake limitations. This approach could enable new therapeutic modalities for cell engineering by facilitating inter-cell communication and material exchange without requiring direct cellular internalization, potentially applicable to CAR-T networking and coordinated immune responses.",
+      "relevant": true
     }
   ]
 }

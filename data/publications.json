@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-15T00:32:07.428818+00:00",
-  "count": 189,
+  "fetched_at": "2026-12-16T03:00:48.387474+00:00",
+  "count": 191,
   "publications": [
     {
       "source": "pubmed",
@@ -288,6 +288,36 @@
       "category": "Review article"
     },
     {
+      "source": "pubmed",
+      "pmid": "43189328",
+      "title": "Next-generation CAR therapies enabled by mRNA engineering and delivery.",
+      "journal": "Acta pharmaceutica Sinica. B",
+      "authors": "Zhao Q, Wen Q, Pu P, Xu C, Hu Q et al.",
+      "abstract": "Chimeric antigen receptor (CAR)-T cell therapy represents a landmark achievement in cancer immunotherapy. While viral vector-based CAR-T platforms have demonstrated remarkable clinical efficacy, their complex manufacturing processes and integration-related risks have motivated exploration of alternative approaches. Among them, mRNA-engineered CAR therapies offer distinctive advantages, enabling the generation of CAR-modified cells ex vivo or in vivo without permanent genomic alteration. The transient expression of mRNA not only enhances safety management but also provides flexibility for dose control and repeated administration. The achievement of this approach relies on advances in preparation technologies and optimization of key design parameters. This review summarizes the critical techniques supporting mRNA-engineered CAR-T therapy, including ex vivo electroporation methods, in vivo lipid nanoparticle (LNP) delivery systems, and mRNA design and optimization strategies. Building on these technological foundations, we further analyze the remaining translational barriers and highlight emerging opportunities that may accelerate the clinical development and broader application of mRNA-engineered CAR Therapies.",
+      "date": "2026-12",
+      "doi": "10.1016/j.apsb.2026.09.001",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189328/",
+      "sowhat": "mRNA-engineered CAR therapies enable safer, transient expression alternatives to viral vector integration for in vivo applications.",
+      "category": "Review article"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43187665",
+      "title": "Blockade of CD95/CD95L death signaling enhances CAR-T cell persistence and antitumor efficacy.",
+      "journal": "Leukemia",
+      "authors": "He B, Scheller M, Wang L, Sauer T, Chen Q et al.",
+      "abstract": "Anti-CD19 chimeric antigen receptor T (CAR-T) cell therapy induces high response rates in B-cell malignancies, yet insufficient in vivo persistence remains a major cause of relapse. Here, we show that CAR-T cells express high levels of CD95 (FAS) and rapidly upregulate CD95 ligand (CD95L) upon antigen encounter, rendering them susceptible to activation-induced cell death (AICD) during repeated stimulation. Using CRISPR/Cas9-mediated gene editing during manufacturing, we generated CD95-deficient CAR-T cells that retained CAR expression and effector functions, but were resistant to CD95L-mediated apoptosis. CD95 knockout improved CAR-T cell survival and sustained antitumor activity under serial antigen challenge. Pharmacologic neutralization of CD95L with APG101 (asunercept), a soluble CD95-Fc fusion protein, protected CAR-T cells from AICD by suppressing caspase-8/-3 activation. APG101 preserved effector memory‑phenotype CAR-T subsets during repeated tumor challenge, and enhanced in vivo CAR-T cell persistence and tumor control without detectable direct effects on tumor cell viability. Additionally, CAR-T cells derived from chronic lymphocytic leukemia patients exhibited elevated CD95 expression and heightened apoptosis sensitivity, which was mitigated by APG101. Together, these data identify CD95-CD95L signaling as a key survival checkpoint limiting CAR-T persistence and support transient CD95L blockade as a rational strategy to enhance durable CAR-T efficacy.",
+      "date": "2026-12",
+      "doi": "10.1038/s41375-020-0873-2",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187665/",
+      "sowhat": "CD95 knockout enhances CAR-T persistence and efficacy by preventing activation-induced cell death during repeated tumor challenge.",
+      "category": "Clinical data"
+    },
+    {
       "source": "biorxiv",
       "pmid": null,
       "title": "Non-viral PDCD1 locus-directed hYP218 CAR T cells with enhanced anti-tumor activity against mesothelin-positive solid tumors",
@@ -316,6 +346,21 @@
       "url": "https://doi.org/10.64898/2026.11.22.768365",
       "sowhat": "Gyps vultures share a homozygous stop codon in CYP2C45, explaining diclofenac sensitivity but irrelevant to CAR-T development.",
       "category": "Preclinical data"
+    },
+    {
+      "source": "biorxiv",
+      "pmid": null,
+      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
+      "journal": "bioRxiv (preprint)",
+      "authors": "Goodier, K. D., Zhu, Y., Wei, C., Jiang, Z., Jiang, Y. et al.",
+      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19+ B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
+      "date": "2026-11-18",
+      "doi": "10.64898/2026.11.16.767176",
+      "mesh_terms": [],
+      "preprint": true,
+      "url": "https://doi.org/10.64898/2026.11.16.767176",
+      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
+      "category": "Manufacturing / process"
     },
     {
       "source": "biorxiv",
@@ -406,21 +451,6 @@
       "url": "https://doi.org/10.64898/2026.10.30.763005",
       "sowhat": "Abstract not available",
       "category": "Clinical data"
-    },
-    {
-      "source": "pubmed",
-      "pmid": "43100566",
-      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering.",
-      "journal": "bioRxiv : the preprint server for biology",
-      "authors": "Goodier KD, Zhu Y, Wei C, Jiang Z, Jiang Y et al.",
-      "abstract": "In vivo generation of chimeric antigen receptor (CAR) T cells could bypass the complex manufacturing required for conventional cell therapies, but systemic gene delivery remains limited by off-target exposure and inefficient access to target immune cells. Here, we develop VINCIT (Virus-Incorporated Niche for Cellular ImmunoTherapy), an injectable nanofiber-hydrogel composite that establishes a localized immune-engineering niche for CAR T cell generation in vivo. VINCIT spatially retains viral vectors while recruiting endogenous immune cells, enabling local transduction of T cells, after which the engineered T cells enter the circulation. VINCIT spatially confines transgene expression compared with intravenous viral delivery and markedly enhances T cell transduction compared with subcutaneously injected free virus. VINCIT is compatible with both adeno-associated and lentiviral vectors, and CAR T cells generated in vivo exhibit antigen-specific effector responses and mediate CD19 + B cell depletion. In a humanized mouse model of lymphoma, a single VINCIT administration produces sustained tumor control and extends median survival from 32 to 110 days. Mechanistically, efficient CAR T cell generation requires coordinated interactions among multiple immune populations, with neutrophil depletion markedly reducing cellular recruitment and subsequent T cell programming. These findings establish a localized biomaterial niche for spatially controlled in vivo immune cell engineering.",
-      "date": "2026-11",
-      "doi": "10.64898/2026.11.16.767176",
-      "mesh_terms": [],
-      "preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100566/",
-      "sowhat": "VINCIT enables localized in vivo CAR-T engineering, reducing off-target exposure while improving manufacturing efficiency.",
-      "category": "Manufacturing / process"
     },
     {
       "source": "pubmed",
