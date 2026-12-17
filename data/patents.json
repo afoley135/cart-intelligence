@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16T17:35:50.415430+00:00",
-  "count": 1409,
+  "fetched_at": "2026-12-17T13:06:36.519058+00:00",
+  "count": 1413,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22840,6 +22840,74 @@
       "claim_type": "Method (process)",
       "novelty_summary": "The patent describes constructs that establish intercellular communication networks by remaining extracellular while still interacting with cell membranes to enable material transfer between cells, circumventing traditional nanoparticle and cellular uptake limitations. This approach could enable new therapeutic modalities for cell engineering by facilitating inter-cell communication and material exchange without requiring direct cellular internalization, potentially applicable to CAR-T networking and coordinated immune responses.",
       "relevant": true
+    },
+    {
+      "id": "EP4852936.A1",
+      "title": "Extracorporeal Transfection of Immune Effector Cells",
+      "abstract": "",
+      "assignee": "NANOCELL THERAPEUTICS HOLDINGS B V [NL]; NanoCell Therapeutics Holdings B.V.",
+      "watchlist_company": "Nanocell Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4852936A1",
+      "application_number": "4852936",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4852936A1",
+      "data_type": "patent",
+      "claim_type": "Method (process)",
+      "novelty_summary": "This patent covers ex vivo transfection of immune effector cells, likely describing methods for engineering T cells or other immune cells outside the body prior to therapeutic administration. The competitive significance for in vivo CAR-T lies in the complementary ex vivo manufacturing approach, which addresses cell engineering efficiency and scalability—a key bottleneck in CAR-T cell therapy production.",
+      "relevant": true,
+      "title_original": "EXTRAKORPORALE TRANSFEKTION VON IMMUNEFFEKTORZELLEN"
+    },
+    {
+      "id": "WO2026249383.A1",
+      "title": "Anti-idiotypic antibodies",
+      "abstract": "The present invention generally relates to anti-idiotypic antibodies, in particular anti-idiotypic single-domain antibodies, for inhibiting binding of a target antibody to its target antigen. In addition, the present invention relates to fusion polypeptides and activatable antibodies comprising such anti-idiotypic antibodies, as well as polynucleotides encoding such antibodies or fusion polypeptides, and vectors and host cells comprising such polynucleotides. The invention further relates to methods for producing the antibodies or fusion polypeptides, and to methods of using them in the treatment of disease.",
+      "assignee": "HOFFMANN LA ROCHE [CH]; HOFFMANN LA ROCHE [US]; F. HOFFMANN-LA ROCHE AG",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "WO2026249383A1",
+      "application_number": "2026249383",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/WO2026249383A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent discloses anti-idiotypic single-domain antibodies (sdAbs) designed to inhibit binding of target antibodies to their antigens, with applications in fusion polypeptides and activatable antibody formats. While potentially applicable to CAR-T immunotherapy as a regulatory mechanism, the patent's core focus on general anti-idiotypic antibody technology does not specifically address CAR-T cell engineering, in vivo persistence, or T cell-specific delivery challenges that define the CAR-T competitive landscape.",
+      "relevant": true,
+      "title_original": "ANTICORPS ANTI-IDIOTYPIQUES"
+    },
+    {
+      "id": "EP4853268.A1",
+      "title": "Optimized SpCas9 Proteins for Efficient Genome Editing in Eukaryotic Cells",
+      "abstract": "",
+      "assignee": "INTEGRATED DNA TECH INC [US]; Integrated DNA Technologies, Inc.",
+      "watchlist_company": "Integra Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4853268A1",
+      "application_number": "4853268",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4853268A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "This patent describes optimized SpCas9 proteins engineered for improved genome editing efficiency in eukaryotic cells. The competitive significance for in vivo CAR-T lies in enhanced CRISPR-based gene editing tools that could improve the precision and efficiency of CAR-T cell engineering, particularly for multiplexed edits (e.g., knockout of inhibitory genes while inserting CAR constructs).",
+      "relevant": true,
+      "title_original": "OPTIMIERTE SPCAS9-PROTEINE ZUR EFFIZIENTEN GENOMEDITIERUNG IN EUKARYOTISCHEN ZELLEN"
+    },
+    {
+      "id": "EP4854775.A1",
+      "title": "ROR1-antigen-binding protein and use thereof",
+      "abstract": "The present application relates to an isolated antigen-binding protein, which is capable of binding to ROR1. The isolated antigen-binding protein comprises at least one CDR in a variable region of an antibody heavy chain. The present application further provides a pharmaceutical composition comprising the antigen-binding protein, a chimeric antigen receptor, an immunoconjugate, a nucleic acid encoding the antigen-binding protein, a vector containing the nucleic acid molecule, and a cell containing the vector. The present application also provides a use of the antigen-binding protein in preventing, diagnosing, and/or treating a disease.",
+      "assignee": "ORICELL THERAPEUTICS CO LTD [CN]; Oricell Therapeutics Co., Ltd.",
+      "watchlist_company": "Oricell Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4854775A1",
+      "application_number": "4854775",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4854775A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent describes isolated ROR1-binding antigen-binding proteins with defined CDR regions in antibody heavy chains, presented as standalone therapeutics and as components in chimeric antigen receptors (CARs) for cell therapy. The competitive significance lies in enabling ROR1-targeted CAR-T cell therapy for ROR1+ malignancies, particularly solid tumors and hematologic cancers where ROR1 is pathologically expressed, offering an alternative target to established CAR-T programs.",
+      "relevant": true,
+      "title_original": "ROR1-ANTIGENBINDENDES PROTEIN UND VERWENDUNG DAVON"
     }
   ]
 }
