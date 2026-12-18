@@ -1,7 +1,21 @@
 {
-  "fetched_at": "2026-12-17T12:57:52.629895+00:00",
-  "count": 81,
+  "fetched_at": "2026-12-18T11:55:55.013523+00:00",
+  "count": 82,
   "abstracts": [
+    {
+      "source": "pubmed",
+      "pmid": "42670153",
+      "title": "Isolating T-Cell Potent Lentiviral Vector Subpopulations through Rational Design of Nanofiber Anion-Exchange Adsorbents.",
+      "journal": "Biotechnology and bioengineering",
+      "authors": "Pamenter G, Ovari G, Kulkarni A, Williams-Fegredo T, Knevelman C et al.",
+      "abstract": "Generation of CAR-T cell therapies relies predominantly on lentiviral vectors (LVs). As in vivo CAR-T trials progress, demand for larger quantities of higher-potency LV is expected. However, primary capture by anion-exchange chromatography (AIEX) remains a major manufacturing bottleneck from use of adsorbents not tailored to LVs, leading to complex binding phenomena such as time-dependent product loss and a heterogenous two-peak elution profile arising from two distinct LV subpopulations (Peak 1 and Peak 2). Current industry practice is to collect both peaks to maximize total product recovery. Yet peak-specific differences in product potency and demand for higher purity products for use in in vivo CAR-T cell therapy will likely drive a need to separate these LV species. Electrospun nanofibers offer a promising next-generation adsorbent for addressing these challenges, making it essential to understand how Q-nanofiber design affects LV recovery and Peak 1/Peak 2 selectivity. This work indicates that Peak 1 and Peak 2 LVs differ in their T-cell transduction potency. Despite generating higher numbers of CD3+GFP+ T cells at low doses, Peak 1 sees reducing T-cell viability and %CD3+GFP+ cells at higher doses, likely from an inhibitory effect of VSV-G vesicles that are co-eluted with Peak 1 LV during AIEX. In contrast, Peak 2 LV maintained increasing %CD3+GFP+ T cells and high viability across doses. A Q-nanofiber adsorbent enabling high-recovery AIEX while increasing LV peak separation was therefore required to isolate the more potent Peak 2 LV subpopulation. Increasing nanofiber porosity (0.4-0.6 v/v) enhanced LV recovery by reducing time-dependent loss, whereas Peak Separation increased with ligand density and nanofiber diameter. An optimal Q-nanofiber structure was therefore identified and validated across two LV batches, achieving high recovery (64%-82%) while isolating Peak 2 LV from the major VSV-G elution.",
+      "date": "2027-Jan",
+      "doi": "10.1038/mt.2012.194",
+      "conference": null,
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42670153/",
+      "sowhat": "Rational nanofiber design enables selective isolation of potent lentiviral vector subpopulations, addressing critical CAR-T manufacturing bottleneck."
+    },
     {
       "source": "pubmed",
       "pmid": "42890454",
@@ -900,20 +914,6 @@
     },
     {
       "source": "pubmed",
-      "pmid": "42670153",
-      "title": "Isolating T-Cell Potent Lentiviral Vector Subpopulations through Rational Design of Nanofiber Anion-Exchange Adsorbents.",
-      "journal": "Biotechnology and bioengineering",
-      "authors": "Pamenter G, Ovari G, Kulkarni A, Williams-Fegredo T, Knevelman C et al.",
-      "abstract": "Generation of CAR-T cell therapies relies predominantly on lentiviral vectors (LVs). As in vivo CAR-T trials progress, demand for larger quantities of higher-potency LV is expected. However, primary capture by anion-exchange chromatography (AIEX) remains a major manufacturing bottleneck from use of adsorbents not tailored to LVs, leading to complex binding phenomena such as time-dependent product loss and a heterogenous two-peak elution profile arising from two distinct LV subpopulations (Peak 1 and Peak 2). Current industry practice is to collect both peaks to maximize total product recovery. Yet peak-specific differences in product potency and demand for higher purity products for use in in vivo CAR-T cell therapy will likely drive a need to separate these LV species. Electrospun nanofibers offer a promising next-generation adsorbent for addressing these challenges, making it essential to understand how Q-nanofiber design affects LV recovery and Peak 1/Peak 2 selectivity. This work indicates that Peak 1 and Peak 2 LVs differ in their T-cell transduction potency. Despite generating higher numbers of CD3+GFP+ T cells at low doses, Peak 1 sees reducing T-cell viability and %CD3+GFP+ cells at higher doses, likely from an inhibitory effect of VSV-G vesicles that are co-eluted with Peak 1 LV during AIEX. In contrast, Peak 2 LV maintained increasing %CD3+GFP+ T cells and high viability across doses. A Q-nanofiber adsorbent enabling high-recovery AIEX while increasing LV peak separation was therefore required to isolate the more potent Peak 2 LV subpopulation. Increasing nanofiber porosity (0.4-0.6 v/v) enhanced LV recovery by reducing time-dependent loss, whereas Peak Separation increased with ligand density and nanofiber diameter. An optimal Q-nanofiber structure was therefore identified and validated across two LV batches, achieving high recovery (64%-82%) while isolating Peak 2 LV from the major VSV-G elution.",
-      "date": "2026-Aug",
-      "doi": "10.1002/bit.70360",
-      "conference": null,
-      "preprint": false,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42670153/",
-      "sowhat": "Abstract not available"
-    },
-    {
-      "source": "pubmed",
       "pmid": "42665641",
       "title": "The landscape for in vivo CAR T cell therapies.",
       "journal": "Nature reviews. Drug discovery",
@@ -1009,6 +1009,20 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/41490421/",
       "sowhat": "In vivo CAR-T engineering bypasses costly ex vivo manufacturing by reprogramming patient T cells directly, dramatically improving scalability and accessibility."
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43201171",
+      "title": "Baseline lactate dehydrogenase and early CAR-T expansion as translational biomarkers after axicabtagene ciloleucel in large B-cell lymphoma.",
+      "journal": "Frontiers in immunology",
+      "authors": "Carbonell D, Castilla L, Sánchez-Pérez D, Parra J, Bañón J et al.",
+      "abstract": "CD19-directed CAR-T cell therapy has improved outcomes in relapsed/refractory large B-cell lymphoma, but relapse and treatment failure remain frequent. Biomarkers integrating baseline disease burden with early in vivo CAR-T activity may help identify patients at increased risk after infusion.",
+      "date": "2026",
+      "doi": "10.1038/s43018-024-00768-3",
+      "conference": null,
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201171/",
+      "sowhat": "Kite's axicabtagene: lactate dehydrogenase and early CAR-T expansion predict relapse risk in lymphoma."
     },
     {
       "source": "pubmed",
