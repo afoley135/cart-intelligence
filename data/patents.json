@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T12:25:36.576109+00:00",
-  "count": 1413,
+  "fetched_at": "2026-12-19T12:00:29.237647+00:00",
+  "count": 1416,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22908,6 +22908,55 @@
       "novelty_summary": "The patent describes isolated ROR1-binding antigen-binding proteins with defined CDR regions in antibody heavy chains, presented as standalone therapeutics and as components in chimeric antigen receptors (CARs) for cell therapy. The competitive significance lies in enabling ROR1-targeted CAR-T cell therapy for ROR1+ malignancies, particularly solid tumors and hematologic cancers where ROR1 is pathologically expressed, offering an alternative target to established CAR-T programs.",
       "relevant": true,
       "title_original": "ROR1-ANTIGENBINDENDES PROTEIN UND VERWENDUNG DAVON"
+    },
+    {
+      "id": "AU2025282630.A1",
+      "title": "COMPLEMENT C5-BINDING PROTEIN",
+      "abstract": "The present invention relates to: a novel anti-C5 antibody that completely inhibits the activity of complement C5 by significantly reducing free C5 (unbound C5); and use thereof. The anti-C5 antibody according to the present invention can significantly reduce the concentration of free C5 in serum and simultaneously inhibit the classical and alternative pathways of a complement system. In addition, the anti-C5 antibody according to the present invention stably inhibited complement activity of both pathways even when the serum ratio was increased in in vitro hemolytic assays, and exhibits an excellent inhibitory effect compared to previously known antibodies, and such an inhibitory effect was consistently observed even under clinical conditions with high serum concentrations. Therefore, the anti-C5 antibody of the present invention can be effectively used for the prevention or treatment of various autoimmune diseases, including myasthenia gravis, age-related macular degeneration, and par",
+      "assignee": "IMMUNABS INC; IMMUNABS INC.",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "AU2025282630A1",
+      "application_number": "2025282630",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/AU2025282630A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "A novel anti-C5 monoclonal antibody that achieves complete inhibition of complement C5 activity by significantly reducing free C5 concentration while simultaneously blocking both classical and alternative complement pathways. The competitive significance for in vivo CAR-T therapy lies in potential mitigation of complement-mediated adverse effects (cytokine release syndrome, complement activation-related pseudoautoimmunity) that can limit CAR-T efficacy and safety, though direct CAR-T application is not explicitly claimed.",
+      "relevant": true
+    },
+    {
+      "id": "EP4854771.A1",
+      "title": "Fusion Protein with Dual Functional Domain and Uses Thereof",
+      "abstract": "The present invention relates to a dual functional domain structure and uses thereof. The dual functional domain according to the present invention comprises a first domain that binds to a disease site-specific expressing protein and a second domain that binds to a disease-specific expressing protein. In this case, the first domain serves to mask the function of a drug in non-disease sites, thereby enabling disease site-specific drug delivery. In addition, the first domain is separated by a proteolytic enzyme specifically expressed at a disease site to induce drug activity and exhibit drug activity in a disease site-specific manner. Furthermore, a multispecific fusion protein comprising the dual functional domain structure can be designed in various forms to include various functions. Therefore, the dual functional domain structure and the multispecific fusion protein comprising the same according to the present invention can be used for various applications as alternatives to conventi",
+      "assignee": "TRIOAR INC [KR]; Trioar, Inc.",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4854771A1",
+      "application_number": "4854771",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4854771A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "The invention describes a dual functional domain fusion protein structure where a first domain masks drug function at non-disease sites and is cleaved by disease-site-specific proteolytic enzymes, while a second domain enables disease-specific targeting. This represents a novel targeted drug delivery platform with potential application to CAR-T engineering through conditional activation mechanisms and disease-site-specific functionality.",
+      "relevant": true,
+      "title_original": "FUSIONSPROTEIN MIT DUALER FUNKTIONELLER DOMÄNE UND VERWENDUNGEN DAVON"
+    },
+    {
+      "id": "AU2025304682.A1",
+      "title": "ANTIGEN-BINDING PROTEIN TARGETING CD7 AND APPLICATION THEREOF",
+      "abstract": "Provided is an isolated antigen-binding protein, comprising at least one CDR in an antibody heavy chain variable region VH. The VH comprises an amino acid sequence set forth in any one of SEQ ID NO: 170, SEQ ID NO: 171, and SEQ ID NO: 172. Also provided are an antigen chimeric receptor of the antigen-binding protein, and use thereof in the treatment of tumors.",
+      "assignee": "ORICELL THERAPEUTICS CO LTD; ORICELL THERAPEUTICS CO., LTD.",
+      "watchlist_company": "Oricell Therapeutics",
+      "filing_date": "",
+      "patent_number": "AU2025304682A1",
+      "application_number": "2025304682",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/AU2025304682A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent discloses isolated antigen-binding proteins (antibodies) targeting CD7 with specific VH sequences (SEQ ID NOs 170-172), and their incorporation into chimeric antigen receptors (CARs) for tumor treatment. The novelty lies in the specific CD7-targeting binding domains and their application in CAR constructs, which is significant for CAR-T therapy as CD7 is an emerging target for hematologic malignancies, offering potential differentiation from existing CD19/CD5-focused approaches.",
+      "relevant": true
     }
   ]
 }
