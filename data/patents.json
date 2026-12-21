@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-20T12:17:18.829714+00:00",
-  "count": 1416,
+  "fetched_at": "2026-12-21T14:36:12.604443+00:00",
+  "count": 1417,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22957,6 +22957,23 @@
       "claim_type": "Composition + Method",
       "novelty_summary": "The patent discloses isolated antigen-binding proteins (antibodies) targeting CD7 with specific VH sequences (SEQ ID NOs 170-172), and their incorporation into chimeric antigen receptors (CARs) for tumor treatment. The novelty lies in the specific CD7-targeting binding domains and their application in CAR constructs, which is significant for CAR-T therapy as CD7 is an emerging target for hematologic malignancies, offering potential differentiation from existing CD19/CD5-focused approaches.",
       "relevant": true
+    },
+    {
+      "id": "EP4854869.A1",
+      "title": "Reverse Transcriptase of Modified Avian Myeloblastoma Virus",
+      "abstract": "[0001]    Provided is an avian myeloblastosis virus (AMV) reverse transcriptase selected from any of (I) to (III) below. (I) An AMV reverse transcriptase including an amino acid sequence described by SEQ ID NO: 6, in which amino the acid sequence contains the amino acid substitution described in (1); (1) a substitution where an amino acid residue corresponding to the leucine residue at position 476 of SEQ ID NO: 6 is substituted with a glutamine residue. (II) An AMV reverse transcriptase exhibiting enzymatic activity and including an amino acid sequence that includes any one or more of a substitution, a deletion, an insertion, and an addition of one or several amino acid residues at one or several positions other than the amino acid substitution indicated in (1) above, the amino acid sequence being amino acids described by SEQ ID NO: 6 and including the amino acid substitution described in (1) above. (III) An AMV reverse transcriptase exhibiting enzymatic activity and including an amin",
+      "assignee": "TOSOH CORP [JP]; Tosoh Corporation",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "EP4854869A1",
+      "application_number": "4854869",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/EP4854869A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "The patent describes engineered avian myeloblastosis virus (AMV) reverse transcriptase variants with specific amino acid substitutions (notably L476Q) designed to modify enzymatic properties. While reverse transcriptase is fundamental to retroviral vector production used in CAR-T cell manufacturing, this disclosure focuses on the enzyme itself rather than novel CAR-T constructs, delivery mechanisms, or therapeutic applications, limiting its direct competitive significance for in vivo CAR-T therapies.",
+      "relevant": true,
+      "title_original": "REVERSE TRANSKRIPTASE DES MODIFIZIERTEN AVIAN-MYELOBLASTOMAVIRUS"
     }
   ]
 }
