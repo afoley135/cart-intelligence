@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T14:36:12.604443+00:00",
-  "count": 1417,
+  "fetched_at": "2026-12-22T13:51:29.127552+00:00",
+  "count": 1419,
   "patents": [
     {
       "id": "WO2026060032.A2",
@@ -22974,6 +22974,38 @@
       "novelty_summary": "The patent describes engineered avian myeloblastosis virus (AMV) reverse transcriptase variants with specific amino acid substitutions (notably L476Q) designed to modify enzymatic properties. While reverse transcriptase is fundamental to retroviral vector production used in CAR-T cell manufacturing, this disclosure focuses on the enzyme itself rather than novel CAR-T constructs, delivery mechanisms, or therapeutic applications, limiting its direct competitive significance for in vivo CAR-T therapies.",
       "relevant": true,
       "title_original": "REVERSE TRANSKRIPTASE DES MODIFIZIERTEN AVIAN-MYELOBLASTOMAVIRUS"
+    },
+    {
+      "id": "US20260402206.A1",
+      "title": "A METHOD FOR CIRCUMVENTING PRE-EXISTING ANTI-PEG ANTIBODIES IN THE HUMAN BODY",
+      "abstract": "[0000]    The present invention discloses a method for circumventing pre-existing anti-PEG antibodies in the human body and the use of a terminal hydroxyl-modified PEGylated nanocarrier in the preparation of a drug that circumvents pre-existing anti-PEG antibodies in the human body. The present invention also discloses a terminal hydroxyl-modified PEGylated nanocarrier and a nanoformulation comprising the same. The terminal hydroxyl-modified PEGylated nanocarrier and nanoformulation according to the present invention have a low binding to pre-existing anti-PEG antibodies in the human body, so that they can circumvent being rapidly cleared in the human blood and better exert the therapeutic effect. In addition, the terminal hydroxyl-modified PEGylated nanocarrier and nanoformulation can reduce complement activation by circumventing a binding to pre-existing anti-PEG antibodies in human blood, thereby alleviating side effects such as clinical injection reactions.",
+      "assignee": "UNIV FUDAN [CN]; Fudan University",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "US20260402206A1",
+      "application_number": "20260402206",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/US20260402206A1",
+      "data_type": "patent",
+      "claim_type": "Composition + Method",
+      "novelty_summary": "The patent discloses terminal hydroxyl-modified PEGylated nanocarriers designed to evade pre-existing anti-PEG antibodies in human circulation, enabling improved in vivo persistence and therapeutic efficacy. This addresses a significant challenge in nanomedicine delivery—the accelerated blood clearance (ABC) phenomenon—which is relevant for delivering cell therapy products, gene therapy vectors, and immunotherapeutics that require sustained circulation.",
+      "relevant": true
+    },
+    {
+      "id": "US20260403975.A1",
+      "title": "HYPERACTIVE TRANSPOSONS AND TRANSPOSASES",
+      "abstract": "[0000]    The present invention relates to a polypeptide comprising a piggyBac transposase or a fragment or a derivative thereof having transposase function comprising at least one amino acid substitution. Further, the present invention relates to a transposable element comprising a piggy Bac or piggy Bac-like left repeat sequence and left internal repeat sequence, wherein the left internal repeat sequence comprises at least one nucleotide modification. Furthermore, the present invention relates to a kit comprising the above transposase and/or transposable element. In addition, the present invention relates to a targeting system comprising the above transposase and/or transposable element.",
+      "assignee": "PROBIOGEN AG [DE]; PROBIOGEN AG",
+      "watchlist_company": "Addition Therapeutics",
+      "filing_date": "",
+      "patent_number": "US20260403975A1",
+      "application_number": "20260403975",
+      "source": "EPO OPS",
+      "url": "https://patents.google.com/patent/US20260403975A1",
+      "data_type": "patent",
+      "claim_type": "Composition of matter",
+      "novelty_summary": "The patent discloses engineered hyperactive piggyBac transposases with amino acid substitutions and modified transposable elements with nucleotide modifications to the left internal repeat sequences. These enhanced transposition systems improve gene transfer efficiency and stability, which is relevant for non-viral gene delivery in cell therapy applications, particularly for engineering primary T cells where viral vectors present immunogenicity or manufacturing challenges.",
+      "relevant": true
     }
   ]
 }
