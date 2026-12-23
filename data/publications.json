@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T13:42:47.991502+00:00",
-  "count": 195,
+  "fetched_at": "2026-12-23T13:40:36.554784+00:00",
+  "count": 198,
   "publications": [
     {
       "source": "pubmed",
@@ -151,6 +151,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/41490421/",
       "sowhat": "In vivo CAR-T engineering via viral and nonviral vectors bypasses costly ex vivo manufacturing, unlocking scalability.",
       "category": "Review article"
+    },
+    {
+      "source": "biorxiv",
+      "pmid": null,
+      "title": "An endogenous viral capsid-derived gene in the nervous systems of coleoid cephalopods",
+      "journal": "bioRxiv (preprint)",
+      "authors": "Varma, A., Bozhanova, N. G., Morris, J. F., Looger, L. L.",
+      "abstract": "Cephalopods like octopus and squid are eccentric marine mollusks that showcase numerous unique properties and behaviors. Here we discover and characterize another cephalopod novelty: a highly conserved family of endogenous viral elements (EVEs) derived from ancestral parvoviral capture events. These elements are homologous to the capsid (cap) protein of adeno-associated viruses (AAVs) and are strongly selected for at the amino acid level to have full coding sequences homologous to the VP1 or VP2 isoforms of the AAV cap protein. These EVEs, which we call cephAAVs, are enriched in nervous tissue, especially in a region considered to be the cephalopod homolog of the vertebrate hippocampus. The protein products of these EVEs are predicted to be compatible with formation of AAV nucleocapsid-like structures. We speculate that cephAAVs might form capsid-like structures carrying nucleic acid cargo, as with the captured retroviral capsid elements Arc (vertebrates) and dArc (arthropods), two independently repurposed retrotransposons that form virus-like capsids that carry mRNA cargo between cells.",
+      "date": "2026-12-14",
+      "doi": "10.64898/2026.12.11.773465",
+      "mesh_terms": [],
+      "preprint": true,
+      "url": "https://doi.org/10.64898/2026.12.11.773465",
+      "sowhat": "Cephalopod endogenous AAV-derived capsids suggest natural nervous system targeting mechanisms worth exploring for CAR-T delivery optimization.",
+      "category": "Preclinical data"
     },
     {
       "source": "pubmed",
@@ -391,6 +406,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43224448/",
       "sowhat": "In vivo CAR-T demonstrates clinical feasibility for r/r DLBCL, potentially overcoming manufacturing access barriers versus conventional approaches.",
       "category": "Clinical data"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43229658",
+      "title": "Engineering lipid nanoparticles for cell-selective and complementary RNA delivery.",
+      "journal": "Journal of liposome research",
+      "authors": "Ma Y, Huang X, Yan Y, Gao W, Xia Y",
+      "abstract": "Engineering lipid nanoparticles (LNPs) with controlled cellular tropism is essential for precise RNA delivery and multifunctional therapeutic applications. Here, we developed an engineered LNP platform integrating formulation optimization and antibody-mediated surface functionalization to enable complementary delivery of distinct RNA cargos. Anti-CD5 functionalization redirected LNP-mediated mRNA delivery toward T cells, enabling in vivo generation of functional CD19 CAR-T cells and achieving approximately 70% and 90% B cell depletion in peripheral blood and bone marrow, respectively. In parallel, an unconjugated LNP formulation with preferential myeloid cell uptake facilitated BAFF-targeting siRNA delivery, reducing Tnfsf13b expression by approximately 60% in vitro and suppressing circulating BAFF in vivo. We then evaluated the complementary LNP systems in lupus-prone MRL/lpr mice, where sequential CAR mRNA and BAFF siRNA delivery coordinated B cell depletion and reconstitution, with disease control sustained over 90 days. These findings highlight the potential of LNP formulation and surface engineering to modulate cellular delivery profiles and enable complementary RNA delivery for immune-cell modulation.LNP composition screening identifies an efficient formulation for CAR mRNA delivery.Anti-CD5 functionalization redirects LNP tropism toward T cells in vivo.Untargeted LNPs preferentially deliver RNA to myeloid immune populations.Sequential CAR mRNA and BAFF siRNA delivery reshapes B cell reconstitution.Engineered LNP delivery provides sustained disease control in lupus-prone mice.",
+      "date": "2026-12",
+      "doi": "10.1080/08982104.2026.2782149",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229658/",
+      "sowhat": "LNP platform enables targeted in vivo CAR-T generation via antibody-functionalized mRNA delivery to T cells.",
+      "category": "Manufacturing / process"
     },
     {
       "source": "biorxiv",
@@ -1336,6 +1366,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42915066/",
       "sowhat": "Abstract not available",
       "category": "Manufacturing / process"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43227847",
+      "title": "What drives investment in cell and gene therapy? Evidence from a global investor survey of 100 investors.",
+      "journal": "Cytotherapy",
+      "authors": "Bezverbnaya K, Mangrati S, Goonewardene A, Gigi V, Kili S et al.",
+      "abstract": "The Business Development and Finance Committee at the International Society for Cell and Gene Therapy, in collaboration with Truist Securities, conducted a survey of investor sentiment towards the cell and gene therapy (CGT) sector from November 9 to December 8, 2025. This study followed 2 previous surveys from 2018 and 2021 and captured longitudinal changes in investment outlook, with a more nuanced response profiling based on different categories of participating funds. The findings validated a recalibration of investor attitudes since the height of capital flow into biotechnology during the global pandemic and revealed hesitation among respondents regarding anticipated future investment in CGT. In vivo CAR T and gene editing technologies attracted the most investor attention among potential technology solutions, whereas oncology, orphan diseases, and autoimmune conditions led among target indications for CGT. Survey respondents prioritized clinically significant data along with manufacturing and scale-up when evaluating new assets. Manufacturing challenges, competition from other modalities, safety risks, and commercial viability were top concerns for investors. These investor priorities reflected a shift to later-stage company funding observed broadly in biotechnology over the same time period and aligned with increasing investor awareness of the complexities of CGT asset commercialization.",
+      "date": "2026-09",
+      "doi": "10.1016/j.jcyt.2026.103014",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227847/",
+      "sowhat": "Investor enthusiasm for in vivo CAR-T waning post-pandemic despite remaining top-tier attention.",
+      "category": "Review article"
     },
     {
       "source": "biorxiv",
