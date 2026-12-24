@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T13:40:36.554784+00:00",
-  "count": 198,
+  "fetched_at": "2026-12-24T13:00:21.202482+00:00",
+  "count": 200,
   "publications": [
     {
       "source": "pubmed",
@@ -421,6 +421,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43229658/",
       "sowhat": "LNP platform enables targeted in vivo CAR-T generation via antibody-functionalized mRNA delivery to T cells.",
       "category": "Manufacturing / process"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43233967",
+      "title": "Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers.",
+      "journal": "Med (New York, N.Y.)",
+      "authors": "Li C, Gou H, Fang W, Yang J, Li J et al.",
+      "abstract": "Claudin 18.2 (CLDN18.2) is an established therapeutic target in gastric cancer/gastroesophageal junction (GC/GEJ) adenocarcinoma and pancreatic cancer (PC). We evaluated the safety and preliminary efficacy of IMC002, a CLDN18.2-targeted chimeric antigen receptor T cell therapy.",
+      "date": "2026-12",
+      "doi": "10.1016/j.medj.2026.101391",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233967/",
+      "sowhat": "VHH-based anti-CLDN18.2 CAR-T demonstrates clinical viability in solid tumors beyond hematologic malignancies.",
+      "category": "Clinical data"
     },
     {
       "source": "biorxiv",
@@ -1381,6 +1396,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43227847/",
       "sowhat": "Investor enthusiasm for in vivo CAR-T waning post-pandemic despite remaining top-tier attention.",
       "category": "Review article"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43233710",
+      "title": "Characterization of lentiviral vector products using orthogonal measurements.",
+      "journal": "Cytotherapy",
+      "authors": "Izac JR, He Z, Tian L, Kwee E, Audhithan S et al.",
+      "abstract": "Lentiviral vectors (LVVs) are crucial tools in CAR-T cell therapy, and there is an increase in clinical trials using in vivo lentiviral vectors. LVVs are single-stranded RNA retroviruses that is used to insert genetic material into host cells. With growing demands for new and improved LVV and cell and gene therapies (CGTs), optimizing downstream manufacturing to obtain purer products with a high functional titer is crucial. Measuring the titer and quality of these 80-120 nm viruses often poses great challenges, including potential contamination of other biological components of similar size, such as extracellular vesicles (EVs). Currently, LVV titer measurement methods include p24 ELISA, PCR and cell transduction. In this study, we assessed five different preparations of lentivirus from four vendors. We compared the physical titers (measured via ELISA, ddPCR, microfluidic resistive pulse sensing (RPS) and flow virometry) with transduction titers (measured via ddPCR and flow cytometry). Transduction titers were determined by transducing HEK293 and SupT1 cells with LVVs followed by ddPCR to determine the LVV genome copies per cell or flow cytometry to determine green fluorescent protein positive cells. We found that RPS yielded the highest physical titers for all preparations due to counting other contaminating nonviral nanoparticles as LVV, whereas the genome titer was found to be the lowest titer among the physical titers. We developed a novel flow virometry assay with distinct antibodies to discriminate LVV and EV populations within LVV products. The combination of these methods can be used for assessing the quality and therefore the safety of the LVV preparation, such as contamination of free p24, EVs and residual packaging plasmid DNA. This study identified significant inter-manufacturer variance in LVV titration; despite the use of the same terminology across certificates of analysis, the manufacturers deployed discordant analytical assays. Our findings underscored the critical need for standardized terminology and measurement methodologies within the LVV biomanufacturing sector. This study has significant implications on LVV biomanufacturing and highlights the need for measurement standards and reference materials for CGT.",
+      "date": "2026-09",
+      "doi": "10.1016/j.jcyt.2026.103012",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233710/",
+      "sowhat": "Orthogonal LVV characterization methods essential for ensuring manufacturing quality and purity in clinical CAR-T production.",
+      "category": "Manufacturing / process"
     },
     {
       "source": "biorxiv",
