@@ -1,15 +1,14 @@
 {
-  "fetched_at": "2026-12-28T15:14:34.309305+00:00",
+  "fetched_at": "2026-12-29T14:18:55.649325+00:00",
   "count": 358,
   "studies": [
     {
-      "nct_id": "NCT08012355",
-      "title": "Study to Evaluate the Safety, Pharmacokinetics, and Preliminary Efficacy of SAR447998 in Adults With Refractory Systemic Lupus Erythematosus or Rheumatoid Arthritis",
-      "sponsor": "Sanofi",
-      "modality": "Not reported",
+      "nct_id": "NCT07333573",
+      "title": "A Hypoxia-Inducible CAR-T Cell Targeting AXL and CD73 for Advanced Gastric Cancer",
+      "sponsor": "Shanghai Zhongshan Hospital",
+      "modality": "Bispecific TCE",
       "conditions": [
-        "Systemic Lupus Erythematosus",
-        "Rheumatoid Arthritis"
+        "Stage IV Gastric Cancer"
       ],
       "phase": [
         "PHASE1",
@@ -17,54 +16,24 @@
       ],
       "status": "RECRUITING",
       "interventions": [
-        "SAR447998"
+        "XW-LTH-03 Infusion"
       ],
       "primary_outcomes": [
-        "Part 1 & 2: Number of Participants with Treatment-emergent Adverse Events (TEAEs) and Adverse Events (AEs)",
-        "Part 1 & 2: Number of participants with Clinically Significant Abnormalities in Clinical Laboratories, Vital Signs and Electrocardiogram (ECG)"
+        "Incidence of Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+        "Incidence of Dose-Limiting Toxicities (DLTs)",
+        "Maximum Tolerated Dose (MTD) or Recommended Phase II Dose (RP2D)"
       ],
-      "enrollment": 45,
-      "start_date": "2026-12-07",
+      "enrollment": 42,
+      "start_date": "2026-01-24",
       "first_posted": "",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "countries": [
-        "France"
+        "China"
       ],
-      "summary": "The purpose of this study is to evaluate the safety, pharmacokinetics (PK), pharmacodynamics (PD), and efficacy of SAR447998 for patients with systemic lupus erythematosus (SLE) or rheumatoid arthritis (RA).",
-      "url": "https://clinicaltrials.gov/study/NCT08012355",
+      "summary": "This is a single-arm, open-label clinical study evaluating the safety and preliminary efficacy of a novel hypoxia-inducible, bispecific CD73/AXL-targeting CAR-T cell product, XW-LTH-03, in patients with stage IV gastric cancer (GC). The primary objective is to assess the safety and tolerability of XW-LTH-03 infusions. Secondary objectives include the evaluation of its antitumor efficacy and the characterization of its pharmacokinetic profile by measuring the in vivo expansion and persistence of the CAR-T cells. Exploratory analyses aim to identify potential biomarkers associated with clinical response and toxicity, as well as to investigate the cellular and molecular mechanisms underlying potential treatment resistance.",
+      "url": "https://clinicaltrials.gov/study/NCT07333573",
       "asset_name": null,
-      "sowhat": "Sanofi expands CAR-T into autoimmune diseases, signaling industry pivot beyond oncology indications."
-    },
-    {
-      "nct_id": "NCT07765966",
-      "title": "Phase 1 Dose Escalation Study of RXIM002 in Autoimmune Cytopenias",
-      "sponsor": "RiboX Therapeutics Ltd.",
-      "modality": "Not reported",
-      "conditions": [
-        "Immune Thrombocytopenia (ITP)"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "RXIM002"
-      ],
-      "primary_outcomes": [
-        "Incidence of treatment-emergent adverse events",
-        "Dose-limiting toxicities (DLTs)"
-      ],
-      "enrollment": 27,
-      "start_date": "2027-02-01",
-      "first_posted": "",
-      "last_updated": "2026-12-28",
-      "countries": [
-        "United States"
-      ],
-      "summary": "The Phase 1 is to evaluate the safety, pharmacokinetics, pharmacodynamics, and preliminary efficacy of RXIM002 in patients with relapsed or refractory autoimmune cytopenias.",
-      "url": "https://clinicaltrials.gov/study/NCT07765966",
-      "asset_name": null,
-      "sowhat": "RiboX expands beyond oncology into autoimmune space, testing non-CAR-T approach for treatment-resistant ITP."
+      "sowhat": "Hypoxia-engineered bispecific CAR-T expands addressable solid tumor market beyond hematologic malignancies."
     },
     {
       "nct_id": "NCT06252402",
@@ -98,40 +67,68 @@
       "sowhat": "Bispecific TCE targets both HIV and CMV, potentially addressing viral persistence and immune reconstitution in AIDS."
     },
     {
-      "nct_id": "NCT08014123",
-      "title": "Virus-specific T Cells to Augment Bispecific Therapy in Lymphoma (VITAL)",
-      "sponsor": "Baylor College of Medicine",
-      "modality": "Bispecific TCE",
+      "nct_id": "NCT07765966",
+      "title": "Phase 1 Dose Escalation Study of RXIM002 in Autoimmune Cytopenias",
+      "sponsor": "RiboX Therapeutics Ltd.",
+      "modality": "Not reported",
       "conditions": [
-        "Lymphoma",
-        "B Cell Lymphoma",
-        "Epstein Barr Virus",
-        "CAR T Cell Therapy",
-        "Multivirus-Specific T Cells"
+        "Immune Thrombocytopenia (ITP)"
       ],
       "phase": [
-        "PHASE1",
-        "PHASE2"
+        "PHASE1"
       ],
       "status": "NOT_YET_RECRUITING",
       "interventions": [
-        "Treatment Arm A"
+        "RXIM002"
       ],
       "primary_outcomes": [
-        "Safety: Determine the safety of intravenous infusions of allogeneic multivirus-specific T cells (MVSTs) administered in combination with glofitamab in patients with relapsed/refractory large B-cell lymphoma.",
-        "Efficacy: To evaluate the antitumor activity of allogeneic MVSTs administered in combination with glofitamab as measured by complete response rate."
+        "Incidence of treatment-emergent adverse events",
+        "Dose-limiting toxicities (DLTs)"
       ],
-      "enrollment": 21,
-      "start_date": "2027-01",
+      "enrollment": 27,
+      "start_date": "2027-02-01",
       "first_posted": "",
       "last_updated": "2026-12-28",
       "countries": [
         "United States"
       ],
-      "summary": "This study is for patients that have a type of blood cancer called large B-cell lymphoma (LBCL) which has come back or has not gone away after treatment.\n\nT cells are white blood cells that fight infections and cancer. Glofitamab is a type of drug called a bispecific antibody. One end of the drug sticks to a marker on lymphoma cells called CD20. The other end sticks to T cells. By bringing the two cells together, glofitamab helps T cells kill lymphoma cells. Glofitamab works well for some people. But in many people the lymphoma does not go away, or it comes back. One reason may be that after many cancer treatments, a person's own T cells are tired or weak.\n\nMultivirus-specific T cells (MVSTs) are strong, healthy T cells. They are grown at Baylor College of Medicine from the blood of healthy donors. In the lab, they are trained to fight 4 common viruses: Epstein-Barr virus (EBV), cytomegalovirus (CMV), adenovirus and BK virus. The cells are frozen and stored in a bank, so they are ready to use right away.\n\nIn this study, the investigators are not using the MVSTs to treat a virus. Instead, the investigators hope glofitamab can use these strong donor T cells to attack the lymphoma. In lab tests, MVSTs given with a bispecific antibody killed lymphoma cells much better than T cells taken from blood.\n\nMVSTs from this same bank have been given to people who had virus infections after a stem cell transplant. Most of these people had few side effects. The investigators do not yet know how safe MVSTs are when they are given with glofitamab.\n\nMVSTs are an investigational product. This means the FDA has not approved them. The FDA has approved glofitamab and obinutuzumab to treat some types of lymphoma. In this study, glofitamab and obinutuzumab are given the same way they are given in standard care.\n\nThe purpose of this study is to find out if it is safe to give MVSTs together with glofitamab. The investigators also want to find out how often the lymphoma goes away completely with this treatment. The investigators will also learn how long the MVSTs stay in the body, how they work, and how long any response lasts.",
-      "url": "https://clinicaltrials.gov/study/NCT08014123",
+      "summary": "The Phase 1 is to evaluate the safety, pharmacokinetics, pharmacodynamics, and preliminary efficacy of RXIM002 in patients with relapsed or refractory autoimmune cytopenias.",
+      "url": "https://clinicaltrials.gov/study/NCT07765966",
       "asset_name": null,
-      "sowhat": "Combining EBV-specific T cells with bispecific TCE addresses glofitamab resistance in relapsed/refractory B-cell lymphoma."
+      "sowhat": "RiboX expands beyond oncology into autoimmune space, testing non-CAR-T approach for treatment-resistant ITP."
+    },
+    {
+      "nct_id": "NCT08012355",
+      "title": "Study to Evaluate the Safety, Pharmacokinetics, and Preliminary Efficacy of SAR447998 in Adults With Refractory Systemic Lupus Erythematosus or Rheumatoid Arthritis",
+      "sponsor": "Sanofi",
+      "modality": "Not reported",
+      "conditions": [
+        "Systemic Lupus Erythematosus",
+        "Rheumatoid Arthritis"
+      ],
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "SAR447998"
+      ],
+      "primary_outcomes": [
+        "Part 1 & 2: Number of Participants with Treatment-emergent Adverse Events (TEAEs) and Adverse Events (AEs)",
+        "Part 1 & 2: Number of participants with Clinically Significant Abnormalities in Clinical Laboratories, Vital Signs and Electrocardiogram (ECG)"
+      ],
+      "enrollment": 45,
+      "start_date": "2026-12-07",
+      "first_posted": "",
+      "last_updated": "2026-12-28",
+      "countries": [
+        "France"
+      ],
+      "summary": "The purpose of this study is to evaluate the safety, pharmacokinetics (PK), pharmacodynamics (PD), and efficacy of SAR447998 for patients with systemic lupus erythematosus (SLE) or rheumatoid arthritis (RA).",
+      "url": "https://clinicaltrials.gov/study/NCT08012355",
+      "asset_name": null,
+      "sowhat": "Sanofi expands CAR-T into autoimmune diseases, signaling industry pivot beyond oncology indications."
     },
     {
       "nct_id": "NCT06248697",
@@ -192,6 +189,42 @@
       "url": "https://clinicaltrials.gov/study/NCT06327997",
       "asset_name": null,
       "sowhat": "Shanghai's mesothelin/MUC1 dual-targeting CAR-T shows early safety data for solid tumors, expanding competitive solid tumor approaches."
+    },
+    {
+      "nct_id": "NCT08014123",
+      "title": "Virus-specific T Cells to Augment Bispecific Therapy in Lymphoma (VITAL)",
+      "sponsor": "Baylor College of Medicine",
+      "modality": "Bispecific TCE",
+      "conditions": [
+        "Lymphoma",
+        "B Cell Lymphoma",
+        "Epstein Barr Virus",
+        "CAR T Cell Therapy",
+        "Multivirus-Specific T Cells"
+      ],
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "Treatment Arm A"
+      ],
+      "primary_outcomes": [
+        "Safety: Determine the safety of intravenous infusions of allogeneic multivirus-specific T cells (MVSTs) administered in combination with glofitamab in patients with relapsed/refractory large B-cell lymphoma.",
+        "Efficacy: To evaluate the antitumor activity of allogeneic MVSTs administered in combination with glofitamab as measured by complete response rate."
+      ],
+      "enrollment": 21,
+      "start_date": "2027-01",
+      "first_posted": "",
+      "last_updated": "2026-12-28",
+      "countries": [
+        "United States"
+      ],
+      "summary": "This study is for patients that have a type of blood cancer called large B-cell lymphoma (LBCL) which has come back or has not gone away after treatment.\n\nT cells are white blood cells that fight infections and cancer. Glofitamab is a type of drug called a bispecific antibody. One end of the drug sticks to a marker on lymphoma cells called CD20. The other end sticks to T cells. By bringing the two cells together, glofitamab helps T cells kill lymphoma cells. Glofitamab works well for some people. But in many people the lymphoma does not go away, or it comes back. One reason may be that after many cancer treatments, a person's own T cells are tired or weak.\n\nMultivirus-specific T cells (MVSTs) are strong, healthy T cells. They are grown at Baylor College of Medicine from the blood of healthy donors. In the lab, they are trained to fight 4 common viruses: Epstein-Barr virus (EBV), cytomegalovirus (CMV), adenovirus and BK virus. The cells are frozen and stored in a bank, so they are ready to use right away.\n\nIn this study, the investigators are not using the MVSTs to treat a virus. Instead, the investigators hope glofitamab can use these strong donor T cells to attack the lymphoma. In lab tests, MVSTs given with a bispecific antibody killed lymphoma cells much better than T cells taken from blood.\n\nMVSTs from this same bank have been given to people who had virus infections after a stem cell transplant. Most of these people had few side effects. The investigators do not yet know how safe MVSTs are when they are given with glofitamab.\n\nMVSTs are an investigational product. This means the FDA has not approved them. The FDA has approved glofitamab and obinutuzumab to treat some types of lymphoma. In this study, glofitamab and obinutuzumab are given the same way they are given in standard care.\n\nThe purpose of this study is to find out if it is safe to give MVSTs together with glofitamab. The investigators also want to find out how often the lymphoma goes away completely with this treatment. The investigators will also learn how long the MVSTs stay in the body, how they work, and how long any response lasts.",
+      "url": "https://clinicaltrials.gov/study/NCT08014123",
+      "asset_name": null,
+      "sowhat": "Combining EBV-specific T cells with bispecific TCE addresses glofitamab resistance in relapsed/refractory B-cell lymphoma."
     },
     {
       "nct_id": "NCT07932496",
@@ -295,11 +328,11 @@
       "first_posted": "",
       "last_updated": "2026-12-18",
       "countries": [
-        "United Kingdom",
+        "Netherlands",
         "United States",
         "Australia",
-        "Netherlands",
-        "Sweden"
+        "Sweden",
+        "United Kingdom"
       ],
       "summary": "This is a Phase 1/2, open-label, multi-center, dose escalation (Part 1), dose expansion (Part 2), and single repeat dose (Part 3) study to evaluate the safety, tolerability, efficacy, and PK/PD parameters of TSRA-196 in adults with the PiZZ genotype who have lung and/or liver disease associated with severe alpha-1 antitrypsin deficiency (AATD). After completion of 12 months post-dose in Part 1, Part 2, and Part 3 (if applicable), participants will enter the long-term follow-up (LTFU) part of the study and will be followed until 60 months after their last dose of TSRA-196.",
       "url": "https://clinicaltrials.gov/study/NCT07227207",
@@ -501,39 +534,6 @@
       "sowhat": "CARv3-TEAM-E demonstrates CAR-T feasibility in solid tumors, signaling industry pivot toward CNS malignancies beyond hematologic cancers."
     },
     {
-      "nct_id": "NCT07052305",
-      "title": "NT-I7 (Efineptakin Alfa), a Long-acting Human IL-7, Post-Lisocabtagene Maraleucel in Subjects With Relapsed/Refractory Large B-cell Lymphoma",
-      "sponsor": "Washington University School of Medicine",
-      "modality": "Not reported",
-      "conditions": [
-        "Large B-cell Lymphoma"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "NT-I7",
-        "Lisocabtagene maraleucel ."
-      ],
-      "primary_outcomes": [
-        "Incidence of adverse events",
-        "Maximum tolerated dose of NT-I7 (Dose Escalation only)",
-        "Recommended phase 2 dose of NT-I7 (Dose Escalation only)"
-      ],
-      "enrollment": 36,
-      "start_date": "2026-03-12",
-      "first_posted": "",
-      "last_updated": "2026-12-11",
-      "countries": [
-        "United States"
-      ],
-      "summary": "Diffuse large B-cell lymphoma is the most commonly occurring subtype of non-Hodgkin lymphoma, but treatment is often not curative, with as many as 50% of patients with adverse risk factors developing relapsed/refractory disease. CAR T-cell therapy has revolutionized modern cancer therapy, with lisocabtagene maraleucel FDA approved for second- or later-line treatment of relapsed/refractory large B-cell lymphoma.\n\nIL-7 plays a crucial role in T-cell homeostasis by inducing thymic differentiation, peripheral expansion, and extrathymic differentiation. It is the main regulator of T-cell hemostasis, inducing T-cell growth and proliferation in lymphopenic patients. There is data that suggests that exposure of T-cells to IL-7 may expand T-cells, prevent T-cell exhaustion, and improve effector functions.\n\nNT-I7 is a long-acting human IL-7 cytokine which has been shown in nonclinical studies to increase peripheral T-cells, antitumor efficacy, and tumor infiltrating lymphocytes, either as a monotherapy or in combination with chemo/radiotherapy and/or immune checkpoint inhibitors and CAR T therapy.\n\nThis study is testing the hypothesis that the administration of NT-I7 following liso-cel for subjects with relapsed/refractory large B-cell lymphoma (LBCL) will be safe and tolerable and may increase the expansion and persistence of liso-cel in vivo, which may result in increased tumor response rate and improved clinical outcomes.",
-      "url": "https://clinicaltrials.gov/study/NCT07052305",
-      "asset_name": null,
-      "sowhat": "IL-7 supplementation post-CAR-T could overcome persistence limitations and improve durable remission rates in refractory lymphoma."
-    },
-    {
       "nct_id": "NCT06623396",
       "title": "A Study of Mesothelin-Targeted CAR T-Cell Therapy in People With Esophagogastric Cancer or Malignant Peritoneal Mesothelioma",
       "sponsor": "Memorial Sloan Kettering Cancer Center",
@@ -572,36 +572,37 @@
       "sowhat": "Mesothelin CAR-T expands beyond hematologic malignancies into solid tumors with potential multi-indication applicability."
     },
     {
-      "nct_id": "NCT02932956",
-      "title": "Glypican 3-specific Chimeric Antigen Receptor Expressed in T Cells for Patients With Pediatric Solid Tumors (GAP)",
-      "sponsor": "Baylor College of Medicine",
+      "nct_id": "NCT07052305",
+      "title": "NT-I7 (Efineptakin Alfa), a Long-acting Human IL-7, Post-Lisocabtagene Maraleucel in Subjects With Relapsed/Refractory Large B-cell Lymphoma",
+      "sponsor": "Washington University School of Medicine",
       "modality": "Not reported",
       "conditions": [
-        "Liver Cancer"
+        "Large B-cell Lymphoma"
       ],
       "phase": [
         "PHASE1"
       ],
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "RECRUITING",
       "interventions": [
-        "GAP T cells",
-        "Cytoxan",
-        "Fludara"
+        "NT-I7",
+        "Lisocabtagene maraleucel ."
       ],
       "primary_outcomes": [
-        "Number of Patients with Dose Limiting Toxicity"
+        "Incidence of adverse events",
+        "Maximum tolerated dose of NT-I7 (Dose Escalation only)",
+        "Recommended phase 2 dose of NT-I7 (Dose Escalation only)"
       ],
-      "enrollment": 10,
-      "start_date": "2018-12-17",
+      "enrollment": 36,
+      "start_date": "2026-03-12",
       "first_posted": "",
       "last_updated": "2026-12-11",
       "countries": [
         "United States"
       ],
-      "summary": "This study enrolls patients who have GPC3-positive solid tumors currently. Patients may be considered if the cancer has come back, has not gone away after standard treatment or the patient cannot receive standard treatment. This research study uses special immune system cells called GAP T cells, a new experimental treatment.\n\nThe body has different ways of fighting infection and disease. No single way seems perfect for fighting cancers. This research study combines two different ways of fighting cancer: antibodies and T cells. Antibodies are types of proteins that protect the body from infectious diseases and possibly cancer. T cells, also called T lymphocytes, are special infection-fighting blood cells that can kill other cells, including cells infected with viruses and tumor cells. Both antibodies and T cells have been used to treat patients with cancers. They have shown promise, but have not been strong enough to cure most patients.\n\nInvestigators have found from previous research that they can put a new gene into T cells that will make them recognize cancer cells and kill them. In preclinical studies, the investigators made several genes called a chimeric antigen receptor (CAR), from an antibody called GC33 that recognizes glypican-3, a proteoglycan found on solid tumors including pediatric liver cancers (GPC3-CAR). This study will test T cells genetically engineered with a GPC3-CAR (GAP T cells) in patients with GPC3-positive solid tumors (currently only enrolling liver tumors).\n\nThe GAP T cells are an investigational product not approved by the Food and Drug Administration.\n\nThe purpose of this study is to find the biggest dose of GAP T cells that is safe, to see how long they last in the body, to learn what the side effects are and to see if the GAP T cells will help people with GPC3-positive solid tumors. This study enrolls patients who have GPC3-positive solid tumors (currently only enrolling liver tumors).",
-      "url": "https://clinicaltrials.gov/study/NCT02932956",
+      "summary": "Diffuse large B-cell lymphoma is the most commonly occurring subtype of non-Hodgkin lymphoma, but treatment is often not curative, with as many as 50% of patients with adverse risk factors developing relapsed/refractory disease. CAR T-cell therapy has revolutionized modern cancer therapy, with lisocabtagene maraleucel FDA approved for second- or later-line treatment of relapsed/refractory large B-cell lymphoma.\n\nIL-7 plays a crucial role in T-cell homeostasis by inducing thymic differentiation, peripheral expansion, and extrathymic differentiation. It is the main regulator of T-cell hemostasis, inducing T-cell growth and proliferation in lymphopenic patients. There is data that suggests that exposure of T-cells to IL-7 may expand T-cells, prevent T-cell exhaustion, and improve effector functions.\n\nNT-I7 is a long-acting human IL-7 cytokine which has been shown in nonclinical studies to increase peripheral T-cells, antitumor efficacy, and tumor infiltrating lymphocytes, either as a monotherapy or in combination with chemo/radiotherapy and/or immune checkpoint inhibitors and CAR T therapy.\n\nThis study is testing the hypothesis that the administration of NT-I7 following liso-cel for subjects with relapsed/refractory large B-cell lymphoma (LBCL) will be safe and tolerable and may increase the expansion and persistence of liso-cel in vivo, which may result in increased tumor response rate and improved clinical outcomes.",
+      "url": "https://clinicaltrials.gov/study/NCT07052305",
       "asset_name": null,
-      "sowhat": "Baylor expands in vivo CAR-T beyond hematologic malignancies into pediatric solid tumors via GPC3 targeting."
+      "sowhat": "IL-7 supplementation post-CAR-T could overcome persistence limitations and improve durable remission rates in refractory lymphoma."
     },
     {
       "nct_id": "NCT06198296",
@@ -641,83 +642,36 @@
       "sowhat": "IL-15/IL-21 armored CAR-T targets GPC3+ solid tumors, expanding in vivo potential beyond hematologic malignancies."
     },
     {
-      "nct_id": "NCT07549698",
-      "title": "Safety and Preliminary Efficacy of CTX112 in Adult Participants With Relapsed/Refractory Hematologic Autoimmune Disease",
-      "sponsor": "CRISPR Therapeutics AG",
-      "modality": "Ex vivo CAR-T",
+      "nct_id": "NCT02932956",
+      "title": "Glypican 3-specific Chimeric Antigen Receptor Expressed in T Cells for Patients With Pediatric Solid Tumors (GAP)",
+      "sponsor": "Baylor College of Medicine",
+      "modality": "Not reported",
       "conditions": [
-        "Warm Autoimmune Hemolytic Anemia (WAIHA)",
-        "ITP - Immune Thrombocytopenia",
-        "Warm Autoimmune Hemolytic Anemia",
-        "Immune Thrombocytopenic Purpura"
+        "Liver Cancer"
       ],
       "phase": [
         "PHASE1"
       ],
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "interventions": [
-        "CTX112"
+        "GAP T cells",
+        "Cytoxan",
+        "Fludara"
       ],
       "primary_outcomes": [
-        "To evaluate the safety of CTX112 in adult participants with refractory hematologic autoimmune diseases, including ITP or wAIHA."
+        "Number of Patients with Dose Limiting Toxicity"
       ],
-      "enrollment": 60,
-      "start_date": "2026-07-17",
+      "enrollment": 10,
+      "start_date": "2018-12-17",
       "first_posted": "",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "countries": [
-        "United States",
-        "Spain",
-        "Germany"
+        "United States"
       ],
-      "summary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1 trial evaluating the safety and preliminary efficacy of CTX112 or Zugocabtagene geleucel (zugo-cel) in adult participants with relapsed/refractory primary Immune Thrombocytopenia (ITP) and relapsed/refractory primary Warm Autoimmune Hemolytic Anemia (wAIHA).",
-      "url": "https://clinicaltrials.gov/study/NCT07549698",
+      "summary": "This study enrolls patients who have GPC3-positive solid tumors currently. Patients may be considered if the cancer has come back, has not gone away after standard treatment or the patient cannot receive standard treatment. This research study uses special immune system cells called GAP T cells, a new experimental treatment.\n\nThe body has different ways of fighting infection and disease. No single way seems perfect for fighting cancers. This research study combines two different ways of fighting cancer: antibodies and T cells. Antibodies are types of proteins that protect the body from infectious diseases and possibly cancer. T cells, also called T lymphocytes, are special infection-fighting blood cells that can kill other cells, including cells infected with viruses and tumor cells. Both antibodies and T cells have been used to treat patients with cancers. They have shown promise, but have not been strong enough to cure most patients.\n\nInvestigators have found from previous research that they can put a new gene into T cells that will make them recognize cancer cells and kill them. In preclinical studies, the investigators made several genes called a chimeric antigen receptor (CAR), from an antibody called GC33 that recognizes glypican-3, a proteoglycan found on solid tumors including pediatric liver cancers (GPC3-CAR). This study will test T cells genetically engineered with a GPC3-CAR (GAP T cells) in patients with GPC3-positive solid tumors (currently only enrolling liver tumors).\n\nThe GAP T cells are an investigational product not approved by the Food and Drug Administration.\n\nThe purpose of this study is to find the biggest dose of GAP T cells that is safe, to see how long they last in the body, to learn what the side effects are and to see if the GAP T cells will help people with GPC3-positive solid tumors. This study enrolls patients who have GPC3-positive solid tumors (currently only enrolling liver tumors).",
+      "url": "https://clinicaltrials.gov/study/NCT02932956",
       "asset_name": null,
-      "sowhat": "CRISPR advances ex vivo CAR-T beyond cancer into autoimmune diseases with single-dose potential."
-    },
-    {
-      "nct_id": "NCT07873931",
-      "title": "A Study of BMS-986553 in Participants With Refractory Autoimmune Diseases",
-      "sponsor": "Bristol-Myers Squibb",
-      "modality": "In vivo CAR-T",
-      "conditions": [
-        "Systemic Lupus Erythematosus",
-        "Sjögren's Disease",
-        "Rheumatoid Arthritis",
-        "Idiopathic Inflammatory Myopathies",
-        "Systemic Sclerosis",
-        "Lupus Nephritis"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "BMS-986553"
-      ],
-      "primary_outcomes": [
-        "Number of participants with treatment emergent adverse events (TEAEs)",
-        "Number of participants with serious adverse events (SAEs)",
-        "Number of participants with adverse events of special interest (AESIs)",
-        "Number of participants with clinically significant laboratory abnormalities",
-        "Number of participants with dose limiting toxicities (DLTs) that occur in DLT evaluation period"
-      ],
-      "enrollment": 60,
-      "start_date": "2026-12-31",
-      "first_posted": "",
-      "last_updated": "2026-12-10",
-      "countries": [
-        "Belgium",
-        "Germany",
-        "United States",
-        "France",
-        "Poland",
-        "Netherlands"
-      ],
-      "summary": "The purpose of this study is to evaluate the safety and tolerability of BMS-986553, CD19 in vivo Chimeric Antigen Receptor (CAR) T cells, in participants with refractory autoimmune diseases including systemic lupus erythematosus (SLE), idiopathic inflammatory myopathies (IIM), systemic sclerosis (SSc), rheumatoid arthritis (RA), and Sjögren's disease (SjD).",
-      "url": "https://clinicaltrials.gov/study/NCT07873931",
-      "asset_name": null,
-      "sowhat": "BMS expands in vivo CAR-T beyond oncology into multi-indication autoimmune diseases with single CD19-targeting approach."
+      "sowhat": "Baylor expands in vivo CAR-T beyond hematologic malignancies into pediatric solid tumors via GPC3 targeting."
     },
     {
       "nct_id": "NCT04846439",
@@ -751,6 +705,111 @@
       "url": "https://clinicaltrials.gov/study/NCT04846439",
       "asset_name": null,
       "sowhat": "Dual CAR-T targeting addresses transfusion refractoriness complications in leukemia patients, expanding beyond primary tumor control."
+    },
+    {
+      "nct_id": "NCT07873931",
+      "title": "A Study of BMS-986553 in Participants With Refractory Autoimmune Diseases",
+      "sponsor": "Bristol-Myers Squibb",
+      "modality": "In vivo CAR-T",
+      "conditions": [
+        "Systemic Lupus Erythematosus",
+        "Sjögren's Disease",
+        "Rheumatoid Arthritis",
+        "Idiopathic Inflammatory Myopathies",
+        "Systemic Sclerosis",
+        "Lupus Nephritis"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "BMS-986553"
+      ],
+      "primary_outcomes": [
+        "Number of participants with treatment emergent adverse events (TEAEs)",
+        "Number of participants with serious adverse events (SAEs)",
+        "Number of participants with adverse events of special interest (AESIs)",
+        "Number of participants with clinically significant laboratory abnormalities",
+        "Number of participants with dose limiting toxicities (DLTs) that occur in DLT evaluation period"
+      ],
+      "enrollment": 60,
+      "start_date": "2026-12-31",
+      "first_posted": "",
+      "last_updated": "2026-12-10",
+      "countries": [
+        "Poland",
+        "Belgium",
+        "Netherlands",
+        "United States",
+        "France",
+        "Germany"
+      ],
+      "summary": "The purpose of this study is to evaluate the safety and tolerability of BMS-986553, CD19 in vivo Chimeric Antigen Receptor (CAR) T cells, in participants with refractory autoimmune diseases including systemic lupus erythematosus (SLE), idiopathic inflammatory myopathies (IIM), systemic sclerosis (SSc), rheumatoid arthritis (RA), and Sjögren's disease (SjD).",
+      "url": "https://clinicaltrials.gov/study/NCT07873931",
+      "asset_name": null,
+      "sowhat": "BMS expands in vivo CAR-T beyond oncology into multi-indication autoimmune diseases with single CD19-targeting approach."
+    },
+    {
+      "nct_id": "NCT07549698",
+      "title": "Safety and Preliminary Efficacy of CTX112 in Adult Participants With Relapsed/Refractory Hematologic Autoimmune Disease",
+      "sponsor": "CRISPR Therapeutics AG",
+      "modality": "Ex vivo CAR-T",
+      "conditions": [
+        "Warm Autoimmune Hemolytic Anemia (WAIHA)",
+        "ITP - Immune Thrombocytopenia",
+        "Warm Autoimmune Hemolytic Anemia",
+        "Immune Thrombocytopenic Purpura"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "CTX112"
+      ],
+      "primary_outcomes": [
+        "To evaluate the safety of CTX112 in adult participants with refractory hematologic autoimmune diseases, including ITP or wAIHA."
+      ],
+      "enrollment": 60,
+      "start_date": "2026-07-17",
+      "first_posted": "",
+      "last_updated": "2026-12-10",
+      "countries": [
+        "United States",
+        "Germany",
+        "Spain"
+      ],
+      "summary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1 trial evaluating the safety and preliminary efficacy of CTX112 or Zugocabtagene geleucel (zugo-cel) in adult participants with relapsed/refractory primary Immune Thrombocytopenia (ITP) and relapsed/refractory primary Warm Autoimmune Hemolytic Anemia (wAIHA).",
+      "url": "https://clinicaltrials.gov/study/NCT07549698",
+      "asset_name": null,
+      "sowhat": "CRISPR advances ex vivo CAR-T beyond cancer into autoimmune diseases with single-dose potential."
+    },
+    {
+      "nct_id": "NCT07983807",
+      "title": "Precision Targeting of Hairy Cell Leukemia Using Chimeric Antigen Receptor T Cells",
+      "sponsor": "IRCCS San Raffaele",
+      "modality": "Not reported",
+      "conditions": [
+        "Hairy Cell Leukemia (HCL)"
+      ],
+      "phase": [],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "interventions": [],
+      "primary_outcomes": [
+        "To develop anti-BCR chimeric antigen receptors for precision targeting of HCL cells and spare normal B-cells"
+      ],
+      "enrollment": 3,
+      "start_date": "2023-12-05",
+      "first_posted": "",
+      "last_updated": "2026-12-09",
+      "countries": [
+        "Italy"
+      ],
+      "summary": "This is a biological study aimed at analyzing the in vitro and in vivo efficacy and safety of anti-IGHV4-34 chimeric antigen receptor T cells. To this purpose, blood and bone marrow samples will be collected from patients with HCL or HCLv expressing IGHV 4-34 gene at diagnosis or during follow-up. anti-IGHV4-34 chimeric antigen receptor T cells will be generated and tested.",
+      "url": "https://clinicaltrials.gov/study/NCT07983807",
+      "asset_name": null,
+      "sowhat": "Precision CAR-T targeting IGHV4-34 addresses unmet HCL niche with novel antigen selection strategy."
     },
     {
       "nct_id": "NCT03117751",
@@ -843,32 +902,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07804004",
       "asset_name": null,
       "sowhat": "CRISPR targets CNS autoimmunity with ex vivo CAR-T, expanding beyond hematologic malignancies into neurology."
-    },
-    {
-      "nct_id": "NCT07983807",
-      "title": "Precision Targeting of Hairy Cell Leukemia Using Chimeric Antigen Receptor T Cells",
-      "sponsor": "IRCCS San Raffaele",
-      "modality": "Not reported",
-      "conditions": [
-        "Hairy Cell Leukemia (HCL)"
-      ],
-      "phase": [],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "interventions": [],
-      "primary_outcomes": [
-        "To develop anti-BCR chimeric antigen receptors for precision targeting of HCL cells and spare normal B-cells"
-      ],
-      "enrollment": 3,
-      "start_date": "2023-12-05",
-      "first_posted": "",
-      "last_updated": "2026-12-09",
-      "countries": [
-        "Italy"
-      ],
-      "summary": "This is a biological study aimed at analyzing the in vitro and in vivo efficacy and safety of anti-IGHV4-34 chimeric antigen receptor T cells. To this purpose, blood and bone marrow samples will be collected from patients with HCL or HCLv expressing IGHV 4-34 gene at diagnosis or during follow-up. anti-IGHV4-34 chimeric antigen receptor T cells will be generated and tested.",
-      "url": "https://clinicaltrials.gov/study/NCT07983807",
-      "asset_name": null,
-      "sowhat": "Precision CAR-T targeting IGHV4-34 addresses unmet HCL niche with novel antigen selection strategy."
     },
     {
       "nct_id": "NCT07798375",
@@ -1274,14 +1307,74 @@
       "first_posted": "",
       "last_updated": "2026-12-03",
       "countries": [
-        "United States",
-        "Canada"
+        "Canada",
+        "United States"
       ],
       "summary": "A phase 1b/2, open label, multi-center, Clinical Study of Chimeric Antigen Receptor T Cells targeting BCMA in patients with relapsed and or refractory multiple myeloma.",
       "url": "https://clinicaltrials.gov/study/NCT03915184",
       "asset_name": "CT053",
       "sowhat": "CARsgen advances BCMA CAR-T in heavily pre-treated myeloma, competing directly with established BCMA leaders.",
       "ai_modality": "Ex vivo CAR-T — Autologous"
+    },
+    {
+      "nct_id": "NCT07763938",
+      "title": "CD19/CD20 Dual-Target in Vivo CAR-T Lentiviral Product in the Treatment of Relapsed/Refractory B-cell Malignancies",
+      "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
+      "modality": "In vivo CAR-T",
+      "conditions": [
+        "Relapsed/Refractory B-cell Malignancies"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "CD19/CD20 Dual-Target in vivo CAR-T Lentiviral"
+      ],
+      "primary_outcomes": [
+        "Incidence, severity, and category of treatment-emergent adverse events (TEAEs)",
+        "Objective response rate (ORR) and complete response (CR) rate (or the proportion of subjects achieving very good partial response [VGPR] or better) assessed per protocol-specified efficacy evaluation criteria stratified by disease type"
+      ],
+      "enrollment": 80,
+      "start_date": "2026-11-01",
+      "first_posted": "",
+      "last_updated": "2026-12-02",
+      "countries": [
+        "China"
+      ],
+      "summary": "Phase Ib Clinical Study to Evaluate the Safety, Tolerability, and Efficacy of the CD19/CD20 Dual-Target in vivo CAR-T Lentiviral product in the Treatment of Relapsed/Refractory B-cell Malignancies",
+      "url": "https://clinicaltrials.gov/study/NCT07763938",
+      "asset_name": null,
+      "sowhat": "Dual-targeting in vivo CAR-T challenges ex vivo manufacturing dominance in relapsed/refractory B-cell malignancies."
+    },
+    {
+      "nct_id": "NCT07833046",
+      "title": "Long-term Follow-up Study in Subjects With Multiple Myeloma Previously Treated With GC012F Injection",
+      "sponsor": "RenJi Hospital",
+      "modality": "Not reported",
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "phase": [],
+      "status": "ENROLLING_BY_INVITATION",
+      "interventions": [
+        "No Intervention: Observational Cohort"
+      ],
+      "primary_outcomes": [
+        "Incidence of specific Aes",
+        "Adverse Events (AEs)"
+      ],
+      "enrollment": 40,
+      "start_date": "2026-11-16",
+      "first_posted": "",
+      "last_updated": "2026-12-02",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is an open-label, multicenter, observational study (non-interventional study) to evaluate the long-term safety, efficacy, and in vivo pharmacokinetic persistence of CAR-T cells in subjects treated with GC012F Injection",
+      "url": "https://clinicaltrials.gov/study/NCT07833046",
+      "asset_name": null,
+      "sowhat": "Chinese CAR-T demonstrates durable in vivo persistence, validating manufacturing approach for competitive myeloma positioning."
     },
     {
       "nct_id": "NCT07002112",
@@ -1315,66 +1408,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07002112",
       "asset_name": null,
       "sowhat": "Dual-targeting in vivo CAR-T expands China's competitive foothold in next-generation cell therapy manufacturing."
-    },
-    {
-      "nct_id": "NCT07833046",
-      "title": "Long-term Follow-up Study in Subjects With Multiple Myeloma Previously Treated With GC012F Injection",
-      "sponsor": "RenJi Hospital",
-      "modality": "Not reported",
-      "conditions": [
-        "Multiple Myeloma"
-      ],
-      "phase": [],
-      "status": "ENROLLING_BY_INVITATION",
-      "interventions": [
-        "No Intervention: Observational Cohort"
-      ],
-      "primary_outcomes": [
-        "Incidence of specific Aes",
-        "Adverse Events (AEs)"
-      ],
-      "enrollment": 40,
-      "start_date": "2026-11-16",
-      "first_posted": "",
-      "last_updated": "2026-12-02",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is an open-label, multicenter, observational study (non-interventional study) to evaluate the long-term safety, efficacy, and in vivo pharmacokinetic persistence of CAR-T cells in subjects treated with GC012F Injection",
-      "url": "https://clinicaltrials.gov/study/NCT07833046",
-      "asset_name": null,
-      "sowhat": "Chinese CAR-T demonstrates durable in vivo persistence, validating manufacturing approach for competitive myeloma positioning."
-    },
-    {
-      "nct_id": "NCT07763938",
-      "title": "CD19/CD20 Dual-Target in Vivo CAR-T Lentiviral Product in the Treatment of Relapsed/Refractory B-cell Malignancies",
-      "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
-      "modality": "In vivo CAR-T",
-      "conditions": [
-        "Relapsed/Refractory B-cell Malignancies"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "CD19/CD20 Dual-Target in vivo CAR-T Lentiviral"
-      ],
-      "primary_outcomes": [
-        "Incidence, severity, and category of treatment-emergent adverse events (TEAEs)",
-        "Objective response rate (ORR) and complete response (CR) rate (or the proportion of subjects achieving very good partial response [VGPR] or better) assessed per protocol-specified efficacy evaluation criteria stratified by disease type"
-      ],
-      "enrollment": 80,
-      "start_date": "2026-11-01",
-      "first_posted": "",
-      "last_updated": "2026-12-02",
-      "countries": [
-        "China"
-      ],
-      "summary": "Phase Ib Clinical Study to Evaluate the Safety, Tolerability, and Efficacy of the CD19/CD20 Dual-Target in vivo CAR-T Lentiviral product in the Treatment of Relapsed/Refractory B-cell Malignancies",
-      "url": "https://clinicaltrials.gov/study/NCT07763938",
-      "asset_name": null,
-      "sowhat": "Dual-targeting in vivo CAR-T challenges ex vivo manufacturing dominance in relapsed/refractory B-cell malignancies."
     },
     {
       "nct_id": "NCT05620342",
@@ -1458,37 +1491,6 @@
       "sowhat": "CAR-T efficacy in HIV+ lymphoma patients could expand addressable population beyond immunocompetent settings."
     },
     {
-      "nct_id": "NCT01192464",
-      "title": "EBV CTLs Expressing CD30 Chimeric Receptors For CD 30+ Lymphoma",
-      "sponsor": "Baylor College of Medicine",
-      "modality": "Ex vivo CAR-T",
-      "conditions": [
-        "Hodgkin's Lymphoma",
-        "Non-Hodgkin's Lymphoma"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "COMPLETED",
-      "interventions": [
-        "autologous CAR.CD30 EBV specific-CTLs"
-      ],
-      "primary_outcomes": [
-        "To evaluate the safety of escalating doses of autologous EBV-specific cytotoxic T-lymphocytes (CTLs),"
-      ],
-      "enrollment": 3,
-      "start_date": "2011-05-10",
-      "first_posted": "",
-      "last_updated": "2026-11-24",
-      "countries": [
-        "United States"
-      ],
-      "summary": "The body has different ways of fighting infection and disease. No single way seems perfect for fighting cancer. This research study combines two different ways of fighting disease: antibodies and T cells. Antibodies are proteins the protect the body from diseases caused by germs or toxic substances. They work by binding those germs or substances, which stops them from growing and causing bad effects. T cells, also called T lymphocytes, are special infection-fighting blood cells that can kill other cells, including tumor cells or cells that are infected with germs. Both antibodies and T cells have been used to treat patients with cancers: they both have been shown promise, but have not been strong enough to cure most patients. This study combines the two methods.\n\nWe have found from previous research that we can put a new gene into T cells that will make them recognize cancer cells and kill them. We now want to see if we can attach a new gene to T cells that will help them do a better job at recognizing and killing lymphoma cells.\n\nThe new gene we will put in T cells makes an antibody called anti-CD30. The antibody alone has not been strong enough to cure most patients. For this study, the anti-CD30 antibody has been changed so that instead of floating free in the blood it is now joined to the T cells. When an antibody is joined to a T cell in this way it is called a chimeric receptor. These chimeric receptor-T cells seem to kill some of the tumor, but they don't last very long and so their chances of fighting the cancer are unknown.\n\nWe have found that T cells that are also trained to recognize the EBV virus (that causes infectious mononucleosis) can stay in the blood stream for many years. These are called EBV specific Cytotoxic T Lymphocytes.\n\nBy joining the anti-CD30 antibody to the EBV CTLs, we believe that we will also be able to make a cell that can last a long time in the body and recognize and kill lymphoma cells. We call the final cells CD30 chimeric receptor EBV CTLs. T\n\nWe hope that these new cells may be able to work longer and target and kill lymphoma cells. However, we do not know that yet.",
-      "url": "https://clinicaltrials.gov/study/NCT01192464",
-      "asset_name": null,
-      "sowhat": "EBV-derived CTLs with CD30 CAR overcome lymphoma's immune evasion while leveraging natural viral-specific targeting advantage."
-    },
-    {
       "nct_id": "NCT07659704",
       "title": "CD19-Directed CAR-T Cell Therapy in Refractory Systemic Lupus Erythematosus",
       "sponsor": "University of Sao Paulo",
@@ -1518,6 +1520,37 @@
       "url": "https://clinicaltrials.gov/study/NCT07659704",
       "asset_name": null,
       "sowhat": "CAR-T targeting CD19 expands autoimmune disease applications beyond hematologic malignancies into refractory SLE treatment."
+    },
+    {
+      "nct_id": "NCT01192464",
+      "title": "EBV CTLs Expressing CD30 Chimeric Receptors For CD 30+ Lymphoma",
+      "sponsor": "Baylor College of Medicine",
+      "modality": "Ex vivo CAR-T",
+      "conditions": [
+        "Hodgkin's Lymphoma",
+        "Non-Hodgkin's Lymphoma"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "COMPLETED",
+      "interventions": [
+        "autologous CAR.CD30 EBV specific-CTLs"
+      ],
+      "primary_outcomes": [
+        "To evaluate the safety of escalating doses of autologous EBV-specific cytotoxic T-lymphocytes (CTLs),"
+      ],
+      "enrollment": 3,
+      "start_date": "2011-05-10",
+      "first_posted": "",
+      "last_updated": "2026-11-24",
+      "countries": [
+        "United States"
+      ],
+      "summary": "The body has different ways of fighting infection and disease. No single way seems perfect for fighting cancer. This research study combines two different ways of fighting disease: antibodies and T cells. Antibodies are proteins the protect the body from diseases caused by germs or toxic substances. They work by binding those germs or substances, which stops them from growing and causing bad effects. T cells, also called T lymphocytes, are special infection-fighting blood cells that can kill other cells, including tumor cells or cells that are infected with germs. Both antibodies and T cells have been used to treat patients with cancers: they both have been shown promise, but have not been strong enough to cure most patients. This study combines the two methods.\n\nWe have found from previous research that we can put a new gene into T cells that will make them recognize cancer cells and kill them. We now want to see if we can attach a new gene to T cells that will help them do a better job at recognizing and killing lymphoma cells.\n\nThe new gene we will put in T cells makes an antibody called anti-CD30. The antibody alone has not been strong enough to cure most patients. For this study, the anti-CD30 antibody has been changed so that instead of floating free in the blood it is now joined to the T cells. When an antibody is joined to a T cell in this way it is called a chimeric receptor. These chimeric receptor-T cells seem to kill some of the tumor, but they don't last very long and so their chances of fighting the cancer are unknown.\n\nWe have found that T cells that are also trained to recognize the EBV virus (that causes infectious mononucleosis) can stay in the blood stream for many years. These are called EBV specific Cytotoxic T Lymphocytes.\n\nBy joining the anti-CD30 antibody to the EBV CTLs, we believe that we will also be able to make a cell that can last a long time in the body and recognize and kill lymphoma cells. We call the final cells CD30 chimeric receptor EBV CTLs. T\n\nWe hope that these new cells may be able to work longer and target and kill lymphoma cells. However, we do not know that yet.",
+      "url": "https://clinicaltrials.gov/study/NCT01192464",
+      "asset_name": null,
+      "sowhat": "EBV-derived CTLs with CD30 CAR overcome lymphoma's immune evasion while leveraging natural viral-specific targeting advantage."
     },
     {
       "nct_id": "NCT07644403",
@@ -1590,36 +1623,6 @@
       "sowhat": "Legend pursues dual-antigen in vivo CAR-T strategy to overcome antigen escape in relapsed/refractory B-NHL."
     },
     {
-      "nct_id": "NCT05460533",
-      "title": "A Second Infusion (Early Reinfusion) of Tisagenlecleucel in Children and Young Adults With B-Cell Acute Lymphoblastic Leukemia(B-ALL)",
-      "sponsor": "Memorial Sloan Kettering Cancer Center",
-      "modality": "Not reported",
-      "conditions": [
-        "B-cell Acute Lymphoblastic Leukemia"
-      ],
-      "phase": [
-        "PHASE2"
-      ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "interventions": [
-        "Tisagenlecleucel"
-      ],
-      "primary_outcomes": [
-        "decrease the loss of peripheral BCA rate"
-      ],
-      "enrollment": 30,
-      "start_date": "2022-07-12",
-      "first_posted": "",
-      "last_updated": "2026-11-20",
-      "countries": [
-        "United States"
-      ],
-      "summary": "The researchers are doing this study to see if early reinfusion of tisagenlecleucel can keep participants in B-CEll ApLasia at 6 months after their first infusion. The researchers will also look at the safety of early reinfusion and how effective it is at treating B-ALL.",
-      "url": "https://clinicaltrials.gov/study/NCT05460533",
-      "asset_name": null,
-      "sowhat": "Early CAR-T reinfusion strategy addresses durability gap in pediatric B-ALL remission maintenance."
-    },
-    {
       "nct_id": "NCT07569263",
       "title": "IL-8 Receptor Modified Patient-Derived Activated CD70 CAR T Cell Therapy in Adults With Brain Metastases",
       "sponsor": "University of Florida",
@@ -1650,6 +1653,36 @@
       "url": "https://clinicaltrials.gov/study/NCT07569263",
       "asset_name": null,
       "sowhat": "IL-8 receptor engineering enables CAR-T infiltration into immunosuppressive brain tumor microenvironment, addressing CNS penetration barrier."
+    },
+    {
+      "nct_id": "NCT05460533",
+      "title": "A Second Infusion (Early Reinfusion) of Tisagenlecleucel in Children and Young Adults With B-Cell Acute Lymphoblastic Leukemia(B-ALL)",
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "modality": "Not reported",
+      "conditions": [
+        "B-cell Acute Lymphoblastic Leukemia"
+      ],
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "interventions": [
+        "Tisagenlecleucel"
+      ],
+      "primary_outcomes": [
+        "decrease the loss of peripheral BCA rate"
+      ],
+      "enrollment": 30,
+      "start_date": "2022-07-12",
+      "first_posted": "",
+      "last_updated": "2026-11-20",
+      "countries": [
+        "United States"
+      ],
+      "summary": "The researchers are doing this study to see if early reinfusion of tisagenlecleucel can keep participants in B-CEll ApLasia at 6 months after their first infusion. The researchers will also look at the safety of early reinfusion and how effective it is at treating B-ALL.",
+      "url": "https://clinicaltrials.gov/study/NCT05460533",
+      "asset_name": null,
+      "sowhat": "Early CAR-T reinfusion strategy addresses durability gap in pediatric B-ALL remission maintenance."
     },
     {
       "nct_id": "NCT06228404",
@@ -1685,38 +1718,6 @@
       "sowhat": "Chinese investigators pursue enhanced PSMA CAR-T for refractory CRPC, expanding solid tumor competition beyond hematologic malignancies."
     },
     {
-      "nct_id": "NCT06972576",
-      "title": "Clinical Study of Combined EphA2-targeted CAR-DC and CAR-T Cell Therapy for Non-small Cell Lung Cancer",
-      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
-      "modality": "Not reported",
-      "conditions": [
-        "Non-Small Cell Lung Cancer"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "WITHDRAWN",
-      "interventions": [
-        "EphA2-targeted CAR-T Cells",
-        "EphA2-targeted CAR-DCs"
-      ],
-      "primary_outcomes": [
-        "Safety: Incidence and severity of adverse events",
-        "Efficacy: Remission Rate"
-      ],
-      "enrollment": 0,
-      "start_date": "2025-05-09",
-      "first_posted": "",
-      "last_updated": "2026-11-16",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is an open-label, single-arm clinical study designed to evaluate the safety and preliminary efficacy of EphA2-targeted CAR-DC combined with CAR-T cell therapy in patients with non-small cell lung cancer.",
-      "url": "https://clinicaltrials.gov/study/NCT06972576",
-      "asset_name": null,
-      "sowhat": "Dual CAR approach combines dendritic cells and T cells to overcome solid tumor CAR-T resistance in lung cancer."
-    },
-    {
       "nct_id": "NCT06946615",
       "title": "Exploratory Clinical Study of Claudin18.2-Targeted CAR-DC and CAR-T Therapy in Advanced Colorectal Cancer",
       "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
@@ -1747,6 +1748,38 @@
       "url": "https://clinicaltrials.gov/study/NCT06946615",
       "asset_name": null,
       "sowhat": "Claudin18.2 CAR-T combo approach targets solid tumor opportunity in colorectal cancer with dendritic cell enhancement."
+    },
+    {
+      "nct_id": "NCT06972576",
+      "title": "Clinical Study of Combined EphA2-targeted CAR-DC and CAR-T Cell Therapy for Non-small Cell Lung Cancer",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "modality": "Not reported",
+      "conditions": [
+        "Non-Small Cell Lung Cancer"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "WITHDRAWN",
+      "interventions": [
+        "EphA2-targeted CAR-T Cells",
+        "EphA2-targeted CAR-DCs"
+      ],
+      "primary_outcomes": [
+        "Safety: Incidence and severity of adverse events",
+        "Efficacy: Remission Rate"
+      ],
+      "enrollment": 0,
+      "start_date": "2025-05-09",
+      "first_posted": "",
+      "last_updated": "2026-11-16",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is an open-label, single-arm clinical study designed to evaluate the safety and preliminary efficacy of EphA2-targeted CAR-DC combined with CAR-T cell therapy in patients with non-small cell lung cancer.",
+      "url": "https://clinicaltrials.gov/study/NCT06972576",
+      "asset_name": null,
+      "sowhat": "Dual CAR approach combines dendritic cells and T cells to overcome solid tumor CAR-T resistance in lung cancer."
     },
     {
       "nct_id": "NCT07935174",
@@ -1784,36 +1817,6 @@
       "sowhat": "Non-invasive granzyme B PET imaging enables real-time CAR-T effector function monitoring in solid tumors and autoimmune disease."
     },
     {
-      "nct_id": "NCT05401318",
-      "title": "Tailoring Treatment in Colorectal Cancer",
-      "sponsor": "University Hospital, Akershus",
-      "modality": "Ex vivo CAR-T",
-      "conditions": [
-        "Colorectal Neoplasms"
-      ],
-      "phase": [],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "interventions": [
-        "Tumor tissue sampling for organoid development"
-      ],
-      "primary_outcomes": [
-        "Clinical logistics pipeline for patient-derived organoid development success rate",
-        "Sensitivity report for chemotherapy and cellular immunotherapy by clinical evaluation",
-        "Induction of immunotherapy efficacy by chemotherapy in colorectal cancer, measured by advanced imaging analysis"
-      ],
-      "enrollment": 40,
-      "start_date": "2022-03-28",
-      "first_posted": "",
-      "last_updated": "2026-11-12",
-      "countries": [
-        "Norway"
-      ],
-      "summary": "In this study, the investigators will establish a reliable method and logistic pipeline for personalized drug testing ex vivo using fresh tumor samples from colorectal cancer (CRC) patients. With this, the investigators aim to develop a novel predictive biomarker of immunotherapy response, by testing combinations of chemotherapies and chimeric antigen receptor (CAR) T cells. Critically, this affects a large subgroup of patients currently not considered to benefit from such treatment. To support the hypothesis, the project will make use of cutting-edge, cell-based functional diagnostics. Individual patients' cancer cells will be screened against a panel of chemotherapies and targeted therapies including CAR T cells, to assess the optimal combination of therapies to induce immunotherapy efficacy in otherwise unresponsive CRC.",
-      "url": "https://clinicaltrials.gov/study/NCT05401318",
-      "asset_name": null,
-      "sowhat": "Personalized ex vivo CAR-T testing could unlock immunotherapy response prediction for underserved colorectal cancer populations."
-    },
-    {
       "nct_id": "NCT06718244",
       "title": "Inaticabtagene Autoleucel (Inati-cel; CNCT19) Treatment for MRD-Positive B-ALL Patients in CR1",
       "sponsor": "Ruijin Hospital",
@@ -1842,6 +1845,36 @@
       "url": "https://clinicaltrials.gov/study/NCT06718244",
       "asset_name": null,
       "sowhat": "Chinese CAR-T targets MRD-positive B-ALL in CR1, positioning consolidation therapy ahead of relapse."
+    },
+    {
+      "nct_id": "NCT05401318",
+      "title": "Tailoring Treatment in Colorectal Cancer",
+      "sponsor": "University Hospital, Akershus",
+      "modality": "Ex vivo CAR-T",
+      "conditions": [
+        "Colorectal Neoplasms"
+      ],
+      "phase": [],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "interventions": [
+        "Tumor tissue sampling for organoid development"
+      ],
+      "primary_outcomes": [
+        "Clinical logistics pipeline for patient-derived organoid development success rate",
+        "Sensitivity report for chemotherapy and cellular immunotherapy by clinical evaluation",
+        "Induction of immunotherapy efficacy by chemotherapy in colorectal cancer, measured by advanced imaging analysis"
+      ],
+      "enrollment": 40,
+      "start_date": "2022-03-28",
+      "first_posted": "",
+      "last_updated": "2026-11-12",
+      "countries": [
+        "Norway"
+      ],
+      "summary": "In this study, the investigators will establish a reliable method and logistic pipeline for personalized drug testing ex vivo using fresh tumor samples from colorectal cancer (CRC) patients. With this, the investigators aim to develop a novel predictive biomarker of immunotherapy response, by testing combinations of chemotherapies and chimeric antigen receptor (CAR) T cells. Critically, this affects a large subgroup of patients currently not considered to benefit from such treatment. To support the hypothesis, the project will make use of cutting-edge, cell-based functional diagnostics. Individual patients' cancer cells will be screened against a panel of chemotherapies and targeted therapies including CAR T cells, to assess the optimal combination of therapies to induce immunotherapy efficacy in otherwise unresponsive CRC.",
+      "url": "https://clinicaltrials.gov/study/NCT05401318",
+      "asset_name": null,
+      "sowhat": "Personalized ex vivo CAR-T testing could unlock immunotherapy response prediction for underserved colorectal cancer populations."
     },
     {
       "nct_id": "NCT07927842",
@@ -2102,6 +2135,38 @@
       "sowhat": "In vivo CAR-T expands beyond oncology into autoimmune disease, targeting B cells in refractory hemolytic anemia."
     },
     {
+      "nct_id": "NCT05979363",
+      "title": "A Study of Bortezomib, Lenalidomide and Dexamethasone (VRd)-Based Regimen Followed by BCMA CAR-T Therapy in Transplant-Ineligible Patients With Primary Plasma Cell Leukemia",
+      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
+      "modality": "Not reported",
+      "conditions": [
+        "Plasma Cell Leukemia"
+      ],
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "anti-BCMA CAR-T",
+        "VRD-based regimen"
+      ],
+      "primary_outcomes": [
+        "Safety and Tolerability",
+        "MRD-negative rate"
+      ],
+      "enrollment": 20,
+      "start_date": "2023-08-14",
+      "first_posted": "",
+      "last_updated": "2026-11-04",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is a single-arm, open-label study to evaluate the efficacy and safety of VRD-based regimen combined with BCMA CAR-T in transplant-ineligible patients with primary plasma cell leukemia",
+      "url": "https://clinicaltrials.gov/study/NCT05979363",
+      "asset_name": null,
+      "sowhat": "BCMA CAR-T expands into rare plasma cell leukemia, addressing unmet need in transplant-ineligible patients."
+    },
+    {
       "nct_id": "NCT07239323",
       "title": "In VIVO CAR-T Therapy for Relapsed/Refractory Hematological Malignancies",
       "sponsor": "Chongqing Precision Biotech Co., Ltd",
@@ -2135,70 +2200,6 @@
       "sowhat": "Chinese biotech advances in vivo CAR-T into Phase 1 across multiple hematologic malignancies, challenging ex vivo dominance."
     },
     {
-      "nct_id": "NCT05870917",
-      "title": "A Study of VRD-based Regimen Combined With CART-ASCT-CART2 Treatment in Patients With Primary Plasma Cell Leukemia",
-      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
-      "modality": "Not reported",
-      "conditions": [
-        "Plasma Cell Leukemia"
-      ],
-      "phase": [
-        "PHASE2"
-      ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "interventions": [
-        "anti-BCMA CAR-T",
-        "VRD-based Regimen"
-      ],
-      "primary_outcomes": [
-        "Progression free survival (PFS)",
-        "Safety and Tolerability"
-      ],
-      "enrollment": 25,
-      "start_date": "2023-05-23",
-      "first_posted": "",
-      "last_updated": "2026-11-04",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single-arm, open-label study to evaluate the efficacy and safety of VRD-based Regimen (Bortezomib, Lenalidomide and Dexamethasone) combined with CART-ASCT-CART2 in Chinese patients with newly diagnosed primary plasma cell leukemia.",
-      "url": "https://clinicaltrials.gov/study/NCT05870917",
-      "asset_name": null,
-      "sowhat": "Sequential CAR-T bookending autologous transplant shows feasibility for aggressive plasma cell leukemia in Chinese patients."
-    },
-    {
-      "nct_id": "NCT05979363",
-      "title": "A Study of Bortezomib, Lenalidomide and Dexamethasone (VRd)-Based Regimen Followed by BCMA CAR-T Therapy in Transplant-Ineligible Patients With Primary Plasma Cell Leukemia",
-      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
-      "modality": "Not reported",
-      "conditions": [
-        "Plasma Cell Leukemia"
-      ],
-      "phase": [
-        "PHASE2"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "anti-BCMA CAR-T",
-        "VRD-based regimen"
-      ],
-      "primary_outcomes": [
-        "Safety and Tolerability",
-        "MRD-negative rate"
-      ],
-      "enrollment": 20,
-      "start_date": "2023-08-14",
-      "first_posted": "",
-      "last_updated": "2026-11-04",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single-arm, open-label study to evaluate the efficacy and safety of VRD-based regimen combined with BCMA CAR-T in transplant-ineligible patients with primary plasma cell leukemia",
-      "url": "https://clinicaltrials.gov/study/NCT05979363",
-      "asset_name": null,
-      "sowhat": "BCMA CAR-T expands into rare plasma cell leukemia, addressing unmet need in transplant-ineligible patients."
-    },
-    {
       "nct_id": "NCT06971380",
       "title": "Study of HBI0101 (NXC-201) CAR-T Therapy in Multiple Myeloma and Light-Chain Amyloidosis",
       "sponsor": "Polina Stepensky",
@@ -2229,6 +2230,38 @@
       "url": "https://clinicaltrials.gov/study/NCT06971380",
       "asset_name": null,
       "sowhat": "BCMA CAR-T expands into light-chain amyloidosis, broadening addressable patient population beyond relapsed/refractory myeloma."
+    },
+    {
+      "nct_id": "NCT05870917",
+      "title": "A Study of VRD-based Regimen Combined With CART-ASCT-CART2 Treatment in Patients With Primary Plasma Cell Leukemia",
+      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
+      "modality": "Not reported",
+      "conditions": [
+        "Plasma Cell Leukemia"
+      ],
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "interventions": [
+        "anti-BCMA CAR-T",
+        "VRD-based Regimen"
+      ],
+      "primary_outcomes": [
+        "Progression free survival (PFS)",
+        "Safety and Tolerability"
+      ],
+      "enrollment": 25,
+      "start_date": "2023-05-23",
+      "first_posted": "",
+      "last_updated": "2026-11-04",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is a single-arm, open-label study to evaluate the efficacy and safety of VRD-based Regimen (Bortezomib, Lenalidomide and Dexamethasone) combined with CART-ASCT-CART2 in Chinese patients with newly diagnosed primary plasma cell leukemia.",
+      "url": "https://clinicaltrials.gov/study/NCT05870917",
+      "asset_name": null,
+      "sowhat": "Sequential CAR-T bookending autologous transplant shows feasibility for aggressive plasma cell leukemia in Chinese patients."
     },
     {
       "nct_id": "NCT04013802",
@@ -2516,8 +2549,8 @@
       "last_updated": "2026-10-26",
       "countries": [
         "United States",
-        "Spain",
-        "Germany"
+        "Germany",
+        "Spain"
       ],
       "summary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1 study evaluating the safety and preliminary efficacy of CTX112 in adult subjects with refractory autoimmune diseases, including active systemic lupus erythematosus (SLE), systemic sclerosis (SSc), or idiopathic inflammatory myopathy (IIM).",
       "url": "https://clinicaltrials.gov/study/NCT06925542",
@@ -2721,6 +2754,36 @@
       "sowhat": "Naive CAR-T approach targets heavily pretreated myeloma, testing alternative to exhausted T-cell engineering strategies."
     },
     {
+      "nct_id": "NCT07448298",
+      "title": "A Clinical Study of AFN50 in the Treatment of Autoimmune Diseases",
+      "sponsor": "Beijing Boren Hospital",
+      "modality": "Not reported",
+      "conditions": [
+        "Relapsed/Refractory Autoimmune Diseases"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "WITHDRAWN",
+      "interventions": [
+        "AFN50 injection"
+      ],
+      "primary_outcomes": [
+        "Adverse Event"
+      ],
+      "enrollment": 0,
+      "start_date": "2026-03-09",
+      "first_posted": "",
+      "last_updated": "2026-10-15",
+      "countries": [
+        "China"
+      ],
+      "summary": "This study is a single-arm, open-label, single-centre exploratory clinical trial designed to evaluate the safety, tolerability, and preliminary efficacy of AFN50 Injection in adult patients with B-cell-mediated refractory/replapased autoimmune diseases.",
+      "url": "https://clinicaltrials.gov/study/NCT07448298",
+      "asset_name": null,
+      "sowhat": "Emerging competitor testing CAR-T in autoimmune space; signals potential market expansion beyond oncology."
+    },
+    {
       "nct_id": "NCT07361094",
       "title": "Autologous CD19/BCMA Dual-Target CAR-T for Relapsed/Refractory Autoimmune Diseases",
       "sponsor": "Beijing Boren Hospital",
@@ -2754,36 +2817,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07361094",
       "asset_name": null,
       "sowhat": "Dual-target CAR-T expands beyond hematologic malignancies into autoimmune disease, validating B-cell depletion strategy."
-    },
-    {
-      "nct_id": "NCT07448298",
-      "title": "A Clinical Study of AFN50 in the Treatment of Autoimmune Diseases",
-      "sponsor": "Beijing Boren Hospital",
-      "modality": "Not reported",
-      "conditions": [
-        "Relapsed/Refractory Autoimmune Diseases"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "WITHDRAWN",
-      "interventions": [
-        "AFN50 injection"
-      ],
-      "primary_outcomes": [
-        "Adverse Event"
-      ],
-      "enrollment": 0,
-      "start_date": "2026-03-09",
-      "first_posted": "",
-      "last_updated": "2026-10-15",
-      "countries": [
-        "China"
-      ],
-      "summary": "This study is a single-arm, open-label, single-centre exploratory clinical trial designed to evaluate the safety, tolerability, and preliminary efficacy of AFN50 Injection in adult patients with B-cell-mediated refractory/replapased autoimmune diseases.",
-      "url": "https://clinicaltrials.gov/study/NCT07448298",
-      "asset_name": null,
-      "sowhat": "Emerging competitor testing CAR-T in autoimmune space; signals potential market expansion beyond oncology."
     },
     {
       "nct_id": "NCT07873476",
@@ -3079,38 +3112,6 @@
       "sowhat": "Allogeneic EBV-CTL platform with CD19 targeting offers off-the-shelf alternative to autologous CAR-T manufacturing."
     },
     {
-      "nct_id": "NCT07841002",
-      "title": "CLL-1-Targeted In Vivo CAR-T Cell Immunotherapy for Relapsed/Refractory Acute Myeloid Leukemia",
-      "sponsor": "Liping Dou",
-      "modality": "In vivo CAR-T",
-      "conditions": [
-        "Relapsed/Refractory Acute Myeloid Leukemia (AML)",
-        "Acute Myeloid Leukemia (AML)"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "SL1CC Injection"
-      ],
-      "primary_outcomes": [
-        "Incidence and Severity of Adverse Events and Serious Adverse Events",
-        "Incidence of Dose-Limiting Toxicities (DLTs)"
-      ],
-      "enrollment": 12,
-      "start_date": "2026-10-01",
-      "first_posted": "",
-      "last_updated": "2026-10-02",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single-center, open-label, single-arm, phase 1 dose-escalation study to evaluate the safety, tolerability, preliminary efficacy, and cellular kinetics of SL1CC Injection, an in vivo CAR-T therapy targeting CLL-1, in patients with relapsed or refractory acute myeloid leukemia (R/R AML; acute promyelocytic leukemia excluded). SL1CC Injection is administered as a single intravenous infusion without lymphodepleting conditioning. Dose escalation follows a traditional 3+3 design with planned dose levels of 1 × 10\\^9, 3 × 10\\^9, and 6 × 10\\^9 transducing units (TU), guided by the occurrence of dose-limiting toxicities (DLTs). Treatment-emergent adverse events and serious adverse events, including cytokine release syndrome (CRS), immune effector cell-associated neurotoxicity syndrome (ICANS), hematologic toxicity, organ toxicity, and other immune therapy-related toxicities, will be assessed. Preliminary antitumor activity, assessed by composite complete remission (CR/CRi) and measurable residual disease (MRD) status according to the European LeukemiaNet (ELN) 2022 criteria, and the expansion and persistence of CAR-T cells in peripheral blood will also be evaluated.",
-      "url": "https://clinicaltrials.gov/study/NCT07841002",
-      "asset_name": null,
-      "sowhat": "In vivo CAR-T without lymphodepletion targets CLL-1 in R/R AML, challenging current ex vivo manufacturing paradigms."
-    },
-    {
       "nct_id": "NCT07586709",
       "title": "In Vivo BCMA/GPRC5D Tandem Dual CAR-T Therapy for Relapsed/Refractory Plasma Cell Neoplasms",
       "sponsor": "Liping Dou",
@@ -3142,6 +3143,38 @@
       "url": "https://clinicaltrials.gov/study/NCT07586709",
       "asset_name": null,
       "sowhat": "In vivo dual-target CAR-T approach targeting BCMA/GPRC5D offers potential escape route for relapsed/refractory myeloma."
+    },
+    {
+      "nct_id": "NCT07841002",
+      "title": "CLL-1-Targeted In Vivo CAR-T Cell Immunotherapy for Relapsed/Refractory Acute Myeloid Leukemia",
+      "sponsor": "Liping Dou",
+      "modality": "In vivo CAR-T",
+      "conditions": [
+        "Relapsed/Refractory Acute Myeloid Leukemia (AML)",
+        "Acute Myeloid Leukemia (AML)"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "SL1CC Injection"
+      ],
+      "primary_outcomes": [
+        "Incidence and Severity of Adverse Events and Serious Adverse Events",
+        "Incidence of Dose-Limiting Toxicities (DLTs)"
+      ],
+      "enrollment": 12,
+      "start_date": "2026-10-01",
+      "first_posted": "",
+      "last_updated": "2026-10-02",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is a single-center, open-label, single-arm, phase 1 dose-escalation study to evaluate the safety, tolerability, preliminary efficacy, and cellular kinetics of SL1CC Injection, an in vivo CAR-T therapy targeting CLL-1, in patients with relapsed or refractory acute myeloid leukemia (R/R AML; acute promyelocytic leukemia excluded). SL1CC Injection is administered as a single intravenous infusion without lymphodepleting conditioning. Dose escalation follows a traditional 3+3 design with planned dose levels of 1 × 10\\^9, 3 × 10\\^9, and 6 × 10\\^9 transducing units (TU), guided by the occurrence of dose-limiting toxicities (DLTs). Treatment-emergent adverse events and serious adverse events, including cytokine release syndrome (CRS), immune effector cell-associated neurotoxicity syndrome (ICANS), hematologic toxicity, organ toxicity, and other immune therapy-related toxicities, will be assessed. Preliminary antitumor activity, assessed by composite complete remission (CR/CRi) and measurable residual disease (MRD) status according to the European LeukemiaNet (ELN) 2022 criteria, and the expansion and persistence of CAR-T cells in peripheral blood will also be evaluated.",
+      "url": "https://clinicaltrials.gov/study/NCT07841002",
+      "asset_name": null,
+      "sowhat": "In vivo CAR-T without lymphodepletion targets CLL-1 in R/R AML, challenging current ex vivo manufacturing paradigms."
     },
     {
       "nct_id": "NCT02663297",
@@ -3450,45 +3483,14 @@
       "first_posted": "",
       "last_updated": "2026-09-22",
       "countries": [
+        "United Kingdom",
         "United States",
-        "Spain",
-        "United Kingdom"
+        "Spain"
       ],
       "summary": "Long-term follow-up of patients exposed to an AUTO CAR T cell therapy for up to 15 years following their first AUTO CAR T cell therapy infusion.",
       "url": "https://clinicaltrials.gov/study/NCT03628612",
       "asset_name": null,
       "sowhat": "Autolus demonstrates durable CAR-T safety and efficacy signals across hematologic malignancies over 15-year follow-up period."
-    },
-    {
-      "nct_id": "NCT07830238",
-      "title": "SNC116 Therapy for Relapsed/Refractory B-cell Acute Lymphoblastic Leukemia",
-      "sponsor": "Shanghai Simnova Biotechnology Co.,Ltd.",
-      "modality": "Not reported",
-      "conditions": [
-        "B-cell Acute Lymphoblastic Leukemia"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "SNC116"
-      ],
-      "primary_outcomes": [
-        "Safety Evaluation: The incidence rates, type and severity of all adverse events",
-        "Safety Evaluation: DLT"
-      ],
-      "enrollment": 28,
-      "start_date": "2026-09",
-      "first_posted": "",
-      "last_updated": "2026-09-21",
-      "countries": [
-        "China"
-      ],
-      "summary": "This study aims to evaluate the safety and pharmacokinetic profile of SNC116 in adult patients with relapsed/refractory B-cell acute lymphoblastic leukemia",
-      "url": "https://clinicaltrials.gov/study/NCT07830238",
-      "asset_name": null,
-      "sowhat": "Chinese biotech enters competitive CAR-T arena targeting refractory B-ALL with early safety evaluation."
     },
     {
       "nct_id": "NCT07802717",
@@ -3523,6 +3525,37 @@
       "sowhat": "In vivo BCMA-CAR-T using lentiviral vector demonstrates feasibility in relapsed/refractory myeloma patients."
     },
     {
+      "nct_id": "NCT07830238",
+      "title": "SNC116 Therapy for Relapsed/Refractory B-cell Acute Lymphoblastic Leukemia",
+      "sponsor": "Shanghai Simnova Biotechnology Co.,Ltd.",
+      "modality": "Not reported",
+      "conditions": [
+        "B-cell Acute Lymphoblastic Leukemia"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "SNC116"
+      ],
+      "primary_outcomes": [
+        "Safety Evaluation: The incidence rates, type and severity of all adverse events",
+        "Safety Evaluation: DLT"
+      ],
+      "enrollment": 28,
+      "start_date": "2026-09",
+      "first_posted": "",
+      "last_updated": "2026-09-21",
+      "countries": [
+        "China"
+      ],
+      "summary": "This study aims to evaluate the safety and pharmacokinetic profile of SNC116 in adult patients with relapsed/refractory B-cell acute lymphoblastic leukemia",
+      "url": "https://clinicaltrials.gov/study/NCT07830238",
+      "asset_name": null,
+      "sowhat": "Chinese biotech enters competitive CAR-T arena targeting refractory B-ALL with early safety evaluation."
+    },
+    {
       "nct_id": "NCT07748156",
       "title": "SNC116 Therapy for Refractory Systemic Lupus Erythematosus",
       "sponsor": "The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School",
@@ -3552,6 +3585,37 @@
       "url": "https://clinicaltrials.gov/study/NCT07748156",
       "asset_name": null,
       "sowhat": "Chinese CAR-T program targets autoimmune disease, signaling expansion beyond oncology into self-tolerance modulation."
+    },
+    {
+      "nct_id": "NCT03672318",
+      "title": "Study of ATLCAR.CD138 Cells for Relapsed/Refractory Multiple Myeloma",
+      "sponsor": "UNC Lineberger Comprehensive Cancer Center",
+      "modality": "Ex vivo CAR-T",
+      "conditions": [
+        "Multiple Myeloma",
+        "Immune System Diseases"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "interventions": [
+        "CAR138 T Cells"
+      ],
+      "primary_outcomes": [
+        "Proportion of participants with dose limiting toxicities as a measure of maximum tolerated dose of CAR138 T cells"
+      ],
+      "enrollment": 25,
+      "start_date": "2019-01-14",
+      "first_posted": "",
+      "last_updated": "2026-09-17",
+      "countries": [
+        "United States"
+      ],
+      "summary": "The body has different ways of fighting infection and disease. No single way seems perfect for fighting cancer. This research study combines two different ways of fighting disease: antibodies and T cells. Antibodies are proteins that protect the body from disease caused by bacteria or toxic substances. Antibodies work by binding those bacteria or substances, which stops them from growing and causing bad effects. T cells, also called T lymphocytes, are special infection-fighting blood cells that can kill other cells, including tumor cells or cells that are infected. Both antibodies and T cells have been used to treat subjects with cancers. They both have shown promise, but neither alone has been sufficient to cure most subjects. This study is designed to combine both T cells and antibodies to create a more effective treatment. The treatment that is being researched is called autologous T lymphocyte chimeric antigen receptor cells targeted against the CD138 antigen (CAR138 T cells).\n\nIn previous studies, it has been shown that a new gene can be put into T cells that will increase their ability to recognize and kill cancer cells. A gene is a unit of DNA. Genes make up the chemical structure carrying the subject's genetic information that may determine human characteristics (i.e., eye color, height and sex). The new gene that is put in the T cells in this study makes a piece of an antibody called anti-CD138. This antibody floats around in the blood and can detect and stick to cancer cells called multiple myeloma cells because they have a substance on the outside of the cells called CD138. Anti-CD138 antibodies have been used to treat people with multiple myeloma, but have not been strong enough to cure most subjects. For this study, the anti-CD138 antibody has been changed so that instead of floating free in the blood part of it is now joined to the T cells. Only the part of the antibody that sticks to the multiple myeloma cells is attached to the T cells instead of the entire antibody. When an antibody is joined to a T cell in this way it is called a chimeric receptor. These CD138 chimeric (combination) receptor-activated T cells seem to kill some of the tumor, but they do not last very long in the body and so their chances of fighting the cancer are unknown.",
+      "url": "https://clinicaltrials.gov/study/NCT03672318",
+      "asset_name": null,
+      "sowhat": "CD138-targeted CAR-T shows feasibility for multiple myeloma, validating antigen selection beyond hematologic malignancies."
     },
     {
       "nct_id": "NCT07339540",
@@ -3619,37 +3683,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07760454",
       "asset_name": null,
       "sowhat": "UCARsgen advances CAR-T in hard-to-treat myeloma, testing early-stage candidate against crowded competitive landscape."
-    },
-    {
-      "nct_id": "NCT03672318",
-      "title": "Study of ATLCAR.CD138 Cells for Relapsed/Refractory Multiple Myeloma",
-      "sponsor": "UNC Lineberger Comprehensive Cancer Center",
-      "modality": "Ex vivo CAR-T",
-      "conditions": [
-        "Multiple Myeloma",
-        "Immune System Diseases"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "interventions": [
-        "CAR138 T Cells"
-      ],
-      "primary_outcomes": [
-        "Proportion of participants with dose limiting toxicities as a measure of maximum tolerated dose of CAR138 T cells"
-      ],
-      "enrollment": 25,
-      "start_date": "2019-01-14",
-      "first_posted": "",
-      "last_updated": "2026-09-17",
-      "countries": [
-        "United States"
-      ],
-      "summary": "The body has different ways of fighting infection and disease. No single way seems perfect for fighting cancer. This research study combines two different ways of fighting disease: antibodies and T cells. Antibodies are proteins that protect the body from disease caused by bacteria or toxic substances. Antibodies work by binding those bacteria or substances, which stops them from growing and causing bad effects. T cells, also called T lymphocytes, are special infection-fighting blood cells that can kill other cells, including tumor cells or cells that are infected. Both antibodies and T cells have been used to treat subjects with cancers. They both have shown promise, but neither alone has been sufficient to cure most subjects. This study is designed to combine both T cells and antibodies to create a more effective treatment. The treatment that is being researched is called autologous T lymphocyte chimeric antigen receptor cells targeted against the CD138 antigen (CAR138 T cells).\n\nIn previous studies, it has been shown that a new gene can be put into T cells that will increase their ability to recognize and kill cancer cells. A gene is a unit of DNA. Genes make up the chemical structure carrying the subject's genetic information that may determine human characteristics (i.e., eye color, height and sex). The new gene that is put in the T cells in this study makes a piece of an antibody called anti-CD138. This antibody floats around in the blood and can detect and stick to cancer cells called multiple myeloma cells because they have a substance on the outside of the cells called CD138. Anti-CD138 antibodies have been used to treat people with multiple myeloma, but have not been strong enough to cure most subjects. For this study, the anti-CD138 antibody has been changed so that instead of floating free in the blood part of it is now joined to the T cells. Only the part of the antibody that sticks to the multiple myeloma cells is attached to the T cells instead of the entire antibody. When an antibody is joined to a T cell in this way it is called a chimeric receptor. These CD138 chimeric (combination) receptor-activated T cells seem to kill some of the tumor, but they do not last very long in the body and so their chances of fighting the cancer are unknown.",
-      "url": "https://clinicaltrials.gov/study/NCT03672318",
-      "asset_name": null,
-      "sowhat": "CD138-targeted CAR-T shows feasibility for multiple myeloma, validating antigen selection beyond hematologic malignancies."
     },
     {
       "nct_id": "NCT06968195",
@@ -3877,44 +3910,6 @@
       "sowhat": "Tri-specific CAR-T targeting CD19/CD20/CD22 seeks to overcome antigen escape in relapsed/refractory B-cell malignancies."
     },
     {
-      "nct_id": "NCT07181720",
-      "title": "CD70-Targeted CAR-T Therapy in CD70-Positive Advanced Solid Tumors",
-      "sponsor": "Chongqing Precision Biotech Co., Ltd",
-      "modality": "Not reported",
-      "conditions": [
-        "Renal Cell Carcinoma (RCC)",
-        "Lung Cancer",
-        "Anaplastic Thyroid Carcinomas",
-        "Ovarian Cancer",
-        "Cervical Cancer",
-        "Thymic Carcinoma"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "SUSPENDED",
-      "interventions": [
-        "CD70-targeted CAR-T cells",
-        "CD70-targeted CAR-T cells",
-        "CD70-targeted CAR-T cells"
-      ],
-      "primary_outcomes": [
-        "To evaluate the safety of CAR-T cell preparations in the treatment of CD70-positive advanced malignancies [Safety and Tolerability]",
-        "Obtained the recommended dose and infusion regimen of CAR-T cells for the treatment of patients with CD70-positive advanced malignancies [Safety and Tolerability]"
-      ],
-      "enrollment": 90,
-      "start_date": "2025-09-12",
-      "first_posted": "",
-      "last_updated": "2026-09-11",
-      "countries": [
-        "China"
-      ],
-      "summary": "This study is a single-arm, open-label, dose-escalating + dose-expansion clinical study, aiming to evaluate the safety and efficacy of CD70-targeted CAR-T cell preparations, and to preliminarily observe the study drug in CD70-positive advanced malignant tumors. The pharmacokinetic characteristics of CAR-T cell preparations for the treatment of patients with CD70-positive advanced malignancies were obtained and the recommended dose and infusion schedule.",
-      "url": "https://clinicaltrials.gov/study/NCT07181720",
-      "asset_name": null,
-      "sowhat": "Chinese biotech expands solid tumor CAR-T beyond hematologic malignancies with CD70 targeting strategy."
-    },
-    {
       "nct_id": "NCT07389499",
       "title": "A Clinical Study Evaluating the Safety and Efficacy of GT719 Universal Cell Injection in the Treatment of Immune-mediated Kidney Diseases",
       "sponsor": "Grit Biotechnology",
@@ -3951,6 +3946,44 @@
       "url": "https://clinicaltrials.gov/study/NCT07389499",
       "asset_name": null,
       "sowhat": "CAR-T expands beyond oncology into autoimmune kidney disease with universal cell approach."
+    },
+    {
+      "nct_id": "NCT07181720",
+      "title": "CD70-Targeted CAR-T Therapy in CD70-Positive Advanced Solid Tumors",
+      "sponsor": "Chongqing Precision Biotech Co., Ltd",
+      "modality": "Not reported",
+      "conditions": [
+        "Renal Cell Carcinoma (RCC)",
+        "Lung Cancer",
+        "Anaplastic Thyroid Carcinomas",
+        "Ovarian Cancer",
+        "Cervical Cancer",
+        "Thymic Carcinoma"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "SUSPENDED",
+      "interventions": [
+        "CD70-targeted CAR-T cells",
+        "CD70-targeted CAR-T cells",
+        "CD70-targeted CAR-T cells"
+      ],
+      "primary_outcomes": [
+        "To evaluate the safety of CAR-T cell preparations in the treatment of CD70-positive advanced malignancies [Safety and Tolerability]",
+        "Obtained the recommended dose and infusion regimen of CAR-T cells for the treatment of patients with CD70-positive advanced malignancies [Safety and Tolerability]"
+      ],
+      "enrollment": 90,
+      "start_date": "2025-09-12",
+      "first_posted": "",
+      "last_updated": "2026-09-11",
+      "countries": [
+        "China"
+      ],
+      "summary": "This study is a single-arm, open-label, dose-escalating + dose-expansion clinical study, aiming to evaluate the safety and efficacy of CD70-targeted CAR-T cell preparations, and to preliminarily observe the study drug in CD70-positive advanced malignant tumors. The pharmacokinetic characteristics of CAR-T cell preparations for the treatment of patients with CD70-positive advanced malignancies were obtained and the recommended dose and infusion schedule.",
+      "url": "https://clinicaltrials.gov/study/NCT07181720",
+      "asset_name": null,
+      "sowhat": "Chinese biotech expands solid tumor CAR-T beyond hematologic malignancies with CD70 targeting strategy."
     },
     {
       "nct_id": "NCT01318317",
@@ -4313,8 +4346,8 @@
       "first_posted": "",
       "last_updated": "2026-08-21",
       "countries": [
-        "United States",
-        "United Kingdom"
+        "United Kingdom",
+        "United States"
       ],
       "summary": "The goal of this clinical trial is to evaluate the safety and potential efficacy of the EN-374 treatment regimen and identify a dose level for further evaluation in participants with x-linked chronic granulomatous disease.\n\nThe main questions it aims to answer are:\n\n* safety of the EN-374 treatment regimen\n* effect of the EN-374 treatment regimen on the production of functional neutrophils with NADPH oxidase activity",
       "url": "https://clinicaltrials.gov/study/NCT06876363",
@@ -4404,8 +4437,8 @@
       "first_posted": "",
       "last_updated": "2026-08-17",
       "countries": [
-        "United States",
-        "United Kingdom"
+        "United Kingdom",
+        "United States"
       ],
       "summary": "This research study is designed to assess the prevalence of specific antibodies and inflammatory cytokines in adult and pediatric participants with CGD.",
       "url": "https://clinicaltrials.gov/study/NCT06605378",
@@ -4449,37 +4482,37 @@
       "sowhat": "B7-H3 CAR-T combination with PRAME-specific T cells expands pediatric solid tumor addressability beyond hematologic malignancies."
     },
     {
-      "nct_id": "NCT06688435",
-      "title": "A Study to Evaluate the Safety and Preliminary Efficacy of SYS6020 CAR T-cells in Patients With Refractory Generalized Myasthenia Gravis",
-      "sponsor": "CSPC ZhongQi Pharmaceutical Technology Co., Ltd.",
+      "nct_id": "NCT07523282",
+      "title": "Safety and Preliminary Efficacy of HN2302 in Patients With Autoimmune Diseases",
+      "sponsor": "Shenzhen MagicRNA Biotechnology Co., Ltd",
       "modality": "Not reported",
       "conditions": [
-        "Myasthenia Gravis"
+        "Autoimmune Disease",
+        "Systemic Lupus Erythematosus",
+        "Systemic Sclerosis (SSc)"
       ],
       "phase": [
         "PHASE1"
       ],
-      "status": "RECRUITING",
+      "status": "NOT_YET_RECRUITING",
       "interventions": [
-        "SYS6020 injection",
-        "SYS6020 injection",
-        "SYS6020 injection"
+        "HN2302 Injection"
       ],
       "primary_outcomes": [
-        "The frequency and the grade of DLT and the incidence of adverse events and serious adverse events. (For the dose-escalation phase)",
-        "Response rate at 6 months after dosing （For the dose-expansion phase)"
+        "Incidence of treatment-emergent adverse events (TEAEs)"
       ],
-      "enrollment": 60,
-      "start_date": "2025-03-04",
+      "enrollment": 12,
+      "start_date": "2026-12-31",
       "first_posted": "",
       "last_updated": "2026-08-12",
       "countries": [
         "China"
       ],
-      "summary": "This study is a single-arm, open, 2-stage (dose-escalation phase and dose-expansion phase), multi-center, phase I clinical trial to evaluate the safety and tolerance of SYS6020 injection in the participants with refractory systemic myasthenia gravis, and determine the recommended dose (RD) for subsequent studies of the product, and to preliminarily evaluate the clinical efficacy of the product, as well as to explore the pharmacokinetics and immunogenicity of the product in vivo.\n\nThe dose-escalation phase and dose-expansion phase include 7 periods, and they are respectively in sequence as follows: the screening period, apheresis period, pre-dosing assessment, SYS6020 injection infusion, DLT observation period, the primary follow-up period (6 months), and the long-term follow-up period (5 years). The DLT observation period is 28 days after receiving SYS6020 injection. The participants will not undergo lymphodepleting chemotherapy.\n\nThe efficacy and safety profile of the participants will be continuously assessed during the trial. Efficacy measurement includes the MG-ADL, QMG, MGC, MG-QoL 15R scale, MGFA clinical classification, and MGFA post-intervention state (MGFA PIS) grading scales, as well as self-antibodies, etc. Safety measurement includes vital signs, physical examination, laboratory tests, cytokines, and ECG, etc. The adverse events and concomitant therapy will be continuously collected during the trial. In addition, during the study period, blood samples will be collected from participants who have received SYS6020 treatment for PK/PD test, and immunogenicity test.\n\nFor the dose-escalation phase, 3 to 5 dose levels are proposed to be explored. The Safety Monitoring Committee (SMC) will discuss the safety data and make a decision if the next SYS6020 injection could be initiated or dose-escalation could be initiated. After the completion of the dose-escalation phase, the recommended doses would be determined for dose-expansion phase. For the dose-expansion phase, further safety and efficacy data will be collected among the participants who will receive the recommended dose of SYS6020 injection.",
-      "url": "https://clinicaltrials.gov/study/NCT06688435",
-      "asset_name": null,
-      "sowhat": "CAR-T expands beyond oncology into autoimmune disease, targeting B cells in refractory myasthenia gravis."
+      "summary": "This is an open-label, single-arm study designed to evaluate the safety and preliminary efficacy of HN2302 in patients with autoimmune diseases, including systemic lupus erythematosus (SLE) and systemic sclerosis (SSc).",
+      "url": "https://clinicaltrials.gov/study/NCT07523282",
+      "asset_name": "HN2302",
+      "sowhat": "CAR-T expansion into autoimmune disease represents major market opportunity beyond oncology, signaling therapeutic class maturation.",
+      "ai_modality": "Not reported"
     },
     {
       "nct_id": "NCT06801119",
@@ -4546,37 +4579,37 @@
       "ai_modality": "Not reported"
     },
     {
-      "nct_id": "NCT07523282",
-      "title": "Safety and Preliminary Efficacy of HN2302 in Patients With Autoimmune Diseases",
-      "sponsor": "Shenzhen MagicRNA Biotechnology Co., Ltd",
+      "nct_id": "NCT06688435",
+      "title": "A Study to Evaluate the Safety and Preliminary Efficacy of SYS6020 CAR T-cells in Patients With Refractory Generalized Myasthenia Gravis",
+      "sponsor": "CSPC ZhongQi Pharmaceutical Technology Co., Ltd.",
       "modality": "Not reported",
       "conditions": [
-        "Autoimmune Disease",
-        "Systemic Lupus Erythematosus",
-        "Systemic Sclerosis (SSc)"
+        "Myasthenia Gravis"
       ],
       "phase": [
         "PHASE1"
       ],
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "interventions": [
-        "HN2302 Injection"
+        "SYS6020 injection",
+        "SYS6020 injection",
+        "SYS6020 injection"
       ],
       "primary_outcomes": [
-        "Incidence of treatment-emergent adverse events (TEAEs)"
+        "The frequency and the grade of DLT and the incidence of adverse events and serious adverse events. (For the dose-escalation phase)",
+        "Response rate at 6 months after dosing （For the dose-expansion phase)"
       ],
-      "enrollment": 12,
-      "start_date": "2026-12-31",
+      "enrollment": 60,
+      "start_date": "2025-03-04",
       "first_posted": "",
       "last_updated": "2026-08-12",
       "countries": [
         "China"
       ],
-      "summary": "This is an open-label, single-arm study designed to evaluate the safety and preliminary efficacy of HN2302 in patients with autoimmune diseases, including systemic lupus erythematosus (SLE) and systemic sclerosis (SSc).",
-      "url": "https://clinicaltrials.gov/study/NCT07523282",
-      "asset_name": "HN2302",
-      "sowhat": "CAR-T expansion into autoimmune disease represents major market opportunity beyond oncology, signaling therapeutic class maturation.",
-      "ai_modality": "Not reported"
+      "summary": "This study is a single-arm, open, 2-stage (dose-escalation phase and dose-expansion phase), multi-center, phase I clinical trial to evaluate the safety and tolerance of SYS6020 injection in the participants with refractory systemic myasthenia gravis, and determine the recommended dose (RD) for subsequent studies of the product, and to preliminarily evaluate the clinical efficacy of the product, as well as to explore the pharmacokinetics and immunogenicity of the product in vivo.\n\nThe dose-escalation phase and dose-expansion phase include 7 periods, and they are respectively in sequence as follows: the screening period, apheresis period, pre-dosing assessment, SYS6020 injection infusion, DLT observation period, the primary follow-up period (6 months), and the long-term follow-up period (5 years). The DLT observation period is 28 days after receiving SYS6020 injection. The participants will not undergo lymphodepleting chemotherapy.\n\nThe efficacy and safety profile of the participants will be continuously assessed during the trial. Efficacy measurement includes the MG-ADL, QMG, MGC, MG-QoL 15R scale, MGFA clinical classification, and MGFA post-intervention state (MGFA PIS) grading scales, as well as self-antibodies, etc. Safety measurement includes vital signs, physical examination, laboratory tests, cytokines, and ECG, etc. The adverse events and concomitant therapy will be continuously collected during the trial. In addition, during the study period, blood samples will be collected from participants who have received SYS6020 treatment for PK/PD test, and immunogenicity test.\n\nFor the dose-escalation phase, 3 to 5 dose levels are proposed to be explored. The Safety Monitoring Committee (SMC) will discuss the safety data and make a decision if the next SYS6020 injection could be initiated or dose-escalation could be initiated. After the completion of the dose-escalation phase, the recommended doses would be determined for dose-expansion phase. For the dose-expansion phase, further safety and efficacy data will be collected among the participants who will receive the recommended dose of SYS6020 injection.",
+      "url": "https://clinicaltrials.gov/study/NCT06688435",
+      "asset_name": null,
+      "sowhat": "CAR-T expands beyond oncology into autoimmune disease, targeting B cells in refractory myasthenia gravis."
     },
     {
       "nct_id": "NCT07756268",
@@ -4920,6 +4953,37 @@
       "sowhat": "Microbiome composition may predict CAR-T response heterogeneity and toxicity in DLBCL patients."
     },
     {
+      "nct_id": "NCT07429721",
+      "title": "A Clinical Study to Evaluate the Safety and Preliminary Efficacy of QI-019A in Patients With Relapsed/Refractory Multiple Myeloma.",
+      "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+      "modality": "Not reported",
+      "conditions": [
+        "Multiple Myeloma (MM)"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "QI-019A Injection"
+      ],
+      "primary_outcomes": [
+        "The number and severity of dose-limiting toxicity (DLT)events",
+        "The total number, incidence, and severity of Adverse Events(AEs)"
+      ],
+      "enrollment": 24,
+      "start_date": "2026-03-03",
+      "first_posted": "",
+      "last_updated": "2026-07-22",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is a single-arm, open-label, single-center clinical trial to evaluate the safety, tolerability, efficacy, pharmacokinetics, and pharmacodynamics of QI-019A in patients with relapsed/refractory multiple myeloma.",
+      "url": "https://clinicaltrials.gov/study/NCT07429721",
+      "asset_name": null,
+      "sowhat": "Chinese institution advances early-stage CAR-T therapy for relapsed/refractory myeloma, expanding Asian competition in cell therapy."
+    },
+    {
       "nct_id": "NCT06691685",
       "title": "A Clinical Study to Evaluate the Safety and Efficacy of ESO-T01 in Treating Relapsed/Refractory Multiple Myeloma.",
       "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
@@ -4951,37 +5015,6 @@
       "url": "https://clinicaltrials.gov/study/NCT06691685",
       "asset_name": null,
       "sowhat": "Chinese team expands CAR-T addressable market beyond standard targets via ESO antigen approach in MM."
-    },
-    {
-      "nct_id": "NCT07429721",
-      "title": "A Clinical Study to Evaluate the Safety and Preliminary Efficacy of QI-019A in Patients With Relapsed/Refractory Multiple Myeloma.",
-      "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
-      "modality": "Not reported",
-      "conditions": [
-        "Multiple Myeloma (MM)"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "QI-019A Injection"
-      ],
-      "primary_outcomes": [
-        "The number and severity of dose-limiting toxicity (DLT)events",
-        "The total number, incidence, and severity of Adverse Events(AEs)"
-      ],
-      "enrollment": 24,
-      "start_date": "2026-03-03",
-      "first_posted": "",
-      "last_updated": "2026-07-22",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single-arm, open-label, single-center clinical trial to evaluate the safety, tolerability, efficacy, pharmacokinetics, and pharmacodynamics of QI-019A in patients with relapsed/refractory multiple myeloma.",
-      "url": "https://clinicaltrials.gov/study/NCT07429721",
-      "asset_name": null,
-      "sowhat": "Chinese institution advances early-stage CAR-T therapy for relapsed/refractory myeloma, expanding Asian competition in cell therapy."
     },
     {
       "nct_id": "NCT07101705",
@@ -5218,39 +5251,6 @@
       "sowhat": "Chinese biotech expands CAR-T into solid tumors via CEA targeting, challenging Western dominance in difficult-to-treat cancers."
     },
     {
-      "nct_id": "NCT07696481",
-      "title": "Clinical Study on the Safety and Efficacy of PID23 Injection in Patients With Relapsed/Refractory Acute Leukemia",
-      "sponsor": "Zhujiang Hospital",
-      "modality": "In vivo CAR-T",
-      "conditions": [
-        "Relapsed or Refractory Acute Leukemia",
-        "Relapsed or Refractory Acute Lymphoblastic Leukemia",
-        "Relapsed or Refractory Acute Myeloid Leukemia (AML)"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "PID23 Injection"
-      ],
-      "primary_outcomes": [
-        "Incidence of Dose-Limiting Toxicities (DLTs)",
-        "Incidence and Severity of Treatment-Emergent Adverse Events"
-      ],
-      "enrollment": 18,
-      "start_date": "2026-08-01",
-      "first_posted": "",
-      "last_updated": "2026-07-10",
-      "countries": [
-        "China"
-      ],
-      "summary": "Relapsed or refractory acute leukemia (R/R AL) is a life-threatening blood cancer with poor outcomes and limited treatment options. PID23 Injection is an innovative in vivo CAR-T therapy that delivers a viral vector encoding three targets (CD19, BCMA, and CD70) directly into patients, enabling their own T cells to generate functional CAR-T cells against leukemia cells. This single-center, single-arm, open-label, dose-escalation study (3 dose levels: 0.8×10⁹, 2×10⁹, and 4×10⁹ TU) plans to enroll 3-18 patients with R/R AL aged 3-75 years, ECOG 0-2, and positive for at least one target. The primary objective is to evaluate safety, tolerability, and determine the recommended dose. Secondary objectives include preliminary efficacy (remission, survival), pharmacokinetics (CAR-T expansion), pharmacodynamics (cytokine changes), and exploratory viral clearance. After a single intravenous infusion, patients are hospitalized for ≥3 weeks, followed by monthly visits for 3 months, then every 3 months for up to 2 years. Enrollment is from May 2026 to May 2027, with follow-up through May 2029. The study is conducted at Zhujiang Hospital of Southern Medical University (PI: Prof. Li Yuhua).",
-      "url": "https://clinicaltrials.gov/study/NCT07696481",
-      "asset_name": null,
-      "sowhat": "In vivo CAR-T using multi-target viral vector approach advances beyond ex vivo manufacturing paradigm for acute leukemia."
-    },
-    {
       "nct_id": "NCT03549442",
       "title": "Up-front CART-BCMA With or Without huCART19 in High-risk Multiple Myeloma",
       "sponsor": "University of Pennsylvania",
@@ -5282,6 +5282,39 @@
       "url": "https://clinicaltrials.gov/study/NCT03549442",
       "asset_name": null,
       "sowhat": "Early CAR-T consolidation in newly-diagnosed myeloma could shift treatment paradigm from salvage to frontline positioning."
+    },
+    {
+      "nct_id": "NCT07696481",
+      "title": "Clinical Study on the Safety and Efficacy of PID23 Injection in Patients With Relapsed/Refractory Acute Leukemia",
+      "sponsor": "Zhujiang Hospital",
+      "modality": "In vivo CAR-T",
+      "conditions": [
+        "Relapsed or Refractory Acute Leukemia",
+        "Relapsed or Refractory Acute Lymphoblastic Leukemia",
+        "Relapsed or Refractory Acute Myeloid Leukemia (AML)"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "PID23 Injection"
+      ],
+      "primary_outcomes": [
+        "Incidence of Dose-Limiting Toxicities (DLTs)",
+        "Incidence and Severity of Treatment-Emergent Adverse Events"
+      ],
+      "enrollment": 18,
+      "start_date": "2026-08-01",
+      "first_posted": "",
+      "last_updated": "2026-07-10",
+      "countries": [
+        "China"
+      ],
+      "summary": "Relapsed or refractory acute leukemia (R/R AL) is a life-threatening blood cancer with poor outcomes and limited treatment options. PID23 Injection is an innovative in vivo CAR-T therapy that delivers a viral vector encoding three targets (CD19, BCMA, and CD70) directly into patients, enabling their own T cells to generate functional CAR-T cells against leukemia cells. This single-center, single-arm, open-label, dose-escalation study (3 dose levels: 0.8×10⁹, 2×10⁹, and 4×10⁹ TU) plans to enroll 3-18 patients with R/R AL aged 3-75 years, ECOG 0-2, and positive for at least one target. The primary objective is to evaluate safety, tolerability, and determine the recommended dose. Secondary objectives include preliminary efficacy (remission, survival), pharmacokinetics (CAR-T expansion), pharmacodynamics (cytokine changes), and exploratory viral clearance. After a single intravenous infusion, patients are hospitalized for ≥3 weeks, followed by monthly visits for 3 months, then every 3 months for up to 2 years. Enrollment is from May 2026 to May 2027, with follow-up through May 2029. The study is conducted at Zhujiang Hospital of Southern Medical University (PI: Prof. Li Yuhua).",
+      "url": "https://clinicaltrials.gov/study/NCT07696481",
+      "asset_name": null,
+      "sowhat": "In vivo CAR-T using multi-target viral vector approach advances beyond ex vivo manufacturing paradigm for acute leukemia."
     },
     {
       "nct_id": "NCT07695012",
@@ -5336,18 +5369,18 @@
       "first_posted": "",
       "last_updated": "2026-07-09",
       "countries": [
-        "Belgium",
-        "United Kingdom",
-        "Norway",
-        "Germany",
-        "United States",
-        "Australia",
         "Italy",
-        "Spain",
-        "France",
+        "Belgium",
         "Austria",
         "Japan",
-        "Netherlands"
+        "Netherlands",
+        "United States",
+        "Australia",
+        "United Kingdom",
+        "Norway",
+        "Spain",
+        "France",
+        "Germany"
       ],
       "summary": "This is a multi-center, phase II study to determine the efficacy and safety of tisagenlecleucel in adult patients with relapsed or refractory FL.",
       "url": "https://clinicaltrials.gov/study/NCT03568461",
@@ -5481,9 +5514,9 @@
       "first_posted": "",
       "last_updated": "2026-07-02",
       "countries": [
+        "Netherlands",
         "Belgium",
-        "United Kingdom",
-        "Netherlands"
+        "United Kingdom"
       ],
       "summary": "The purpose of this study is to evaluate the safety and tolerability of TX200-TR101 and its effects on the donated kidney in living donor kidney transplant recipients. TX200-TR101 is a product made from a kidney transplant recipient's own immune cells, which are genetically modified and designed to help the transplant recipient's body accept their donated kidney and prevent their immune system from rejecting it.",
       "url": "https://clinicaltrials.gov/study/NCT04817774",
@@ -5780,39 +5813,6 @@
       "sowhat": "Dual-targeting CD30/CCR4 CAR-T expands beyond Hodgkin's to cutaneous lymphomas, addressing underserved solid-tumor-adjacent indications."
     },
     {
-      "nct_id": "NCT07628595",
-      "title": "Safety and Efficacy of RN9101 in the Treatment of Relapsed/Refractory Multiple Myeloma",
-      "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
-      "modality": "In vivo CAR-T",
-      "conditions": [
-        "Multiple Myeloma (MM)"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "RN9101 injection"
-      ],
-      "primary_outcomes": [
-        "Dose-limiting toxicities (DLTs)",
-        "Cytokine release syndrome (CRS)",
-        "immune cell-associated neurotoxicity syndrome (ICANS)",
-        "Treatment-associated adverse effects (AEs)"
-      ],
-      "enrollment": 19,
-      "start_date": "2026-07-01",
-      "first_posted": "",
-      "last_updated": "2026-06-10",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single arm, open-label, dose escalation, phase 1 study to evaluate the safety, tolerability, preliminary efficacy, pharmacokinetics, pharmacodynamics and immunogenicity of RN9101 injection for patients with relapsed/refractory multiple myeloma.",
-      "url": "https://clinicaltrials.gov/study/NCT07628595",
-      "asset_name": null,
-      "sowhat": "Chinese in vivo CAR-T advances into clinical testing for hard-to-treat multiple myeloma, expanding competitive landscape beyond Western players."
-    },
-    {
       "nct_id": "NCT03016377",
       "title": "Administration of Autologous CAR-T CD19 Antigen With Inducible Safety Switch in Patients With Relapsed/Refractory ALL",
       "sponsor": "UNC Lineberger Comprehensive Cancer Center",
@@ -5846,6 +5846,39 @@
       "url": "https://clinicaltrials.gov/study/NCT03016377",
       "asset_name": null,
       "sowhat": "Inducible safety switch innovation addresses CAR-T toxicity concerns in relapsed/refractory ALL patients."
+    },
+    {
+      "nct_id": "NCT07628595",
+      "title": "Safety and Efficacy of RN9101 in the Treatment of Relapsed/Refractory Multiple Myeloma",
+      "sponsor": "The First Affiliated Hospital with Nanjing Medical University",
+      "modality": "In vivo CAR-T",
+      "conditions": [
+        "Multiple Myeloma (MM)"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "RN9101 injection"
+      ],
+      "primary_outcomes": [
+        "Dose-limiting toxicities (DLTs)",
+        "Cytokine release syndrome (CRS)",
+        "immune cell-associated neurotoxicity syndrome (ICANS)",
+        "Treatment-associated adverse effects (AEs)"
+      ],
+      "enrollment": 19,
+      "start_date": "2026-07-01",
+      "first_posted": "",
+      "last_updated": "2026-06-10",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is a single arm, open-label, dose escalation, phase 1 study to evaluate the safety, tolerability, preliminary efficacy, pharmacokinetics, pharmacodynamics and immunogenicity of RN9101 injection for patients with relapsed/refractory multiple myeloma.",
+      "url": "https://clinicaltrials.gov/study/NCT07628595",
+      "asset_name": null,
+      "sowhat": "Chinese in vivo CAR-T advances into clinical testing for hard-to-treat multiple myeloma, expanding competitive landscape beyond Western players."
     },
     {
       "nct_id": "NCT04892277",
@@ -6033,36 +6066,35 @@
       "sowhat": "XPO-1 inhibitor combinations could unlock CAR-T efficacy in chemotherapy-resistant NHL patients."
     },
     {
-      "nct_id": "NCT07309900",
-      "title": "IASO208 Injection in the Treatment of Relapsed/Refractory B-cell Malignancies",
-      "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
-      "modality": "Not reported",
+      "nct_id": "NCT07617740",
+      "title": "IASO207 Injection for Active Refractory Systemic Lupus Erythematosus (SLE)",
+      "sponsor": "Peking University People's Hospital",
+      "modality": "In vivo CAR-T",
       "conditions": [
-        "Relapsed/Refractory B-cell Malignancies"
+        "REFRACTORY SYSTEMIC LUPUS ERYTHEMATOSUS"
       ],
       "phase": [
-        "PHASE1"
+        "EARLY_PHASE1"
       ],
       "status": "RECRUITING",
       "interventions": [
-        "IASO208 injection"
+        "IASO207 Injection"
       ],
       "primary_outcomes": [
-        "The incidence of dose-limiting toxicity (DLT);",
-        "The incidence and severity of adverse events (AEs)",
-        "The types、incidence and severity of abnormal laboratory tests;"
+        "Safety endpoint - Adverse Events (AEs)",
+        "Safety endpoint - The incidence of dose-limiting toxicity (DLT)"
       ],
-      "enrollment": 12,
-      "start_date": "2025-11-21",
+      "enrollment": 18,
+      "start_date": "2026-05-25",
       "first_posted": "",
       "last_updated": "2026-06-01",
       "countries": [
         "China"
       ],
-      "summary": "This is an investigator-initiated, single-arm, open-label clinical study. It employs a dose-escalation design to evaluate the safety, pharmacokinetics, and preliminary efficacy of IASO208 injection in relapsed/refractory B-cell malignancies.",
-      "url": "https://clinicaltrials.gov/study/NCT07309900",
+      "summary": "This is a single-center, open-label, exploratory clinical study designed to evaluate the efficacy and safety of IASO207 Injection (in vivo CAR-T) in patients with active refractory systemic lupus erythematosus.",
+      "url": "https://clinicaltrials.gov/study/NCT07617740",
       "asset_name": null,
-      "sowhat": "Chinese academic center advances early-stage CAR-T for relapsed/refractory B-cell malignancies via dose-escalation safety study."
+      "sowhat": "In vivo CAR-T expands beyond oncology into autoimmune disease, targeting B cells in refractory lupus treatment."
     },
     {
       "nct_id": "NCT07617285",
@@ -6098,35 +6130,36 @@
       "sowhat": "Allogeneic CAR-T targeting NKG2DL advances off-the-shelf AML therapy, potentially reducing manufacturing timelines versus autologous approaches."
     },
     {
-      "nct_id": "NCT07617740",
-      "title": "IASO207 Injection for Active Refractory Systemic Lupus Erythematosus (SLE)",
-      "sponsor": "Peking University People's Hospital",
-      "modality": "In vivo CAR-T",
+      "nct_id": "NCT07309900",
+      "title": "IASO208 Injection in the Treatment of Relapsed/Refractory B-cell Malignancies",
+      "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+      "modality": "Not reported",
       "conditions": [
-        "REFRACTORY SYSTEMIC LUPUS ERYTHEMATOSUS"
+        "Relapsed/Refractory B-cell Malignancies"
       ],
       "phase": [
-        "EARLY_PHASE1"
+        "PHASE1"
       ],
       "status": "RECRUITING",
       "interventions": [
-        "IASO207 Injection"
+        "IASO208 injection"
       ],
       "primary_outcomes": [
-        "Safety endpoint - Adverse Events (AEs)",
-        "Safety endpoint - The incidence of dose-limiting toxicity (DLT)"
+        "The incidence of dose-limiting toxicity (DLT);",
+        "The incidence and severity of adverse events (AEs)",
+        "The types、incidence and severity of abnormal laboratory tests;"
       ],
-      "enrollment": 18,
-      "start_date": "2026-05-25",
+      "enrollment": 12,
+      "start_date": "2025-11-21",
       "first_posted": "",
       "last_updated": "2026-06-01",
       "countries": [
         "China"
       ],
-      "summary": "This is a single-center, open-label, exploratory clinical study designed to evaluate the efficacy and safety of IASO207 Injection (in vivo CAR-T) in patients with active refractory systemic lupus erythematosus.",
-      "url": "https://clinicaltrials.gov/study/NCT07617740",
+      "summary": "This is an investigator-initiated, single-arm, open-label clinical study. It employs a dose-escalation design to evaluate the safety, pharmacokinetics, and preliminary efficacy of IASO208 injection in relapsed/refractory B-cell malignancies.",
+      "url": "https://clinicaltrials.gov/study/NCT07309900",
       "asset_name": null,
-      "sowhat": "In vivo CAR-T expands beyond oncology into autoimmune disease, targeting B cells in refractory lupus treatment."
+      "sowhat": "Chinese academic center advances early-stage CAR-T for relapsed/refractory B-cell malignancies via dose-escalation safety study."
     },
     {
       "nct_id": "NCT07613411",
@@ -6193,33 +6226,6 @@
       "sowhat": "Chinese academic center advances in vivo CAR-T for relapsed/refractory B-ALL with novel U96 construct."
     },
     {
-      "nct_id": "NCT07609485",
-      "title": "Identifying Cellular and Molecular Determinants of Efficacy and Resistance in Patients Undergoing CAR-T Therapy",
-      "sponsor": "University Hospital, Lille",
-      "modality": "Ex vivo CAR-T",
-      "conditions": [
-        "Cancer",
-        "Hematologic Malignancy"
-      ],
-      "phase": [],
-      "status": "RECRUITING",
-      "interventions": [],
-      "primary_outcomes": [
-        "Treatment failure (progression and relapse) will be evaluated according to standard criteria"
-      ],
-      "enrollment": 700,
-      "start_date": "2021-02-18",
-      "first_posted": "",
-      "last_updated": "2026-05-27",
-      "countries": [
-        "France"
-      ],
-      "summary": "In recent years we have witnessed a breakthrough in the treatment of leukemia and lymphoma using autologous CAR-T cells that can induce durable remission in patients. Multiple approved CAR-T therapy trials, including those at our centre, have consistently yielded objective tumor regression rates in about 40% of patients that have progressed after multiple previous chemo or targeted therapies. However, not all the patients respond to the therapy and rate of relapse is unfortunately common. Hence, the identification of biomarkers to track clinical activity of CAR-T and as predictive tools for patient selection is critical in our quest to develop personalized cellular therapies, where both degree and duration of response varies among different patients. For CAR-T therapy to truly live up to its promise, it is imperative to increase durable response rates. The success of CAR-T therapy not only depends in targeting antigens (e.x. CD19, BCMA) commonly expressed by malignant cells but also limited by poor persistence and trafficking of infused CAR-T cells in vivo. Hence highlighting the need to identify factors that exhibit optimal homing to the target sites and are able to persist long-term for continuous tumor surveillance. Furthermore, we lack comprehensive knowledge on how certain patients with leukemia and lymphoma achieve complete durable anti-cancer response upon CAR-T infusion whereas other either partially respond to the therapy and then relapse, or do not respond at all. Determining cellular and molecular factors that contribute to optimal homing of CAR-T cell to target sites as well as their long-term persistence will help us to design improved CAR-T based therapy against lymphoma other malignancies.",
-      "url": "https://clinicaltrials.gov/study/NCT07609485",
-      "asset_name": null,
-      "sowhat": "Understanding CAR-T resistance mechanisms could unlock biomarkers to predict responders and improve 40% response rates."
-    },
-    {
       "nct_id": "NCT07541391",
       "title": "Autologous Chimeric Antigen Receptor (CAR) T-cells Targeting the Kappa Myeloma Antigen (KMA) in Kappa Restricted Multiple Myeloma Patients With Relapsed/Refractory Disease",
       "sponsor": "Peter MacCallum Cancer Centre, Australia",
@@ -6249,6 +6255,33 @@
       "url": "https://clinicaltrials.gov/study/NCT07541391",
       "asset_name": null,
       "sowhat": "Novel kappa-restricted CAR-T targets underexplored myeloma antigen subset with potential differentiation opportunity."
+    },
+    {
+      "nct_id": "NCT07609485",
+      "title": "Identifying Cellular and Molecular Determinants of Efficacy and Resistance in Patients Undergoing CAR-T Therapy",
+      "sponsor": "University Hospital, Lille",
+      "modality": "Ex vivo CAR-T",
+      "conditions": [
+        "Cancer",
+        "Hematologic Malignancy"
+      ],
+      "phase": [],
+      "status": "RECRUITING",
+      "interventions": [],
+      "primary_outcomes": [
+        "Treatment failure (progression and relapse) will be evaluated according to standard criteria"
+      ],
+      "enrollment": 700,
+      "start_date": "2021-02-18",
+      "first_posted": "",
+      "last_updated": "2026-05-27",
+      "countries": [
+        "France"
+      ],
+      "summary": "In recent years we have witnessed a breakthrough in the treatment of leukemia and lymphoma using autologous CAR-T cells that can induce durable remission in patients. Multiple approved CAR-T therapy trials, including those at our centre, have consistently yielded objective tumor regression rates in about 40% of patients that have progressed after multiple previous chemo or targeted therapies. However, not all the patients respond to the therapy and rate of relapse is unfortunately common. Hence, the identification of biomarkers to track clinical activity of CAR-T and as predictive tools for patient selection is critical in our quest to develop personalized cellular therapies, where both degree and duration of response varies among different patients. For CAR-T therapy to truly live up to its promise, it is imperative to increase durable response rates. The success of CAR-T therapy not only depends in targeting antigens (e.x. CD19, BCMA) commonly expressed by malignant cells but also limited by poor persistence and trafficking of infused CAR-T cells in vivo. Hence highlighting the need to identify factors that exhibit optimal homing to the target sites and are able to persist long-term for continuous tumor surveillance. Furthermore, we lack comprehensive knowledge on how certain patients with leukemia and lymphoma achieve complete durable anti-cancer response upon CAR-T infusion whereas other either partially respond to the therapy and then relapse, or do not respond at all. Determining cellular and molecular factors that contribute to optimal homing of CAR-T cell to target sites as well as their long-term persistence will help us to design improved CAR-T based therapy against lymphoma other malignancies.",
+      "url": "https://clinicaltrials.gov/study/NCT07609485",
+      "asset_name": null,
+      "sowhat": "Understanding CAR-T resistance mechanisms could unlock biomarkers to predict responders and improve 40% response rates."
     },
     {
       "nct_id": "NCT07240857",
@@ -6912,36 +6945,6 @@
       "sowhat": "In vivo CAR-T expanding beyond oncology into autoimmune diseases; CD19 targeting suggests B-cell depletion strategy validation."
     },
     {
-      "nct_id": "NCT07539688",
-      "title": "Phase I Clinical Study on the Safety and Efficacy of CY-219 CAR-T Cell Injection in the Treatment of Relapsed/Refractory B-Cell Lymphoma",
-      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
-      "modality": "Not reported",
-      "conditions": [
-        "Relapsed/Refractory B-cell Lymphoma",
-        "Diffuse Large B-cell Lymphoma",
-        "Inert B-cell Lymphoma Transformed Into Large B-cell Lymphoma (Excluding Richter Transformation, THRLBCL, and BL)"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "CY-219 CAR-T"
-      ],
-      "primary_outcomes": [
-        "Safety indicators"
-      ],
-      "enrollment": 18,
-      "start_date": "2026-05-01",
-      "first_posted": "",
-      "last_updated": "2026-04-20",
-      "countries": [],
-      "summary": "This study is an open-label, single-arm, prospective clinical trial involving patients with relapsed/refractory B-cell lymphoma, aimed at evaluating the safety and efficacy of CAR-T cell infusion.",
-      "url": "https://clinicaltrials.gov/study/NCT07539688",
-      "asset_name": null,
-      "sowhat": "Chinese institution advancing CAR-T for relapsed/refractory B-cell lymphoma, signaling competitive activity in underserved DLBCL segment."
-    },
-    {
       "nct_id": "NCT07539233",
       "title": "A Clinical Study to Evaluate the Safety and Preliminary Efficacy of QI-019B in Patients With Relapsed/Refractory Multiple Myeloma.",
       "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
@@ -6971,6 +6974,36 @@
       "url": "https://clinicaltrials.gov/study/NCT07539233",
       "asset_name": null,
       "sowhat": "Chinese CAR-T developer advances early-stage multiple myeloma program, signaling competitive activity in Asian markets."
+    },
+    {
+      "nct_id": "NCT07539688",
+      "title": "Phase I Clinical Study on the Safety and Efficacy of CY-219 CAR-T Cell Injection in the Treatment of Relapsed/Refractory B-Cell Lymphoma",
+      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
+      "modality": "Not reported",
+      "conditions": [
+        "Relapsed/Refractory B-cell Lymphoma",
+        "Diffuse Large B-cell Lymphoma",
+        "Inert B-cell Lymphoma Transformed Into Large B-cell Lymphoma (Excluding Richter Transformation, THRLBCL, and BL)"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "CY-219 CAR-T"
+      ],
+      "primary_outcomes": [
+        "Safety indicators"
+      ],
+      "enrollment": 18,
+      "start_date": "2026-05-01",
+      "first_posted": "",
+      "last_updated": "2026-04-20",
+      "countries": [],
+      "summary": "This study is an open-label, single-arm, prospective clinical trial involving patients with relapsed/refractory B-cell lymphoma, aimed at evaluating the safety and efficacy of CAR-T cell infusion.",
+      "url": "https://clinicaltrials.gov/study/NCT07539688",
+      "asset_name": null,
+      "sowhat": "Chinese institution advancing CAR-T for relapsed/refractory B-cell lymphoma, signaling competitive activity in underserved DLBCL segment."
     },
     {
       "nct_id": "NCT07537049",
@@ -7196,6 +7229,38 @@
       "sowhat": "Dual-target CAR/TRuC-T with in vivo persistence monitoring advances China's competitive position in relapsed/refractory B-cell lymphoma."
     },
     {
+      "nct_id": "NCT07500805",
+      "title": "UCL70805F in Patients With CD70-positive Advanced Renal Clear Cell Carcinoma",
+      "sponsor": "UTC Therapeutics Inc.",
+      "modality": "Not reported",
+      "conditions": [
+        "CD70-positive Advanced Renal Clear Cell Carcinoma"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "UCL70805F"
+      ],
+      "primary_outcomes": [
+        "Adverse Events (AEs)",
+        "Serious Adverse Events (SAEs)",
+        "Dose-limiting Toxicities (DLTs)"
+      ],
+      "enrollment": 21,
+      "start_date": "2026-05-01",
+      "first_posted": "",
+      "last_updated": "2026-03-30",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is a single-arm, open-label, exploratory clinical study to evaluate the safety and preliminary efficacy of UCL70805F in patients with CD70-positive advanced renal clear cell carcinoma.",
+      "url": "https://clinicaltrials.gov/study/NCT07500805",
+      "asset_name": null,
+      "sowhat": "UTC Therapeutics expands CAR-T addressable oncology market beyond hematologic malignancies into solid tumors."
+    },
+    {
       "nct_id": "NCT07502118",
       "title": "NexCAR19 (Talikabtagene Autoleucel) in Relapsed/Refractory B-Cell Malignancies (NexCAR19)",
       "sponsor": "Health Institutes of Turkey",
@@ -7229,38 +7294,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07502118",
       "asset_name": null,
       "sowhat": "Turkey advances anti-CD19 CAR-T development for relapsed/refractory B-cell malignancies in Phase 2-3 trial."
-    },
-    {
-      "nct_id": "NCT07500805",
-      "title": "UCL70805F in Patients With CD70-positive Advanced Renal Clear Cell Carcinoma",
-      "sponsor": "UTC Therapeutics Inc.",
-      "modality": "Not reported",
-      "conditions": [
-        "CD70-positive Advanced Renal Clear Cell Carcinoma"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "UCL70805F"
-      ],
-      "primary_outcomes": [
-        "Adverse Events (AEs)",
-        "Serious Adverse Events (SAEs)",
-        "Dose-limiting Toxicities (DLTs)"
-      ],
-      "enrollment": 21,
-      "start_date": "2026-05-01",
-      "first_posted": "",
-      "last_updated": "2026-03-30",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single-arm, open-label, exploratory clinical study to evaluate the safety and preliminary efficacy of UCL70805F in patients with CD70-positive advanced renal clear cell carcinoma.",
-      "url": "https://clinicaltrials.gov/study/NCT07500805",
-      "asset_name": null,
-      "sowhat": "UTC Therapeutics expands CAR-T addressable oncology market beyond hematologic malignancies into solid tumors."
     },
     {
       "nct_id": "NCT07376642",
@@ -7844,6 +7877,37 @@
       "ai_modality": "Not reported"
     },
     {
+      "nct_id": "NCT03029338",
+      "title": "CD19 CAR T Cells in Patients With Relapsed or Refractory CD19 Positive B-cell Lymphoma",
+      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
+      "modality": "Not reported",
+      "conditions": [
+        "Lymphomas Non-Hodgkin's B-Cell",
+        "Relapse"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "COMPLETED",
+      "interventions": [
+        "CD19 CAR T cells"
+      ],
+      "primary_outcomes": [
+        "Number of patients with adverse events"
+      ],
+      "enrollment": 20,
+      "start_date": "2017-06-08",
+      "first_posted": "",
+      "last_updated": "2026-02-11",
+      "countries": [
+        "China"
+      ],
+      "summary": "In this single-center, open-label, no control, prospective clinical trial, a total of 10 relapsed or refractory CD19 positive B-cell Non-Hodgkin Lymphoma (NHL) patients will be enrolled.CD19 CAR T cells(total dose of 2×10\\^6/kg-1×10\\^7/kg) will be intravenously infused to patient in a three-day split-dose regimen: 10% on day 0, 30% on day 1 and 60% on day 2. The purpose of current study is to determine the clinical efficacy and safety of CD19 CAR T cells in patients with relapsed or refractory CD19 positive B-cell lymphoma.",
+      "url": "https://clinicaltrials.gov/study/NCT03029338",
+      "asset_name": null,
+      "sowhat": "Chinese institute validates CD19 CAR-T dosing strategy in relapsed/refractory NHL patients via split-dose administration."
+    },
+    {
       "nct_id": "NCT04067414",
       "title": "Exploratory Study of CD19-targeted Chimeric Antigen Receptor T Cells(BZ019) for Relapsed and Refractory B-cell Lymphoma",
       "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
@@ -7907,35 +7971,34 @@
       "sowhat": "Chinese BCMA CAR-T shows early safety/efficacy in r/r MM, intensifying competition against established Western programs."
     },
     {
-      "nct_id": "NCT03029338",
-      "title": "CD19 CAR T Cells in Patients With Relapsed or Refractory CD19 Positive B-cell Lymphoma",
-      "sponsor": "Institute of Hematology & Blood Diseases Hospital, China",
-      "modality": "Not reported",
+      "nct_id": "NCT07398963",
+      "title": "Clinical Study of Oncolytic Vaccinia VIrus Delivering Targeted CD19 in Vivo CAR-T/M Therapy for Refractory/Relapsed B-cell Lymphoma",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "modality": "In vivo CAR-T",
       "conditions": [
-        "Lymphomas Non-Hodgkin's B-Cell",
-        "Relapse"
+        "Refractory/Relapsed B-cell Lymphoma"
       ],
       "phase": [
         "PHASE1"
       ],
-      "status": "COMPLETED",
+      "status": "RECRUITING",
       "interventions": [
-        "CD19 CAR T cells"
+        "CD19-CAR novel oncolytic vaccinia virus"
       ],
       "primary_outcomes": [
-        "Number of patients with adverse events"
+        "Incidence of dose limiting toxicity (DLTs)"
       ],
-      "enrollment": 20,
-      "start_date": "2017-06-08",
+      "enrollment": 48,
+      "start_date": "2026-02",
       "first_posted": "",
-      "last_updated": "2026-02-11",
+      "last_updated": "2026-02-10",
       "countries": [
         "China"
       ],
-      "summary": "In this single-center, open-label, no control, prospective clinical trial, a total of 10 relapsed or refractory CD19 positive B-cell Non-Hodgkin Lymphoma (NHL) patients will be enrolled.CD19 CAR T cells(total dose of 2×10\\^6/kg-1×10\\^7/kg) will be intravenously infused to patient in a three-day split-dose regimen: 10% on day 0, 30% on day 1 and 60% on day 2. The purpose of current study is to determine the clinical efficacy and safety of CD19 CAR T cells in patients with relapsed or refractory CD19 positive B-cell lymphoma.",
-      "url": "https://clinicaltrials.gov/study/NCT03029338",
+      "summary": "To study the safety and effectiveness of oncolytic Vaccinia VIrus-Delivered Targeted CD19 In Vivo CAR-T/M Therapy for Refractory/Relapsed B-Cell Lymphoma",
+      "url": "https://clinicaltrials.gov/study/NCT07398963",
       "asset_name": null,
-      "sowhat": "Chinese institute validates CD19 CAR-T dosing strategy in relapsed/refractory NHL patients via split-dose administration."
+      "sowhat": "Viral vector delivery of in vivo CAR-T offers potential manufacturing simplification for difficult-to-treat lymphomas."
     },
     {
       "nct_id": "NCT07399769",
@@ -7967,68 +8030,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07399769",
       "asset_name": null,
       "sowhat": "MSLN CAR-T advances solid tumor treatment, tracking in vivo persistence and expansion correlations with clinical outcomes."
-    },
-    {
-      "nct_id": "NCT07398963",
-      "title": "Clinical Study of Oncolytic Vaccinia VIrus Delivering Targeted CD19 in Vivo CAR-T/M Therapy for Refractory/Relapsed B-cell Lymphoma",
-      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
-      "modality": "In vivo CAR-T",
-      "conditions": [
-        "Refractory/Relapsed B-cell Lymphoma"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "CD19-CAR novel oncolytic vaccinia virus"
-      ],
-      "primary_outcomes": [
-        "Incidence of dose limiting toxicity (DLTs)"
-      ],
-      "enrollment": 48,
-      "start_date": "2026-02",
-      "first_posted": "",
-      "last_updated": "2026-02-10",
-      "countries": [
-        "China"
-      ],
-      "summary": "To study the safety and effectiveness of oncolytic Vaccinia VIrus-Delivered Targeted CD19 In Vivo CAR-T/M Therapy for Refractory/Relapsed B-Cell Lymphoma",
-      "url": "https://clinicaltrials.gov/study/NCT07398963",
-      "asset_name": null,
-      "sowhat": "Viral vector delivery of in vivo CAR-T offers potential manufacturing simplification for difficult-to-treat lymphomas."
-    },
-    {
-      "nct_id": "NCT07394205",
-      "title": "Clinical Study of CBG131 CAR-T Cell Injection for the Treatment of CLDN18.2-Positive Advanced Gastric and Pancreatic Cancer",
-      "sponsor": "First Affiliated Hospital of Wenzhou Medical University",
-      "modality": "Ex vivo CAR-T",
-      "conditions": [
-        "Advanced Gastric and Pancreatic Cancer"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "CBG131 CAR-T Cell Infusion"
-      ],
-      "primary_outcomes": [
-        "Incidence and Grading of Adverse Events (AEs) and Serious Adverse Events (SAEs)（Including CRS and ICANS）",
-        "Incidence and Determination of Dose-Limiting Toxicity (DLT) Related to CBG131",
-        "Maximum Tolerated Dose (MTD) and Optimal Dosage of CBG131（Determined by 3+3 Dose-Escalation Schema）"
-      ],
-      "enrollment": 18,
-      "start_date": "2026-09-30",
-      "first_posted": "",
-      "last_updated": "2026-02-06",
-      "countries": [
-        "China"
-      ],
-      "summary": "The goal of this clinical trial is to learn if CBG131 works to treat advanced gastric cancer or pancreatic cancer in adults whose tumors are CLDN18.2-positive. It will also learn about the safety of CBG131 and find the best dose to use.\n\nThe main questions it aims to answer are:\n\nIs CBG131 safe, and what medical problems do participants have when receiving it? Does CBG131 shrink tumors in participants with CLDN18.2-positive cancers? How long do the CAR-T cells stay and work in the body? Researchers will test different doses of CBG131 to see which dose is safest and most effective. This is an early-stage trial, so there is no placebo group-everyone who joins will receive the actual treatment.\n\nParticipants will:\n\nHave their blood cells collected through a procedure called leukapheresis (so the CAR-T cells can be made).\n\nReceive chemotherapy for 3 days to prepare their body for the CAR-T cells Get a single infusion of CBG131 CAR-T cells through an IV. Visit the clinic frequently for the first month, then regularly for 2 years for checkups, blood tests, and tumor assessments.\n\nKeep track of their symptoms and any side effects they experience.",
-      "url": "https://clinicaltrials.gov/study/NCT07394205",
-      "asset_name": null,
-      "sowhat": "CLDN18.2-targeting CAR-T expands solid tumor opportunity beyond hematologic malignancies into gastric/pancreatic cancers."
     },
     {
       "nct_id": "NCT05694364",
@@ -8066,6 +8067,38 @@
       "url": "https://clinicaltrials.gov/study/NCT05694364",
       "asset_name": null,
       "sowhat": "ROR1-targeted CAR-T expands into solid tumors; early signal could reshape in vivo positioning beyond hematologic cancers."
+    },
+    {
+      "nct_id": "NCT07394205",
+      "title": "Clinical Study of CBG131 CAR-T Cell Injection for the Treatment of CLDN18.2-Positive Advanced Gastric and Pancreatic Cancer",
+      "sponsor": "First Affiliated Hospital of Wenzhou Medical University",
+      "modality": "Ex vivo CAR-T",
+      "conditions": [
+        "Advanced Gastric and Pancreatic Cancer"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "interventions": [
+        "CBG131 CAR-T Cell Infusion"
+      ],
+      "primary_outcomes": [
+        "Incidence and Grading of Adverse Events (AEs) and Serious Adverse Events (SAEs)（Including CRS and ICANS）",
+        "Incidence and Determination of Dose-Limiting Toxicity (DLT) Related to CBG131",
+        "Maximum Tolerated Dose (MTD) and Optimal Dosage of CBG131（Determined by 3+3 Dose-Escalation Schema）"
+      ],
+      "enrollment": 18,
+      "start_date": "2026-09-30",
+      "first_posted": "",
+      "last_updated": "2026-02-06",
+      "countries": [
+        "China"
+      ],
+      "summary": "The goal of this clinical trial is to learn if CBG131 works to treat advanced gastric cancer or pancreatic cancer in adults whose tumors are CLDN18.2-positive. It will also learn about the safety of CBG131 and find the best dose to use.\n\nThe main questions it aims to answer are:\n\nIs CBG131 safe, and what medical problems do participants have when receiving it? Does CBG131 shrink tumors in participants with CLDN18.2-positive cancers? How long do the CAR-T cells stay and work in the body? Researchers will test different doses of CBG131 to see which dose is safest and most effective. This is an early-stage trial, so there is no placebo group-everyone who joins will receive the actual treatment.\n\nParticipants will:\n\nHave their blood cells collected through a procedure called leukapheresis (so the CAR-T cells can be made).\n\nReceive chemotherapy for 3 days to prepare their body for the CAR-T cells Get a single infusion of CBG131 CAR-T cells through an IV. Visit the clinic frequently for the first month, then regularly for 2 years for checkups, blood tests, and tumor assessments.\n\nKeep track of their symptoms and any side effects they experience.",
+      "url": "https://clinicaltrials.gov/study/NCT07394205",
+      "asset_name": null,
+      "sowhat": "CLDN18.2-targeting CAR-T expands solid tumor opportunity beyond hematologic malignancies into gastric/pancreatic cancers."
     },
     {
       "nct_id": "NCT03740256",
@@ -8200,40 +8233,6 @@
       "sowhat": "HER2 CAR-T demonstrates solid tumor potential in sarcoma, expanding beyond hematologic malignancies."
     },
     {
-      "nct_id": "NCT07322718",
-      "title": "Safety and Efficacy Study of RXIM002 in Severe, Relapsed or Refractory Autoimmune Diseases",
-      "sponsor": "Ruijin Hospital",
-      "modality": "Not reported",
-      "conditions": [
-        "Relapsed/Refractory B Cell-Mediated Autoimmune Diseases"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "RXIM002 product"
-      ],
-      "primary_outcomes": [
-        "Incidence and severity of Dose-Limiting Toxicities (DLTs)",
-        "Incidence and severity of treatment-emergent adverse events (TEAEs)",
-        "CAR positive cell Cmax",
-        "CAR positive cell Tmax",
-        "CAR positive cell AUC"
-      ],
-      "enrollment": 27,
-      "start_date": "2025-12-24",
-      "first_posted": "",
-      "last_updated": "2026-01-23",
-      "countries": [
-        "China"
-      ],
-      "summary": "This Phase 1, open-label study evaluates the safety, tolerability, and preliminary efficacy of RXIM002, a CD19-targeting circular RNA-mediated in-vivo CAR T-cell therapy, in adults with severe, relapsed, or refractory B cell-mediated autoimmune diseases.",
-      "url": "https://clinicaltrials.gov/study/NCT07322718",
-      "asset_name": null,
-      "sowhat": "Circular RNA in vivo CAR-T enters clinic for autoimmune; validates non-viral manufacturing platform."
-    },
-    {
       "nct_id": "NCT07362602",
       "title": "Exploratory Study on in Vivo CAR-T Therapy Targeting CD20 for the Treatment of Hematological Malignancies",
       "sponsor": "The 923rd Hospital of Joint Logistics Support Force of People's Liberation Army",
@@ -8291,6 +8290,40 @@
       "url": "https://clinicaltrials.gov/study/NCT07362758",
       "asset_name": null,
       "sowhat": "In vivo CAR-T expands beyond oncology into autoimmune diseases, targeting B cells via CD19 mRNA approach."
+    },
+    {
+      "nct_id": "NCT07322718",
+      "title": "Safety and Efficacy Study of RXIM002 in Severe, Relapsed or Refractory Autoimmune Diseases",
+      "sponsor": "Ruijin Hospital",
+      "modality": "Not reported",
+      "conditions": [
+        "Relapsed/Refractory B Cell-Mediated Autoimmune Diseases"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "RXIM002 product"
+      ],
+      "primary_outcomes": [
+        "Incidence and severity of Dose-Limiting Toxicities (DLTs)",
+        "Incidence and severity of treatment-emergent adverse events (TEAEs)",
+        "CAR positive cell Cmax",
+        "CAR positive cell Tmax",
+        "CAR positive cell AUC"
+      ],
+      "enrollment": 27,
+      "start_date": "2025-12-24",
+      "first_posted": "",
+      "last_updated": "2026-01-23",
+      "countries": [
+        "China"
+      ],
+      "summary": "This Phase 1, open-label study evaluates the safety, tolerability, and preliminary efficacy of RXIM002, a CD19-targeting circular RNA-mediated in-vivo CAR T-cell therapy, in adults with severe, relapsed, or refractory B cell-mediated autoimmune diseases.",
+      "url": "https://clinicaltrials.gov/study/NCT07322718",
+      "asset_name": null,
+      "sowhat": "Circular RNA in vivo CAR-T enters clinic for autoimmune; validates non-viral manufacturing platform."
     },
     {
       "nct_id": "NCT07359014",
@@ -8592,39 +8625,6 @@
       "ai_modality": "Not reported"
     },
     {
-      "nct_id": "NCT07333573",
-      "title": "A Hypoxia-Inducible CAR-T Cell Targeting AXL and CD73 for Advanced Gastric Cancer",
-      "sponsor": "Shanghai Zhongshan Hospital",
-      "modality": "Bispecific TCE",
-      "conditions": [
-        "Stage IV Gastric Cancer"
-      ],
-      "phase": [
-        "PHASE1",
-        "PHASE2"
-      ],
-      "status": "NOT_YET_RECRUITING",
-      "interventions": [
-        "XW-LTH-03 Infusion"
-      ],
-      "primary_outcomes": [
-        "Incidence of Adverse Events (AEs) and Serious Adverse Events (SAEs)",
-        "Incidence of Dose-Limiting Toxicities (DLTs)",
-        "Maximum Tolerated Dose (MTD) or Recommended Phase II Dose (RP2D)"
-      ],
-      "enrollment": 42,
-      "start_date": "2026-01-01",
-      "first_posted": "",
-      "last_updated": "2026-01-12",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single-arm, open-label clinical study evaluating the safety and preliminary efficacy of a novel hypoxia-inducible, bispecific CD73/AXL-targeting CAR-T cell product, XW-LTH-03, in patients with stage IV gastric cancer (GC). The primary objective is to assess the safety and tolerability of XW-LTH-03 infusions. Secondary objectives include the evaluation of its antitumor efficacy and the characterization of its pharmacokinetic profile by measuring the in vivo expansion and persistence of the CAR-T cells. Exploratory analyses aim to identify potential biomarkers associated with clinical response and toxicity, as well as to investigate the cellular and molecular mechanisms underlying potential treatment resistance.",
-      "url": "https://clinicaltrials.gov/study/NCT07333573",
-      "asset_name": null,
-      "sowhat": "Hypoxia-engineered bispecific CAR-T expands addressable solid tumor market beyond hematologic malignancies."
-    },
-    {
       "nct_id": "NCT07332663",
       "title": "Exploratory Study on the Treatment of Relapsed and Refractory B-cell Malignant Tumors With WGb-0301 Injection",
       "sponsor": "Sichuan University",
@@ -8887,9 +8887,9 @@
       "first_posted": "",
       "last_updated": "2025-12-24",
       "countries": [
-        "Spain",
+        "Chile",
         "Argentina",
-        "Chile"
+        "Spain"
       ],
       "summary": "This is a phase 2 multi-cohort, un-controlled, non-randomized, open-label, multi-center study that assessed the antitumor activity and safety of non-alpha interleukin (IL-2) SAR444245 with or without other anticancer therapies in participants aged 12 years and older with relapsed or refractory B cell lymphoma. This study was structured as a master protocol with separate sub studies designed to investigate the use of SAR444245 either with or without other anticancer therapies for the treatment of relapsed or refractory B cell lymphoma.\n\nSubstudy 1-Cohort A aimed to establish safety and preliminary anti-tumor activity for non-alpha interleukin (IL-2) SAR444245 combined with the anti-PD1 antibody, pembrolizumab in trial participants with classic Hodgkin lymphoma (cHL) who are anti-PD-(L)1-naive and have received at least 2 or 3 lines of systemic therapy.\n\nSubstudy 3-Cohort C1 aims to establish safety and preliminary anti-tumor activity for SAR444245 as monotherapy in trial participants with diffuse large B-cell lymphoma (DLBCL). Trial participants in this study must have received at least 2 lines of systemic therapy and have either stable or progressive disease 1-3 months post Health Authority approved Chimeric Antigen Receptor T-cell (CAR-T) treatment when given as last systemic treatment prior to study enrollment.",
       "url": "https://clinicaltrials.gov/study/NCT05179603",
@@ -8925,9 +8925,9 @@
       "first_posted": "",
       "last_updated": "2025-12-18",
       "countries": [
+        "Taiwan",
         "Australia",
-        "South Korea",
-        "Taiwan"
+        "South Korea"
       ],
       "summary": "This is a multicenter, open-label, Phase 1, first-in-human, dose-escalation study designed to assess the safety, tolerability and define the RP2D of MT-303 alone (Module 1) and in combination with Atezo/Bev (Module 2) in participants with advanced hepatocellular carcinoma expressing GPC3.",
       "url": "https://clinicaltrials.gov/study/NCT06478693",
@@ -9330,12 +9330,12 @@
       "first_posted": "",
       "last_updated": "2025-10-24",
       "countries": [
-        "Germany",
+        "Canada",
         "United States",
         "Australia",
         "Spain",
         "France",
-        "Canada"
+        "Germany"
       ],
       "summary": "This is an open-label, multicenter, Phase 1/2 study evaluating the safety and efficacy of CTX110 in subjects with relapsed or refractory B-cell malignancies.",
       "url": "https://clinicaltrials.gov/study/NCT04035434",
@@ -9633,10 +9633,10 @@
       "first_posted": "",
       "last_updated": "2025-09-18",
       "countries": [
-        "Spain",
-        "Germany",
+        "Sweden",
         "France",
-        "Sweden"
+        "Germany",
+        "Spain"
       ],
       "summary": "The purpose of this adaptive Phase 1/2 study is to evaluate the safety, tolerability, pharmacokinetics (PK), and antileukemic activity of CCTx-001 in adult patients with r/r Acute Myeloid Leukemia (AML). CCTx-001 targets IL-1RAP, which is specifically expressed in leukemic cells. In preclinical studies, IL-1RAP-targeted Chimeric antigen receptors (CARs) have demonstrated encouraging activity in both in vitro and in vivo experiments in AML models. Based on these promising preclinical results, it is expected that CCTx-001 could potentially alter the natural course of r/r AML and provide a potential novel treatment option.",
       "url": "https://clinicaltrials.gov/study/NCT06281847",
@@ -10159,6 +10159,44 @@
       "sowhat": "Chinese military-backed in vivo CAR-T enters B-cell malignancy space, signaling competitive expansion beyond established players."
     },
     {
+      "nct_id": "NCT07008885",
+      "title": "BCOR and ZC3H12 Genes Knock-out CD19-targeting CAR-T Cell Therapy in r/r B-ALL",
+      "sponsor": "Chinese PLA General Hospital",
+      "modality": "Not reported",
+      "conditions": [
+        "Acute Lymphocytic Leukemia"
+      ],
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "CAR19TIF cells",
+        "Fludarabine",
+        "Cyclophosphamide"
+      ],
+      "primary_outcomes": [
+        "Phase 1: Incidence of Adverse Events (AEs)",
+        "Phase 1:Incidence of Incidence of Dose-Limiting Toxicities (DLTs)",
+        "Phase 1:RP2D",
+        "Phase 2:Objective response rate (ORR)",
+        "Phase 2:Overall Survival (OS)",
+        "Phase 2: Progression Free Survival (PFS)"
+      ],
+      "enrollment": 30,
+      "start_date": "2025-06-20",
+      "first_posted": "",
+      "last_updated": "2025-06-25",
+      "countries": [
+        "China"
+      ],
+      "summary": "In this single-center, single-arm, prospective, Phase 1/2 study, the safety and efficacy of autologous BCOR and ZC3H12 genes knock-out CD19-targeting chimeric antigen receptor (CAR) T-cell therapy will be evaluated in patients with refractory/relapsed (r/r) B-cell acute lymphoblastic leukaemia (B-ALL).\n\nIn phase 1, 3 eligible patients will be enrolled and receive BCOR and ZC3H12 genes knock-out CD19 CAR T cell therapy at a initial dose of 5×10\\^5 cells/kg. Based on the results, . Subsequently an additional 3-15 patients will be enrolled in a \"3+3\" dose-escalation/decline design to adjust the dose of BCOR and ZC3H12 genes knock-out CD19 CAR T cells to achieve optimal safety and efficacy. The recommended Phase 2 dose (RP2D) will then be established. 10 to 12 subjects will be enrolled and receive BCOR and ZC3H12 genes knock-out CD19 CAR T cell infusion at dose of RP2D.",
+      "url": "https://clinicaltrials.gov/study/NCT07008885",
+      "asset_name": null,
+      "sowhat": "Dual gene knockout strategy aims to enhance CAR-T persistence and reduce exhaustion in relapsed B-ALL."
+    },
+    {
       "nct_id": "NCT07009002",
       "title": "BCOR and ZC3H12 Genes Knock-out CD19-targeting CAR-T Cell Therapy in r/r B Cell Lymphoma",
       "sponsor": "Chinese PLA General Hospital",
@@ -10197,44 +10235,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07009002",
       "asset_name": null,
       "sowhat": "Dual gene knockout CAR-T targets exhaustion and proliferation limits, positioning next-generation cellular persistence."
-    },
-    {
-      "nct_id": "NCT07008885",
-      "title": "BCOR and ZC3H12 Genes Knock-out CD19-targeting CAR-T Cell Therapy in r/r B-ALL",
-      "sponsor": "Chinese PLA General Hospital",
-      "modality": "Not reported",
-      "conditions": [
-        "Acute Lymphocytic Leukemia"
-      ],
-      "phase": [
-        "PHASE1",
-        "PHASE2"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "CAR19TIF cells",
-        "Fludarabine",
-        "Cyclophosphamide"
-      ],
-      "primary_outcomes": [
-        "Phase 1: Incidence of Adverse Events (AEs)",
-        "Phase 1:Incidence of Incidence of Dose-Limiting Toxicities (DLTs)",
-        "Phase 1:RP2D",
-        "Phase 2:Objective response rate (ORR)",
-        "Phase 2:Overall Survival (OS)",
-        "Phase 2: Progression Free Survival (PFS)"
-      ],
-      "enrollment": 30,
-      "start_date": "2025-06-20",
-      "first_posted": "",
-      "last_updated": "2025-06-25",
-      "countries": [
-        "China"
-      ],
-      "summary": "In this single-center, single-arm, prospective, Phase 1/2 study, the safety and efficacy of autologous BCOR and ZC3H12 genes knock-out CD19-targeting chimeric antigen receptor (CAR) T-cell therapy will be evaluated in patients with refractory/relapsed (r/r) B-cell acute lymphoblastic leukaemia (B-ALL).\n\nIn phase 1, 3 eligible patients will be enrolled and receive BCOR and ZC3H12 genes knock-out CD19 CAR T cell therapy at a initial dose of 5×10\\^5 cells/kg. Based on the results, . Subsequently an additional 3-15 patients will be enrolled in a \"3+3\" dose-escalation/decline design to adjust the dose of BCOR and ZC3H12 genes knock-out CD19 CAR T cells to achieve optimal safety and efficacy. The recommended Phase 2 dose (RP2D) will then be established. 10 to 12 subjects will be enrolled and receive BCOR and ZC3H12 genes knock-out CD19 CAR T cell infusion at dose of RP2D.",
-      "url": "https://clinicaltrials.gov/study/NCT07008885",
-      "asset_name": null,
-      "sowhat": "Dual gene knockout strategy aims to enhance CAR-T persistence and reduce exhaustion in relapsed B-ALL."
     },
     {
       "nct_id": "NCT07033299",
@@ -10989,40 +10989,6 @@
       "sowhat": "Early-stage JY231 CAR-T explores safety and efficacy in relapsed/refractory B-cell lymphoma, expanding competitive landscape."
     },
     {
-      "nct_id": "NCT04271644",
-      "title": "BCMA-Targeted CAR-T Cell Therapy for Relapsed/Refractory Multiple Myeloma and Plasma Cell Disease",
-      "sponsor": "Chongqing Precision Biotech Co., Ltd",
-      "modality": "Not reported",
-      "conditions": [
-        "Multiple Myeloma",
-        "Neoplasm, Plasma Cell",
-        "Multiple Myeloma in Relapse"
-      ],
-      "phase": [
-        "PHASE1",
-        "PHASE2"
-      ],
-      "status": "RECRUITING",
-      "interventions": [
-        "BCMA CAR-T cells"
-      ],
-      "primary_outcomes": [
-        "Adverse events that related to treatment",
-        "The response rate of BCMA CAR-T treatment in patients with relapse/refractory Multiple Myeloma that treatment by BCMA CAR-T cells therapy"
-      ],
-      "enrollment": 80,
-      "start_date": "2019-04-01",
-      "first_posted": "",
-      "last_updated": "2025-02-25",
-      "countries": [
-        "China"
-      ],
-      "summary": "This is a single arm study to evaluate the efficacy and safety of BCMA-targeted CAR-T cells therapy for patients with relapsed/refractory Multiple Myeloma.",
-      "url": "https://clinicaltrials.gov/study/NCT04271644",
-      "asset_name": null,
-      "sowhat": "Chinese biotech advancing BCMA CAR-T into myeloma, intensifying competitive pressure in crowded MM immunotherapy landscape."
-    },
-    {
       "nct_id": "NCT04776330",
       "title": "a Clinical Research of BCMA-Targeted Prime CAR-T Cell Therapy in Relapsed/Refractory Multiple Myeloma and Plasma Cell Disease",
       "sponsor": "Chongqing Precision Biotech Co., Ltd",
@@ -11055,6 +11021,40 @@
       "url": "https://clinicaltrials.gov/study/NCT04776330",
       "asset_name": null,
       "sowhat": "Chinese biotech advances BCMA CAR-T for hard-to-treat myeloma; efficacy data could reshape MM treatment landscape."
+    },
+    {
+      "nct_id": "NCT04271644",
+      "title": "BCMA-Targeted CAR-T Cell Therapy for Relapsed/Refractory Multiple Myeloma and Plasma Cell Disease",
+      "sponsor": "Chongqing Precision Biotech Co., Ltd",
+      "modality": "Not reported",
+      "conditions": [
+        "Multiple Myeloma",
+        "Neoplasm, Plasma Cell",
+        "Multiple Myeloma in Relapse"
+      ],
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "interventions": [
+        "BCMA CAR-T cells"
+      ],
+      "primary_outcomes": [
+        "Adverse events that related to treatment",
+        "The response rate of BCMA CAR-T treatment in patients with relapse/refractory Multiple Myeloma that treatment by BCMA CAR-T cells therapy"
+      ],
+      "enrollment": 80,
+      "start_date": "2019-04-01",
+      "first_posted": "",
+      "last_updated": "2025-02-25",
+      "countries": [
+        "China"
+      ],
+      "summary": "This is a single arm study to evaluate the efficacy and safety of BCMA-targeted CAR-T cells therapy for patients with relapsed/refractory Multiple Myeloma.",
+      "url": "https://clinicaltrials.gov/study/NCT04271644",
+      "asset_name": null,
+      "sowhat": "Chinese biotech advancing BCMA CAR-T into myeloma, intensifying competitive pressure in crowded MM immunotherapy landscape."
     },
     {
       "nct_id": "NCT02905188",
@@ -11183,38 +11183,6 @@
       "sowhat": "European academic center advancing pediatric CD19 CAR-T manufacturing and dosing optimization in relapsed/refractory hematologic malignancies."
     },
     {
-      "nct_id": "NCT04890236",
-      "title": "Duvelisib Exposure to Enhance Immune Profiles of T Cells in Patients With Recurrent or Refractory Diffuse Large B-Cell Lymphoma, DEEP T CELLS Study",
-      "sponsor": "Emory University",
-      "modality": "Ex vivo CAR-T",
-      "conditions": [
-        "Recurrent Diffuse Large B-Cell Lymphoma",
-        "Refractory Diffuse Large B-Cell Lymphoma"
-      ],
-      "phase": [
-        "EARLY_PHASE1"
-      ],
-      "status": "COMPLETED",
-      "interventions": [
-        "Duvelisib",
-        "Tisagenlecleucel"
-      ],
-      "primary_outcomes": [
-        "Fold-change increase in CD27/CD28 double positive T cells"
-      ],
-      "enrollment": 4,
-      "start_date": "2022-01-13",
-      "first_posted": "",
-      "last_updated": "2025-01-20",
-      "countries": [
-        "United States"
-      ],
-      "summary": "This early phase I trial investigates how well duvelisib exposure before CAR-T cell manufacturing works to enhance immune profiles of T cells in patients with diffuse large B-cell lymphoma that has come back (recurrent) or does not respond to treatment (refractory). Duvelisib, an oral phosphoinositide 3-kinase (PI3K) inhibitor, may favorably change a patient's T cells to make them more efficient and have a longer duration for manufacturing of CAR-T cells.",
-      "url": "https://clinicaltrials.gov/study/NCT04890236",
-      "asset_name": null,
-      "sowhat": "PI3K inhibition during CAR-T manufacturing could enhance T-cell potency and persistence in difficult-to-treat DLBCL cases."
-    },
-    {
       "nct_id": "NCT06783816",
       "title": "A Novel CAR-T Combined Expression of IL-15 in the Treatment of Malignant Hematological Tumors",
       "sponsor": "Shanxi Bethune Hospital",
@@ -11248,6 +11216,38 @@
       "sowhat": "IL-15-engineered CAR-T cells demonstrate feasibility against hematologic malignancies, signaling durability improvements over standard CAR-T approaches."
     },
     {
+      "nct_id": "NCT04890236",
+      "title": "Duvelisib Exposure to Enhance Immune Profiles of T Cells in Patients With Recurrent or Refractory Diffuse Large B-Cell Lymphoma, DEEP T CELLS Study",
+      "sponsor": "Emory University",
+      "modality": "Ex vivo CAR-T",
+      "conditions": [
+        "Recurrent Diffuse Large B-Cell Lymphoma",
+        "Refractory Diffuse Large B-Cell Lymphoma"
+      ],
+      "phase": [
+        "EARLY_PHASE1"
+      ],
+      "status": "COMPLETED",
+      "interventions": [
+        "Duvelisib",
+        "Tisagenlecleucel"
+      ],
+      "primary_outcomes": [
+        "Fold-change increase in CD27/CD28 double positive T cells"
+      ],
+      "enrollment": 4,
+      "start_date": "2022-01-13",
+      "first_posted": "",
+      "last_updated": "2025-01-20",
+      "countries": [
+        "United States"
+      ],
+      "summary": "This early phase I trial investigates how well duvelisib exposure before CAR-T cell manufacturing works to enhance immune profiles of T cells in patients with diffuse large B-cell lymphoma that has come back (recurrent) or does not respond to treatment (refractory). Duvelisib, an oral phosphoinositide 3-kinase (PI3K) inhibitor, may favorably change a patient's T cells to make them more efficient and have a longer duration for manufacturing of CAR-T cells.",
+      "url": "https://clinicaltrials.gov/study/NCT04890236",
+      "asset_name": null,
+      "sowhat": "PI3K inhibition during CAR-T manufacturing could enhance T-cell potency and persistence in difficult-to-treat DLBCL cases."
+    },
+    {
       "nct_id": "NCT06768151",
       "title": "A Clinical Trial of CEA Targeting CAR-T for CEA Positive Advanced Lung Cancer",
       "sponsor": "Chongqing Precision Biotech Co., Ltd",
@@ -11279,6 +11279,39 @@
       "sowhat": "CEA CAR-T targeting solid tumors advances beyond hematologic malignancies into lung cancer immunotherapy."
     },
     {
+      "nct_id": "NCT04502446",
+      "title": "A Safety and Efficacy Study Evaluating CTX130 in Subjects With Relapsed or Refractory T or B Cell Malignancies (COBALT-LYM)",
+      "sponsor": "CRISPR Therapeutics AG",
+      "modality": "Not reported",
+      "conditions": [
+        "T Cell Lymphoma"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "TERMINATED",
+      "interventions": [
+        "CTX130"
+      ],
+      "primary_outcomes": [
+        "Part A (dose escalation)",
+        "Part B (cohort expansion)"
+      ],
+      "enrollment": 49,
+      "start_date": "2020-07-31",
+      "first_posted": "",
+      "last_updated": "2025-01-08",
+      "countries": [
+        "Canada",
+        "United States",
+        "Australia"
+      ],
+      "summary": "This is a single-arm, open-label, multicenter, Phase 1 study evaluating the safety and efficacy of CTX130 in subjects with relapsed or refractory T or B cell malignancies.",
+      "url": "https://clinicaltrials.gov/study/NCT04502446",
+      "asset_name": null,
+      "sowhat": "CRISPR advances in vivo CAR-T with CTX130, targeting relapsed/refractory lymphomas without ex vivo engineering."
+    },
+    {
       "nct_id": "NCT04244656",
       "title": "A Safety and Efficacy Study Evaluating CTX120 in Subjects With Relapsed or Refractory Multiple Myeloma",
       "sponsor": "CRISPR Therapeutics AG",
@@ -11302,15 +11335,49 @@
       "first_posted": "",
       "last_updated": "2025-01-08",
       "countries": [
+        "Canada",
         "United States",
         "Australia",
-        "Spain",
-        "Canada"
+        "Spain"
       ],
       "summary": "This is a single-arm, open-label, multicenter, Phase 1 study evaluating the safety and efficacy of CTX120 in subjects with relapsed or refractory multiple myeloma.",
       "url": "https://clinicaltrials.gov/study/NCT04244656",
       "asset_name": null,
       "sowhat": "CRISPR enters in vivo CAR-T race targeting multiple myeloma with novel CTX120 candidate."
+    },
+    {
+      "nct_id": "NCT04438083",
+      "title": "A Safety and Efficacy Study Evaluating CTX130 in Subjects With Relapsed or Refractory Renal Cell Carcinoma (COBALT-RCC)",
+      "sponsor": "CRISPR Therapeutics AG",
+      "modality": "Not reported",
+      "conditions": [
+        "Renal Cell Carcinoma"
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "status": "TERMINATED",
+      "interventions": [
+        "CTX130"
+      ],
+      "primary_outcomes": [
+        "Part A (dose escalation): Incidence of adverse events",
+        "Part B (cohort expansion): Objective response rate"
+      ],
+      "enrollment": 19,
+      "start_date": "2020-06-16",
+      "first_posted": "",
+      "last_updated": "2025-01-08",
+      "countries": [
+        "Netherlands",
+        "Canada",
+        "United States",
+        "Australia"
+      ],
+      "summary": "This is a single-arm, open-label, multicenter, Phase 1 study evaluating the safety and efficacy of CTX130 in subjects with relapsed or refractory renal cell carcinoma.",
+      "url": "https://clinicaltrials.gov/study/NCT04438083",
+      "asset_name": null,
+      "sowhat": "CRISPR expands in vivo CAR-T beyond hematologic malignancies into solid tumors with CTX130 RCC trial."
     },
     {
       "nct_id": "NCT04404595",
@@ -11341,81 +11408,14 @@
       "first_posted": "",
       "last_updated": "2025-01-08",
       "countries": [
-        "United States",
-        "Canada"
+        "Canada",
+        "United States"
       ],
       "summary": "A Phase 1b/2, open label, multi-center, clinical study of Chimeric Antigen Receptor T Cells (CAR-T) targeting claudin18.2 in patients with advanced gastric, pancreatic or other specified digestive system cancers",
       "url": "https://clinicaltrials.gov/study/NCT04404595",
       "asset_name": "CT041",
       "sowhat": "CARsgen's claudin18.2 CAR-T expands solid tumor addressability beyond hematologic malignancies into hard-to-treat GI cancers.",
       "ai_modality": "Ex vivo CAR-T — Autologous"
-    },
-    {
-      "nct_id": "NCT04502446",
-      "title": "A Safety and Efficacy Study Evaluating CTX130 in Subjects With Relapsed or Refractory T or B Cell Malignancies (COBALT-LYM)",
-      "sponsor": "CRISPR Therapeutics AG",
-      "modality": "Not reported",
-      "conditions": [
-        "T Cell Lymphoma"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "TERMINATED",
-      "interventions": [
-        "CTX130"
-      ],
-      "primary_outcomes": [
-        "Part A (dose escalation)",
-        "Part B (cohort expansion)"
-      ],
-      "enrollment": 49,
-      "start_date": "2020-07-31",
-      "first_posted": "",
-      "last_updated": "2025-01-08",
-      "countries": [
-        "United States",
-        "Australia",
-        "Canada"
-      ],
-      "summary": "This is a single-arm, open-label, multicenter, Phase 1 study evaluating the safety and efficacy of CTX130 in subjects with relapsed or refractory T or B cell malignancies.",
-      "url": "https://clinicaltrials.gov/study/NCT04502446",
-      "asset_name": null,
-      "sowhat": "CRISPR advances in vivo CAR-T with CTX130, targeting relapsed/refractory lymphomas without ex vivo engineering."
-    },
-    {
-      "nct_id": "NCT04438083",
-      "title": "A Safety and Efficacy Study Evaluating CTX130 in Subjects With Relapsed or Refractory Renal Cell Carcinoma (COBALT-RCC)",
-      "sponsor": "CRISPR Therapeutics AG",
-      "modality": "Not reported",
-      "conditions": [
-        "Renal Cell Carcinoma"
-      ],
-      "phase": [
-        "PHASE1"
-      ],
-      "status": "TERMINATED",
-      "interventions": [
-        "CTX130"
-      ],
-      "primary_outcomes": [
-        "Part A (dose escalation): Incidence of adverse events",
-        "Part B (cohort expansion): Objective response rate"
-      ],
-      "enrollment": 19,
-      "start_date": "2020-06-16",
-      "first_posted": "",
-      "last_updated": "2025-01-08",
-      "countries": [
-        "United States",
-        "Australia",
-        "Netherlands",
-        "Canada"
-      ],
-      "summary": "This is a single-arm, open-label, multicenter, Phase 1 study evaluating the safety and efficacy of CTX130 in subjects with relapsed or refractory renal cell carcinoma.",
-      "url": "https://clinicaltrials.gov/study/NCT04438083",
-      "asset_name": null,
-      "sowhat": "CRISPR expands in vivo CAR-T beyond hematologic malignancies into solid tumors with CTX130 RCC trial."
     },
     {
       "nct_id": "NCT05838131",
