@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T14:59:43.016815+00:00",
-  "count": 202,
+  "fetched_at": "2026-12-30T13:50:54.042704+00:00",
+  "count": 204,
   "publications": [
     {
       "source": "pubmed",
@@ -481,6 +481,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43242007/",
       "sowhat": "In vivo CAR-T engineering via lentiviral delivery bypasses costly ex vivo manufacturing, enabling direct patient T cell modification.",
       "category": "Preclinical data"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43254828",
+      "title": "In vivo CAR-T therapy for pulmonary fibrosis: Advances in non-viral mRNA delivery and translational challenges.",
+      "journal": "Chinese medical journal",
+      "authors": "Mu X, Meng W, Wang J, Liu Y, Huang P et al.",
+      "abstract": "Idiopathic pulmonary fibrosis (IPF) is a progressive interstitial lung disease with high morbidity and mortality. Current treatment options are limited, highlighting the need for new antifibrotic strategies. During disease progression, activated fibroblasts upregulate fibroblast activation protein (FAP), thereby promoting extracellular matrix (ECM) deposition and tissue remodeling. Together with persistent inflammation, this process establishes a self-sustaining cycle of fibroblast activation and fibrosis. Unlike conventional therapies that target single signaling pathways, chimeric antigen receptor T-cell (CAR-T) therapy is designed to selectively eliminate pathogenic cell populations. Recent advances in non-viral messenger RNA (mRNA) delivery, especially lipid nanoparticle (LNP)-based systems, have enabled the in vivo generation of transient CAR-Ts. This approach has provided proof-of-concept evidence in preclinical models of cancer and fibrosis, including early studies in pulmonary fibrosis. However, its clinical relevance and long-term therapeutic potential in IPF remain uncertain. In this review, we summarize the rationale for targeting fibrogenic stromal cells, discuss the limitations of viral vector-based approaches, and highlight recent progress in transient in vivo LNP-mRNA CAR-T strategies. We further outline key translational challenges and consider the therapeutic potential of these platforms for IPF.",
+      "date": "2026-12",
+      "doi": "10.3389/fimmu.2024.1411393",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254828/",
+      "sowhat": "CAR-T targeting FAP+ fibroblasts via LNP-mRNA offers novel IPF treatment beyond conventional single-pathway therapies.",
+      "category": "Review article"
     },
     {
       "source": "biorxiv",
@@ -1185,6 +1200,21 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43083781/",
       "sowhat": "In vivo CAR-T via mRNA-LNP requires understanding cell pharmacology beyond RNA delivery to optimize clinical efficacy.",
+      "category": "Review article"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43255035",
+      "title": "[Advances in the paradigm shift of chimeric antigen receptor T-cell therapy for multiple myeloma].",
+      "journal": "Zhonghua xue ye xue za zhi = Zhonghua xueyexue zazhi",
+      "authors": "Du J, Du J",
+      "abstract": "Multiple myeloma (MM) is a common hematological malignancy and is currently undergoing a treatment paradigm shift driven by chimeric antigen receptor T-cell (CAR-T) therapy. Recent randomized controlled trials have shown that, in appropriate patients with relapsed/refractory MM, moving CAR-T cell therapy to earlier lines of treatment can significantly improve disease control, prolong progression-free survival, and improve patient-reported outcomes; the more favorable functional status of T cells at earlier treatment stages also provides a biological rationale for this strategy. Meanwhile, technological innovations, including rapid manufacturing, fully human or dual-targeting designs, and in vivo CAR-T cell generation, are driving CAR-T cell products toward shorter manufacturing times, better product performance, and improved treatment accessibility. In clinical practice, the management of CAR-T-related toxicities is expanding from acute adverse events to pretreatment risk assessment, early identification and risk-stratified intervention during treatment, and long-term posttreatment monitoring, making outpatient or day-hospital management possible for selected eligible patients. Overall, CAR-T cell therapy is reshaping the treatment strategies and clinical management of MM across multiple dimensions, including treatment sequencing, manufacturing technologies, product design, and toxicity management.",
+      "date": "2026-10",
+      "doi": "10.3760/cma.j.cn121090-20260528-00268",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255035/",
+      "sowhat": "Earlier CAR-T treatment lines improve MM outcomes; in vivo generation and dual-targeting designs advance manufacturing efficiency.",
       "category": "Review article"
     },
     {
