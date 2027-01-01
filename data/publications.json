@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T14:44:54.731165+00:00",
-  "count": 204,
+  "fetched_at": "2027-01-01T14:22:22.190778+00:00",
+  "count": 206,
   "publications": [
     {
       "source": "pubmed",
@@ -495,6 +495,21 @@
       "preprint": false,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43254828/",
       "sowhat": "CAR-T targeting FAP+ fibroblasts via LNP-mRNA offers novel IPF treatment beyond conventional single-pathway therapies.",
+      "category": "Review article"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43263242",
+      "title": "Evaluating safety of targeted nanoparticles for RNA delivery: from preclinical studies to clinical translation.",
+      "journal": "Advanced drug delivery reviews",
+      "authors": "Puri S",
+      "abstract": "Lipid nanoparticles (LNPs) are the most advanced non-viral delivery systems for RNA therapeutics, as demonstrated by mRNA-based COVID-19 vaccines, RNA interference (RNAi) therapies, Genome Editing and emerging in vivo CAR T-cell approaches. However, the translation of LNP formulations from bench to clinic remains less well understood outside vaccine and immunological applications and when extrahepatic delivery is required, necessitating rigorous preclinical safety evaluation. This review summarizes established safety concerns associated with LNP components, including ionizable and PEGylated lipids, as well as RNA-mediated innate immune activation. Extrahepatic delivery strategies rely on endogenous liver detargeting, formulation-driven organ tropism, or ligand-mediated receptor internalization; targeted LNPs introduce additional complexities in candidate design and development. We review preclinical-to-clinical safety paradigms for targeted RNA-LNPs, including immunotoxicity, hepatotoxicity, biodistribution, genotoxicity, and off-target effects. Emerging toxicity-mitigation strategies, gaps in standardized safety-testing frameworks, and discrepancies between preclinical findings and clinical outcomes are also discussed. A comprehensive understanding of these safety parameters is essential for the rational design and successful clinical translation of next-generation targeted RNA-LNP therapeutics.",
+      "date": "2026-12",
+      "doi": "10.1016/j.addr.2026.116026",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263242/",
+      "sowhat": "LNP safety optimization critical for clinical translation of in vivo CAR-T beyond liver-targeted delivery.",
       "category": "Review article"
     },
     {
@@ -3061,6 +3076,21 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43201171/",
       "sowhat": "Baseline LDH and early CAR-T expansion predict relapse risk in axicabtagene-treated lymphoma patients.",
       "category": "Clinical data"
+    },
+    {
+      "source": "pubmed",
+      "pmid": "43260580",
+      "title": "Rational design of targeted lipid nanoparticles for in vivo cell engineering in next-generation cell therapies.",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "authors": "Shalik IK, Skvortsov IA, Ovcharenko D, Ivanov RA, Reshetnikov VV et al.",
+      "abstract": "Lipid nanoparticles (LNPs) have emerged as the leading platform for messenger RNA (mRNA) delivery, yet their therapeutic potential is constrained by the lack of target cell specificity and the enormous combinatorial complexity of formulation design. Rational LNP design relies on a multilayer architecture in which lipid composition governs internal phase behaviour, nucleic acid packaging, and surface properties that collectively determine biodistribution and cellular uptake. Active targeting strategies - from antibody fragments and nanobodies to peptides and aptamers - combined with advanced conjugation chemistries enable precise control over ligand orientation and density. The protein corona has emerged as a critical dynamic biological interface that can be rationally engineered for passive organ targeting. Machine learning accelerates this process by navigating the high-dimensional design space and enabling de novo generation of novel ionizable lipids. The convergence of these approaches is exemplified by the rapid emergence of LNP-based in vivo сhimeric antigen receptor T-cell (CAR-T) cell engineering, which offers a scalable, off-the-shelf alternative to ex vivo cell manufacturing. Collectively, this review establishes that LNPs are no longer simple carriers but sophisticated, programmable systems whose rational design is essential for the next-generation of nucleic acid therapeutics and personalised immunotherapies.",
+      "date": "2026",
+      "doi": "10.1021/jp806863z",
+      "mesh_terms": [],
+      "preprint": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260580/",
+      "sowhat": "LNP targeting innovations enable precise in vivo cell engineering for next-generation CAR-T therapies.",
+      "category": "Manufacturing / process"
     }
   ]
 }
